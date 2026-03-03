@@ -1,0 +1,15 @@
+<map id="Coin.OnTriggerEnter2D" name="Coin.OnTriggerEnter2D">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,163,83"/>
+<area shape="rect" id="Node000002" href="$class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="211,56,311,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,67,198,69,192,70,164,72"/>
+<area shape="rect" id="Node000003" href="$class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="363,5,523,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="311,53,375,37,381,36,312,58"/>
+<area shape="rect" id="Node000005" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="360,56,527,83"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="311,67,346,69,341,70,311,72"/>
+<area shape="rect" id="Node000006" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="359,107,527,133"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="312,81,381,102,375,102,311,86"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="577,5,766,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="523,16,564,18,559,19,524,21"/>
+<area shape="rect" id="Node000007" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="575,107,768,133"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="528,117,562,120,557,120,528,123"/>
+</map>

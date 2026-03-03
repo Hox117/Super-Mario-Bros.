@@ -1,0 +1,9 @@
+<map id="VidaExtra.OnCollisionEnter2D" name="VidaExtra.OnCollisionEnter2D">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,203,57"/>
+<area shape="rect" id="Node000002" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="251,5,418,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,31,238,29,233,30,203,36"/>
+<area shape="rect" id="Node000003" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="251,56,419,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,52,238,58,232,59,203,57"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="467,56,659,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="420,67,454,69,449,69,420,72"/>
+</map>

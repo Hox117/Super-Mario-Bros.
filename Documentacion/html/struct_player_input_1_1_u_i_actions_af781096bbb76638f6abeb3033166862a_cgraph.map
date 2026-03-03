@@ -1,0 +1,5 @@
+<map id="PlayerInput.UIActions.UIActions" name="PlayerInput.UIActions.UIActions">
+<area shape="rect" id="Node000001" title="Construct a new instance of the input action map wrapper class." alt="" coords="5,5,217,32"/>
+<area shape="rect" id="Node000002" href="$class_player_input.html#a38dde73fa051405778d6cc5aa0a25097" title="Constructs a new instance." alt="" coords="265,5,422,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,16,252,19,246,19,217,21"/>
+</map>

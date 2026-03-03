@@ -1,0 +1,27 @@
+<map id="PausePanel.Start" name="PausePanel.Start">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,119,129,145"/>
+<area shape="rect" id="Node000002" href="$class_pause_panel.html#a77936eee35f3519ff394ad617ee677ac" title=" " alt="" coords="394,5,557,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,116,122,84,148,67,176,54,226,38,279,27,381,18,376,20,280,32,228,43,178,58,150,72,125,88,85,120"/>
+<area shape="rect" id="Node000004" href="$class_pause_panel.html#a4cdae2fd5490ad67d5a84f288b8cbd25" title=" " alt="" coords="384,119,567,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="129,129,369,130,367,134,129,135"/>
+<area shape="rect" id="Node000006" href="$class_pause_panel.html#a27481323a0fa76703142e3a50ab76cc2" title=" " alt="" coords="392,68,559,95"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="89,116,129,95,176,79,227,70,279,66,380,70,375,72,280,72,228,76,177,84,131,100,92,120"/>
+<area shape="rect" id="Node000007" href="$class_pause_panel.html#a05f3b416a49a1208d5331547fd2a6205" title=" " alt="" coords="382,195,569,221"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="129,141,386,189,383,194,129,146"/>
+<area shape="rect" id="Node000008" href="$class_pause_panel.html#ab008a7d7d27a78b13cd8fc2b60593794" title=" " alt="" coords="623,220,793,247"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="92,143,132,164,178,184,278,215,382,231,499,238,610,239,605,239,499,243,382,236,277,221,176,189,130,169,91,149"/>
+<area shape="rect" id="Node000010" href="$class_pause_panel.html#affb81e3047e98c1d1ddd372a9d29f83c" title=" " alt="" coords="177,93,334,120"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="128,121,164,118,159,121,130,126"/>
+<area shape="rect" id="Node000003" href="$class_pause_panel.html#a4c5582f67c49ab9e797540d78121f4f9" title=" " alt="" coords="617,5,799,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="558,16,604,18,599,19,558,21"/>
+<area shape="rect" id="Node000005" href="$class_pause_panel.html#aab14623f4f611065c1384c4172593ce1" title=" " alt="" coords="619,93,797,120"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="567,119,606,118,601,118,568,125"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="559,88,606,95,601,96,559,93"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="570,216,610,222,605,222,570,221"/>
+<area shape="rect" id="Node000009" href="$class_input_manager.html#af7453587d2500e0b999088fbdbdebf61" title="Cambia el Mapa de Inputs." alt="" coords="847,220,1016,247"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="793,231,834,233,828,233,793,236"/>
+<area shape="poly" id="edge12_Node000010_Node000002" title=" " alt="" coords="290,90,429,37,424,39,292,95"/>
+<area shape="poly" id="edge13_Node000010_Node000004" title=" " alt="" coords="334,113,371,119,366,120,335,118"/>
+<area shape="poly" id="edge14_Node000010_Node000006" title=" " alt="" coords="334,95,379,92,374,93,335,100"/>
+<area shape="poly" id="edge15_Node000010_Node000007" title=" " alt="" coords="287,118,433,187,428,188,286,123"/>
+</map>

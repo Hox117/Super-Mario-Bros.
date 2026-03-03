@@ -1,0 +1,414 @@
+fileFormatVersion: 2
+guid: d28dd2d9e686cdc41ad11fa8e62b8915
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 8
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Prefabs Teclado_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 54
+        width: 12
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.78571427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 893d1a825402b2749b78adb86d66e3e0
+      internalID: -2018190666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 54
+        width: 12
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35714287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5facc1bebda706b44947f703ce593816
+      internalID: -1575143470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 39
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7711872555dd460438bbcbc415e38d9f
+      internalID: -1128624432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_25
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 22
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ccc18e730d58c4d8253f888c61f3ab
+      internalID: 1616412922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 7
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44ca394c3a657ef48b3658a7e5d280b0
+      internalID: 920309609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_37
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 8
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871f100157d1c474ba51b9d460eadf51
+      internalID: 171650876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_38
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 8
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dcb6c4c7e3f851429a4177050ec2cb0
+      internalID: -1041808097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 9
+        width: 135
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb51af4e6cf8e6141b243f618d982351
+      internalID: -872917476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_3
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 54
+        width: 135
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c625c7d2a50d1274db5b80f9704772cc
+      internalID: -2027703098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_4
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 39
+        width: 135
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc9ab0ed224aa304d8da0e90f5ab8b1b
+      internalID: 785689701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_5
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 24
+        width: 135
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa10041dfcd57144594d47946db26855
+      internalID: -1724517530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prefabs Teclado_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 9
+        width: 135
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d6f844281ca354ab140e3e35fb60ac
+      internalID: 556344837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Prefabs Teclado_0: -2018190666
+      Prefabs Teclado_1: -1575143470
+      Prefabs Teclado_10: -1733673226
+      Prefabs Teclado_11: 1289510027
+      Prefabs Teclado_12: -1518997523
+      Prefabs Teclado_13: -1128624432
+      Prefabs Teclado_14: 1371976464
+      Prefabs Teclado_15: -1843423430
+      Prefabs Teclado_16: -392286496
+      Prefabs Teclado_17: -954637521
+      Prefabs Teclado_18: 280530416
+      Prefabs Teclado_19: 1627271780
+      Prefabs Teclado_2: -872917476
+      Prefabs Teclado_20: -649336218
+      Prefabs Teclado_21: 1561477662
+      Prefabs Teclado_22: -64838828
+      Prefabs Teclado_23: 1590344951
+      Prefabs Teclado_24: 713559015
+      Prefabs Teclado_25: 1616412922
+      Prefabs Teclado_26: 920309609
+      Prefabs Teclado_27: -1652233886
+      Prefabs Teclado_28: 1267656346
+      Prefabs Teclado_29: 153933707
+      Prefabs Teclado_3: -2027703098
+      Prefabs Teclado_30: 1392660700
+      Prefabs Teclado_31: 62222619
+      Prefabs Teclado_32: -983900367
+      Prefabs Teclado_33: -886496884
+      Prefabs Teclado_34: -1527352021
+      Prefabs Teclado_35: 1822958517
+      Prefabs Teclado_36: 1796467155
+      Prefabs Teclado_37: 171650876
+      Prefabs Teclado_38: -1041808097
+      Prefabs Teclado_39: -900015020
+      Prefabs Teclado_4: 785689701
+      Prefabs Teclado_40: 259899340
+      Prefabs Teclado_41: 1862912164
+      Prefabs Teclado_42: 1561436778
+      Prefabs Teclado_43: 1779449620
+      Prefabs Teclado_44: -1038427592
+      Prefabs Teclado_45: 1384825896
+      Prefabs Teclado_46: -684553253
+      Prefabs Teclado_47: -1240829646
+      Prefabs Teclado_5: -1724517530
+      Prefabs Teclado_6: 556344837
+      Prefabs Teclado_7: 1663175434
+      Prefabs Teclado_8: -526502416
+      Prefabs Teclado_9: -150144168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

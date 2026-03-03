@@ -1,0 +1,5 @@
+<map id="InvisibleBlock.CheckPiesMario" name="InvisibleBlock.CheckPiesMario">
+<area shape="rect" id="Node000001" title="Si la posicion de Mario es mas alta que la del bloque, no hay colision." alt="" coords="5,5,176,48"/>
+<area shape="rect" id="Node000002" href="$class_invisible_block.html#a8d3432eb64f2f3d6cf04dc6a8cfc9e74" title=" " alt="" coords="224,13,424,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,24,211,26,205,27,176,29"/>
+</map>

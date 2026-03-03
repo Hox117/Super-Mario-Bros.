@@ -1,0 +1,9 @@
+<map id="NuevaPartidaButton.IniciarPartida" name="NuevaPartidaButton.IniciarPartida">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,48,183,91"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="231,5,413,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,47,246,35,241,37,184,52"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="238,56,406,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,67,225,69,220,70,183,72"/>
+<area shape="rect" id="Node000004" href="$class_audio_manager.html#a38e1194ff48eb9cdc3eb10f0478dadc3" title=" " alt="" coords="247,107,397,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="183,86,247,102,241,103,183,92"/>
+</map>

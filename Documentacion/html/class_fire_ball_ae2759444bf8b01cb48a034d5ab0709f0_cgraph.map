@@ -1,0 +1,5 @@
+<map id="FireBall.Start" name="FireBall.Start">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,103,32"/>
+<area shape="rect" id="Node000002" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="151,5,318,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,16,138,18,132,19,103,21"/>
+</map>

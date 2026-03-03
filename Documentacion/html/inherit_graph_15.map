@@ -1,0 +1,7 @@
+<map id="Gráfico de jerarquía de clases" name="Gráfico de jerarquía de clases">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,31,165,57"/>
+<area shape="rect" id="Node000001" href="$class_end.html" title="Llamado desde el fin de la animación de la bandera, inicia la animación de mario dirigiendose al cast..." alt="" coords="247,5,291,32"/>
+<area shape="poly" id="edge58_Node000000_Node000001" title=" " alt="" coords="180,28,249,21,244,22,181,33"/>
+<area shape="rect" id="Node000002" href="$class_explode_fire_ball.html" title="Clase llamada desde una animación que destruye el objeto FireBall." alt="" coords="213,56,325,83"/>
+<area shape="poly" id="edge59_Node000000_Node000002" title=" " alt="" coords="180,54,215,62,210,62,180,60"/>
+</map>

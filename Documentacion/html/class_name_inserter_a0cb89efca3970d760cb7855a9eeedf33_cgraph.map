@@ -1,0 +1,18 @@
+<map id="NameInserter.OnButtonPressed" name="NameInserter.OnButtonPressed">
+<area shape="rect" id="Node000001" title="En base al nombre del boton presionado se interactua de una forma u otra con el teclado." alt="" coords="5,107,213,133"/>
+<area shape="rect" id="Node000002" href="$class_name_inserter.html#afb1ad016fdbe168e96b2e097b4cc1c27" title="Cambia el string del slot." alt="" coords="261,5,443,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,104,190,73,260,42,283,36,278,38,262,46,192,78,136,108"/>
+<area shape="rect" id="Node000003" href="$class_name_inserter.html#a32b5459c94f97a2d02fb645b4ef15a72" title="Se inserta la puntuación en la lista junto con el nombre creado y se desactiva." alt="" coords="283,56,420,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="176,104,272,85,267,88,178,109"/>
+<area shape="rect" id="Node000005" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="268,107,436,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="213,117,255,119,250,121,214,123"/>
+<area shape="rect" id="Node000006" href="$class_name_inserter.html#a892c59d50272586cae024892a9af0bd6" title="Selecciona el slot de la derecha." alt="" coords="266,157,438,200"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="167,131,253,153,248,155,167,137"/>
+<area shape="rect" id="Node000008" href="$class_name_inserter.html#a5cfa208eccc389a9ce84e393383e9a6f" title="Selecciona el slot de la izquierda." alt="" coords="266,224,438,267"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="131,131,189,169,262,210,275,218,270,217,259,214,186,173,130,136"/>
+<area shape="rect" id="Node000004" href="$class_name_inserter.html#a35bb6a095af9eb7d7d3a7d2ace6e8f2f" title="Obtiene el nombre generado por los slots." alt="" coords="512,56,673,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="420,67,500,69,494,70,421,72"/>
+<area shape="rect" id="Node000007" href="$class_name_inserter.html#a579a1cfbdb9fb168e3679ae3e79fa2bd" title="Indica cual slot es seleccionado." alt="" coords="491,199,694,225"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="438,188,479,196,474,196,438,193"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="438,231,474,228,479,228,439,236"/>
+</map>

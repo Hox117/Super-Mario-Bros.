@@ -1,0 +1,7 @@
+<map id="VidaExtra" name="VidaExtra">
+<area shape="rect" id="Node000001" title="Clase del objeto 1UP que gestiona su movimiento y su interacción con Mario." alt="" coords="22,155,100,181"/>
+<area shape="rect" id="Node000002" href="$class_i_move.html" title="Clase Base que define el movimiento de un elemento." alt="" coords="32,80,90,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,121,64,155,58,154,59,124"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="62,45,64,80,58,79,60,50"/>
+</map>

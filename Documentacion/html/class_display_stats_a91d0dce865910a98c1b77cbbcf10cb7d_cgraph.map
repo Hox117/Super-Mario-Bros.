@@ -1,0 +1,9 @@
+<map id="DisplayStats.contarPuntos" name="DisplayStats.contarPuntos">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,183,83"/>
+<area shape="rect" id="Node000002" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="231,5,423,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,53,250,35,245,37,160,58"/>
+<area shape="rect" id="Node000003" href="$class_display_stats.html#a8aba0db338ee6697318a24a4be61f90d" title=" " alt="" coords="236,56,418,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,67,223,69,218,70,183,72"/>
+<area shape="rect" id="Node000004" href="$class_display_stats.html#ad9d814f9d9638f7a643c1b78c1717660" title=" " alt="" coords="233,107,420,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="159,81,250,102,245,104,159,86"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="BrickBlock.hitAnim" name="BrickBlock.hitAnim">
+<area shape="rect" id="Node000001" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="5,56,138,83"/>
+<area shape="rect" id="Node000002" href="$class_brick_block.html#a759c76c1cef8f28e506351e77a519191" title=" " alt="" coords="186,5,382,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,53,212,35,208,38,132,58"/>
+<area shape="rect" id="Node000003" href="$class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="199,56,368,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,67,186,69,181,70,138,72"/>
+<area shape="rect" id="Node000004" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="200,107,368,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="131,81,212,102,207,103,130,86"/>
+</map>

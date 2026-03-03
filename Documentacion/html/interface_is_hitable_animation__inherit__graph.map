@@ -1,0 +1,18 @@
+<map id="IsHitableAnimation" name="IsHitableAnimation">
+<area shape="rect" id="Node000001" title="Interfaz que define que un objeto es golpeable." alt="" coords="152,5,284,32"/>
+<area shape="rect" id="Node000002" href="$class_block_base.html" title="Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas." alt="" coords="23,80,107,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,41,93,82,90,77,179,37"/>
+<area shape="rect" id="Node000006" href="$class_goomba.html" title="Clase del objeto goomba, gestiona su movimiento, y si checkHit es activada muere." alt="" coords="131,80,201,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="202,43,177,81,173,78,199,47"/>
+<area shape="rect" id="Node000007" href="$class_koopa_base.html" title="Clase del objeto KoopaVerde, gestiona su movimiento, y sus estaodos al ser golpeado." alt="" coords="226,80,314,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="237,42,264,80,259,80,235,47"/>
+<area shape="rect" id="Node000008" href="$class_koopa_rojo.html" title="Clase del objeto KoopaRojo hija de Koopa Base, agrega un sistema detección del suelo." alt="" coords="277,155,362,181"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="276,36,306,54,328,79,335,99,336,120,327,156,322,153,330,119,330,99,324,81,303,58,276,41"/>
+<area shape="rect" id="Node000003" href="$class_brick_block.html" title="Clase del Bloque Question Block proveniente de Block Base. –Agrega sistema de generación de Objetos." alt="" coords="5,155,90,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="59,120,53,155,48,153,57,125"/>
+<area shape="rect" id="Node000004" href="$class_question_block.html" title="Clase del Bloque Question Block proveniente de Block Base. –Agrega sistema de generación de Objetos." alt="" coords="114,155,221,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="96,113,152,153,147,155,95,119"/>
+<area shape="rect" id="Node000005" href="$class_invisible_block.html" title="Clase del Bloque Invisible Block proveniente de Question Block. –Comprueba la posicion de los pies de..." alt="" coords="116,229,219,256"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="169,195,170,230,165,228,166,199"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="288,117,314,155,308,154,286,122"/>
+</map>

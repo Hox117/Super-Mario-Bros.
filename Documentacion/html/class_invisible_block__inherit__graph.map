@@ -1,0 +1,11 @@
+<map id="InvisibleBlock" name="InvisibleBlock">
+<area shape="rect" id="Node000001" title="Clase del Bloque Invisible Block proveniente de Question Block. –Comprueba la posicion de los pies de..." alt="" coords="82,229,184,256"/>
+<area shape="rect" id="Node000002" href="$class_question_block.html" title="Clase del Bloque Question Block proveniente de Block Base. –Agrega sistema de generación de Objetos." alt="" coords="80,155,186,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,195,135,230,131,228,131,199"/>
+<area shape="rect" id="Node000003" href="$class_block_base.html" title="Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas." alt="" coords="91,80,175,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,120,136,155,130,153,132,125"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="84,41,123,79,118,80,84,46"/>
+<area shape="rect" id="Node000005" href="$interface_is_hitable_animation.html" title="Interfaz que define que un objeto es golpeable." alt="" coords="141,5,272,32"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="181,45,148,81,144,78,184,41"/>
+</map>

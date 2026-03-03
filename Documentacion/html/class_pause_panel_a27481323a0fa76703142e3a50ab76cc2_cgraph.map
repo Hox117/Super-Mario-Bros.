@@ -1,0 +1,5 @@
+<map id="PausePanel.OnPauseUp" name="PausePanel.OnPauseUp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,172,32"/>
+<area shape="rect" id="Node000002" href="$class_pause_panel.html#aab14623f4f611065c1384c4172593ce1" title=" " alt="" coords="220,5,398,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,16,207,19,202,19,172,21"/>
+</map>

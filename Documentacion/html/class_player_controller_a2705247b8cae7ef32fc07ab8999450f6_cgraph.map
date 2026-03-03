@@ -1,0 +1,5 @@
+<map id="PlayerController.ChangeDirAnim" name="PlayerController.ChangeDirAnim">
+<area shape="rect" id="Node000001" title="Establece la animacion de cambiar direccion." alt="" coords="5,5,216,32"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="264,5,452,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,16,251,19,245,19,216,21"/>
+</map>

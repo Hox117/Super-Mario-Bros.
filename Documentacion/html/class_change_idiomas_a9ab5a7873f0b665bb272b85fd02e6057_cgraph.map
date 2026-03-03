@@ -1,0 +1,13 @@
+<map id="ChangeIdiomas.Espanol" name="ChangeIdiomas.Espanol">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,169,57"/>
+<area shape="rect" id="Node000002" href="$class_configuration.html#af07ceff17c5bfde29ab53195fabf94fc" title=" " alt="" coords="217,5,407,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,32,204,31,198,32,170,37"/>
+<area shape="rect" id="Node000005" href="$class_change_idiomas.html#a9c2432b79bfe817bc8060571ebfd43be" title=" " alt="" coords="225,56,398,83"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="169,51,212,58,207,58,169,56"/>
+<area shape="rect" id="Node000003" href="$classi18n.html#ae880ce2ce6d836f54e13d8e24b70d233" title="Cambia el diccionario de traducciones." alt="" coords="464,5,614,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="407,16,450,18,445,19,408,21"/>
+<area shape="rect" id="Node000004" href="$classi18n.html#addecae6c92673a8de7246288dbe0f4db" title="Crea un diccionario usando los objetos TranslateItem como referencia." alt="" coords="670,5,839,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="614,16,657,19,652,19,614,21"/>
+<area shape="rect" id="Node000006" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="455,56,622,83"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="399,67,442,69,437,69,399,72"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="PlayerController.JumpMario" name="PlayerController.JumpMario">
+<area shape="rect" id="Node000001" title="Ejecuta el salto del mario." alt="" coords="5,31,188,57"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="236,5,424,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,32,223,30,217,31,188,37"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="246,56,414,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="188,51,233,58,228,59,188,57"/>
+</map>

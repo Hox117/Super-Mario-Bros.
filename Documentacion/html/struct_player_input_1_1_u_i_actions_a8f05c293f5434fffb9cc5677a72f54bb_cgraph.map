@@ -1,0 +1,5 @@
+<map id="PlayerInput.UIActions.Disable" name="PlayerInput.UIActions.Disable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,203,32"/>
+<area shape="rect" id="Node000002" href="$struct_player_input_1_1_u_i_actions.html#ae218940ea514b73cd9909dcee3980a5a" title="Provides access to the underlying input action map instance." alt="" coords="251,5,425,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,16,237,19,232,19,203,21"/>
+</map>

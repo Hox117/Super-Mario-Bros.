@@ -1,0 +1,85 @@
+{
+    "translations": [
+        {
+            "key": "_NewPlay",
+            "valor": "New Play"
+        },
+        {
+            "key": "_Config",
+            "valor": "Configuration"
+        },
+        {
+            "key": "_Exit",
+            "valor": "Exit"
+        },
+        {
+            "key": "_Difficulty",
+            "valor": "Difficulty"
+        },
+        {
+            "key": "_Lang",
+            "valor": "Language"
+        },
+
+        {
+            "key": "_Easy",
+            "valor": "Easy"
+        },
+        {
+            "key": "_Normal",
+            "valor": "Normal"
+        },
+        {
+            "key": "_Hard",
+            "valor": "Hard"
+        },
+        {
+            "key": "_ESP",
+            "valor": "Spanish"
+        },
+        {
+            "key": "_ENG",
+            "valor": "English"
+        },
+        {
+            "key": "_NYA",
+            "valor": "Nya"
+        },
+        {
+            "key": "_Time",
+            "valor": "Time"
+        },
+        {
+            "key": "_ExitGame",
+            "valor": "Exit the game"
+        },
+        {
+            "key": "_ReturnMenu",
+            "valor": "Return to Menu"
+        },
+        {
+            "key": "_TotalPoints",
+            "valor": "Total Points"
+        },
+        {
+            "key": "_TotalTime",
+            "valor": "Total Time"
+        },
+        {
+            "key": "_Name",
+            "valor": "Name"
+        },
+        {
+            "key": "_GameOver",
+            "valor": "Game Over"
+        },
+        {
+            "key": "_Score",
+            "valor": "Score"
+        },
+        {
+            "key": "_ScoreTable",
+            "valor": "Score Table"
+        }
+    ]
+}

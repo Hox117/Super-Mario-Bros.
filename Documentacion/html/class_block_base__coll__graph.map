@@ -1,0 +1,10 @@
+<map id="BlockBase" name="BlockBase">
+<area shape="rect" id="Node000001" title="Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas." alt="" coords="64,180,148,207"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,45,73,107,87,147,102,180,97,180,82,149,68,109,61,49"/>
+<area shape="rect" id="Node000004" href="$class_coin.html" title="Clase del objeto Moneda y sus derivados." alt="" coords="82,81,130,108"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="77,42,101,81,96,81,76,48"/>
+<area shape="rect" id="Node000003" href="$interface_is_hitable_animation.html" title="Interfaz que define que un objeto es golpeable." alt="" coords="154,81,285,108"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="198,118,156,158,125,182,123,177,153,154,194,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="108,122,109,181,104,179,104,125"/>
+</map>

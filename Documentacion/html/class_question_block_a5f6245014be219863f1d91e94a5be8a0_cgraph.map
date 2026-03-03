@@ -1,0 +1,13 @@
+<map id="QuestionBlock.CheckHit" name="QuestionBlock.CheckHit">
+<area shape="rect" id="Node000001" title="Código que ejecuta la lógica de golpeo." alt="" coords="5,43,171,69"/>
+<area shape="rect" id="Node000002" href="$class_question_block.html#a6050b5ca38077ea7fc24df0af150d850" title=" " alt="" coords="219,5,400,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,42,205,40,200,42,171,48"/>
+<area shape="rect" id="Node000003" href="$class_question_block.html#a39a82a09a54d4dfca4d533cae9b0de2e" title="Crea el objeto y lo activa para que pueda hacer su lógica tras unos segundos." alt="" coords="221,72,398,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,64,208,71,203,72,171,70"/>
+<area shape="rect" id="Node000004" href="$class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="466,47,598,73"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="398,73,452,69,447,70,398,78"/>
+<area shape="rect" id="Node000006" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="448,97,615,124"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="398,93,435,99,430,99,398,98"/>
+<area shape="rect" id="Node000005" href="$class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="663,47,833,73"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="598,57,650,60,645,60,598,63"/>
+</map>

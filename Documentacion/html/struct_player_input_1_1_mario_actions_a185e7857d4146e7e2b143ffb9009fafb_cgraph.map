@@ -1,0 +1,5 @@
+<map id="PlayerInput.MarioActions.Disable" name="PlayerInput.MarioActions.Disable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,177,48"/>
+<area shape="rect" id="Node000002" href="$struct_player_input_1_1_mario_actions.html#acdcba838d08be53d9805af3b799e5981" title="Provides access to the underlying input action map instance." alt="" coords="225,13,417,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,24,212,26,206,27,177,29"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="PuntosDrop.Init" name="PuntosDrop.Init">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,118,32"/>
+<area shape="rect" id="Node000002" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="166,5,354,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,16,153,18,147,19,118,21"/>
+</map>

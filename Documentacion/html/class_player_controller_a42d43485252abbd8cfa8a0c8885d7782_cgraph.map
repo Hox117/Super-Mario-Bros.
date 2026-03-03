@@ -1,0 +1,7 @@
+<map id="PlayerController.MoveMario" name="PlayerController.MoveMario">
+<area shape="rect" id="Node000001" title="Mueve al jugador lateralmente." alt="" coords="5,5,188,32"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a27d6bd6d5263124143e5a4c7d1941f90" title="Frena al jugador." alt="" coords="236,5,419,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,16,223,19,218,19,188,21"/>
+<area shape="rect" id="Node000003" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="467,5,655,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="419,16,454,19,449,19,419,21"/>
+</map>

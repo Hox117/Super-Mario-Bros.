@@ -1,0 +1,25 @@
+<map id="PlayerInput.MarioActions.SetCallbacks" name="PlayerInput.MarioActions.SetCallbacks">
+<area shape="rect" id="Node000001" title="Replaces all existing callback instances and previously registered input action callbacks associated ..." alt="" coords="5,172,177,215"/>
+<area shape="rect" id="Node000002" href="$struct_player_input_1_1_mario_actions.html#a127ff8110490770be359e1083f05b419" title="Adds InputAction.started, InputAction.performed and InputAction.canceled callbacks provided via &#160;on a..." alt="" coords="225,139,396,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,178,211,174,207,177,178,183"/>
+<area shape="rect" id="Node000009" href="$struct_player_input_1_1_mario_actions.html#a12453f8bb0dd8cad172721d13431b421" title="Removes InputAction.started, InputAction.performed and InputAction.canceled callbacks provided via &#160;o..." alt="" coords="225,205,396,248"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="176,204,211,210,207,212,177,209"/>
+<area shape="rect" id="Node000003" href="$interface_player_input_1_1_i_mario_actions.html#a7e8dcc16828d194fe530d7406279274b" title="Method invoked when associated input action &quot;Crouch&quot; is either UnityEngine.InputSystem...." alt="" coords="444,5,619,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,136,383,97,443,58,456,54,451,56,445,62,386,101,338,140"/>
+<area shape="rect" id="Node000004" href="$interface_player_input_1_1_i_mario_actions.html#a3ba1917a9f6ebc56c2f71909213a4144" title="Method invoked when associated input action &quot;Fireball&quot; is either UnityEngine.InputSystem...." alt="" coords="444,72,619,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="382,136,446,119,441,121,384,141"/>
+<area shape="rect" id="Node000005" href="$interface_player_input_1_1_i_mario_actions.html#a6c12e675fb7eb3e92105e0572e907ec7" title="Method invoked when associated input action &quot;Jump&quot; is either UnityEngine.InputSystem...." alt="" coords="444,139,619,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="396,157,431,159,426,161,397,163"/>
+<area shape="rect" id="Node000006" href="$interface_player_input_1_1_i_mario_actions.html#a7d3e308576ae506cae92ac2f375a9ae8" title="Method invoked when associated input action &quot;Move&quot; is either UnityEngine.InputSystem...." alt="" coords="444,205,619,248"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="383,179,446,200,441,201,383,184"/>
+<area shape="rect" id="Node000007" href="$interface_player_input_1_1_i_mario_actions.html#a7e8478116ea675621e3ca0e6aeabdc8d" title="Method invoked when associated input action &quot;Pause&quot; is either UnityEngine.InputSystem...." alt="" coords="444,272,619,315"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="378,179,398,191,414,209,422,226,431,242,446,258,452,264,447,263,442,262,426,245,418,228,409,212,394,195,378,185"/>
+<area shape="rect" id="Node000008" href="$interface_player_input_1_1_i_mario_actions.html#a2ad614346e325cd6293b2a87539dd4b3" title="Method invoked when associated input action &quot;Run&quot; is either UnityEngine.InputSystem...." alt="" coords="444,339,619,381"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="382,179,398,191,411,209,418,226,423,260,427,293,433,309,446,325,449,330,444,328,442,328,429,311,422,294,417,260,413,228,407,212,394,195,381,184"/>
+<area shape="poly" id="edge9_Node000009_Node000003" title=" " alt="" coords="380,203,394,191,407,175,413,159,417,126,422,93,429,75,442,58,444,59,449,56,446,62,433,78,427,94,423,127,418,160,411,178,398,195,383,207"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="377,202,394,191,409,175,418,159,426,142,442,125,447,124,452,121,446,129,431,145,422,161,414,178,398,195,379,207"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="382,202,446,185,441,187,384,207"/>
+<area shape="poly" id="edge12_Node000009_Node000006" title=" " alt="" coords="396,224,431,226,426,227,397,229"/>
+<area shape="poly" id="edge13_Node000009_Node000007" title=" " alt="" coords="383,246,446,267,441,267,383,251"/>
+<area shape="poly" id="edge14_Node000009_Node000008" title=" " alt="" coords="337,246,386,285,445,324,456,332,451,331,443,329,383,289,335,251"/>
+</map>

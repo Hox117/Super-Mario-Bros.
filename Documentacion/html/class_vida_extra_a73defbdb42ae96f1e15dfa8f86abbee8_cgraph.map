@@ -1,0 +1,5 @@
+<map id="VidaExtra.Activate" name="VidaExtra.Activate">
+<area shape="rect" id="Node000001" title="Permite al objeto interactuar con el entorno." alt="" coords="5,5,136,32"/>
+<area shape="rect" id="Node000002" href="$class_vida_extra.html#a6c323c583d78cdffe126889726618730" title=" " alt="" coords="184,5,323,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,16,171,18,165,19,136,21"/>
+</map>

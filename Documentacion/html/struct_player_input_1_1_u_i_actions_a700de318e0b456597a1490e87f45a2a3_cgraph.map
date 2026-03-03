@@ -1,0 +1,25 @@
+<map id="PlayerInput.UIActions.SetCallbacks" name="PlayerInput.UIActions.SetCallbacks">
+<area shape="rect" id="Node000001" title="Replaces all existing callback instances and previously registered input action callbacks associated ..." alt="" coords="5,172,179,215"/>
+<area shape="rect" id="Node000002" href="$struct_player_input_1_1_u_i_actions.html#aad59f5342e95001106dd21db5a331468" title="Adds InputAction.started, InputAction.performed and InputAction.canceled callbacks provided via &#160;on a..." alt="" coords="245,139,422,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,179,232,173,227,176,180,184"/>
+<area shape="rect" id="Node000009" href="$struct_player_input_1_1_u_i_actions.html#ab0f5b1ef5fa83eff957b0d736b8fdb9c" title="Removes InputAction.started, InputAction.performed and InputAction.canceled callbacks provided via &#160;o..." alt="" coords="227,205,440,248"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="179,203,213,209,209,211,180,208"/>
+<area shape="rect" id="Node000003" href="$interface_player_input_1_1_i_u_i_actions.html#a72aaebd37713529de3386ea414d4e7e1" title="Method invoked when associated input action &quot;Advance&quot; is either UnityEngine.InputSystem...." alt="" coords="488,5,662,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="363,136,419,97,487,58,501,53,497,56,489,62,422,102,366,140"/>
+<area shape="rect" id="Node000004" href="$interface_player_input_1_1_i_u_i_actions.html#ae44a3322a4666204036207f8f709ef08" title="Method invoked when associated input action &quot;Cancel&quot; is either UnityEngine.InputSystem...." alt="" coords="488,72,662,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="412,136,483,118,478,120,414,141"/>
+<area shape="rect" id="Node000005" href="$interface_player_input_1_1_i_u_i_actions.html#a0ae5a337ba76920fff852e8f92cc7f6f" title="Method invoked when associated input action &quot;Navigate&quot; is either UnityEngine.InputSystem...." alt="" coords="488,139,662,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="421,157,475,159,470,161,423,163"/>
+<area shape="rect" id="Node000006" href="$interface_player_input_1_1_i_u_i_actions.html#a9a37ba948481f3370274e50b300e1812" title="Method invoked when associated input action &quot;Pause&quot; is either UnityEngine.InputSystem...." alt="" coords="488,205,662,248"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="413,179,483,200,478,201,413,184"/>
+<area shape="rect" id="Node000007" href="$interface_player_input_1_1_i_u_i_actions.html#a72f2b8e627c8c0e8704d741377540625" title="Method invoked when associated input action &quot;PauseDown&quot; is either UnityEngine.InputSystem...." alt="" coords="488,272,662,315"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="421,179,442,191,458,208,467,225,475,242,490,258,496,264,491,263,486,262,470,245,462,227,454,211,438,195,420,184"/>
+<area shape="rect" id="Node000008" href="$interface_player_input_1_1_i_u_i_actions.html#a459c1159f4f63646279ebb531ad45cf2" title="Method invoked when associated input action &quot;PauseUp&quot; is either UnityEngine.InputSystem...." alt="" coords="488,339,662,381"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="422,177,442,191,456,208,463,226,467,259,471,292,477,308,490,325,493,330,488,328,486,328,473,311,466,294,462,260,458,227,451,211,438,195,421,183"/>
+<area shape="poly" id="edge9_Node000009_Node000003" title=" " alt="" coords="423,203,438,191,451,176,458,160,462,127,466,93,473,76,486,58,488,59,493,56,490,62,477,78,471,94,467,128,463,161,456,178,442,195,426,207"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="419,202,438,191,454,175,462,159,470,142,486,125,491,124,496,121,490,129,475,145,467,162,458,179,442,195,422,207"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="412,202,483,185,478,187,414,207"/>
+<area shape="poly" id="edge12_Node000009_Node000006" title=" " alt="" coords="440,224,475,226,470,227,441,229"/>
+<area shape="poly" id="edge13_Node000009_Node000007" title=" " alt="" coords="413,246,483,267,478,268,413,251"/>
+<area shape="poly" id="edge14_Node000009_Node000008" title=" " alt="" coords="365,246,422,285,489,324,502,332,496,332,487,329,419,289,363,251"/>
+</map>

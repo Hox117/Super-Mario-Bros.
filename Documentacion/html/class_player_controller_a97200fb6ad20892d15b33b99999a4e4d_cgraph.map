@@ -1,0 +1,5 @@
+<map id="PlayerController.ThrowFireBall" name="PlayerController.ThrowFireBall">
+<area shape="rect" id="Node000001" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="5,5,204,32"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="252,5,456,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,16,239,19,233,19,204,21"/>
+</map>

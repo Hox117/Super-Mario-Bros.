@@ -1,0 +1,5 @@
+<map id="NameInserter.Start" name="NameInserter.Start">
+<area shape="rect" id="Node000001" title="Toma los huecos en los que se pueden insertar los textos." alt="" coords="5,5,138,32"/>
+<area shape="rect" id="Node000002" href="$class_name_inserter.html#a579a1cfbdb9fb168e3679ae3e79fa2bd" title="Indica cual slot es seleccionado." alt="" coords="186,5,389,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,16,173,18,167,19,138,21"/>
+</map>

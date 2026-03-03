@@ -1,0 +1,15 @@
+<map id="DisplayStats.contar" name="DisplayStats.contar">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,107,142,133"/>
+<area shape="rect" id="Node000002" href="$class_display_stats.html#a91d0dce865910a98c1b77cbbcf10cb7d" title=" " alt="" coords="190,69,367,96"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,105,189,98,184,100,143,110"/>
+<area shape="rect" id="Node000006" href="$class_display_stats.html#adad2884f6df23f86e93b194c6c396df6" title=" " alt="" coords="218,132,338,159"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="142,126,205,135,200,137,142,131"/>
+<area shape="rect" id="Node000003" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="425,5,617,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="326,66,414,41,448,35,443,37,416,47,327,71"/>
+<area shape="rect" id="Node000004" href="$class_display_stats.html#a8aba0db338ee6697318a24a4be61f90d" title=" " alt="" coords="430,56,612,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="367,75,418,75,412,76,368,80"/>
+<area shape="rect" id="Node000005" href="$class_display_stats.html#ad9d814f9d9638f7a643c1b78c1717660" title=" " alt="" coords="428,107,615,133"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="367,94,418,103,412,104,367,99"/>
+<area shape="rect" id="Node000007" href="$class_game_manager.html#a26edb37ac43c729db3c0a12c53d843f1" title="Guarda el tiempo transcurrido." alt="" coords="415,157,627,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="339,149,402,158,397,158,339,154"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="NameInserter.SeleccionarIzquierda" name="NameInserter.SeleccionarIzquierda">
+<area shape="rect" id="Node000001" title="Selecciona el slot de la izquierda." alt="" coords="5,5,178,48"/>
+<area shape="rect" id="Node000002" href="$class_name_inserter.html#a579a1cfbdb9fb168e3679ae3e79fa2bd" title="Indica cual slot es seleccionado." alt="" coords="226,13,429,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,24,213,26,207,27,178,29"/>
+</map>

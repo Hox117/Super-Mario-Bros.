@@ -1,0 +1,17 @@
+<map id="PlayerController.InstaKill" name="PlayerController.InstaKill">
+<area shape="rect" id="Node000001" title="Muere instantaneamente." alt="" coords="5,132,171,159"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a0b9c3803bddec47bf868888d5dd47cd5" title="Ejecuta la logica de morir." alt="" coords="245,81,384,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,129,239,110,235,113,152,134"/>
+<area shape="rect" id="Node000006" href="$class_player_controller.html#a5ce668160c5388c873c498c62b2b99d6" title="Actualiza el Estado de Mario." alt="" coords="219,157,410,184"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="170,152,205,157,200,159,171,157"/>
+<area shape="rect" id="Node000003" href="$class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="461,5,643,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="351,78,457,41,485,36,480,38,459,47,353,83"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="458,56,646,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="383,85,445,80,440,82,384,90"/>
+<area shape="rect" id="Node000005" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="468,107,636,133"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="383,99,455,109,450,110,384,105"/>
+<area shape="rect" id="Node000007" href="$class_game_manager.html#a99fe41653dd80a195cebab84153ad525" title="Registra el estado de Mario para no perderlo entre escenas." alt="" coords="459,157,645,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="410,168,446,170,441,171,411,173"/>
+<area shape="rect" id="Node000008" href="$class_player_controller.html#ad50b9b2f5d5fc5be431192640505c8c9" title="Establece la animación de conseguir la flor." alt="" coords="463,208,641,251"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="372,182,451,204,446,204,371,187"/>
+</map>

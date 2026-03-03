@@ -1,0 +1,37 @@
+<map id="BlockBase.CheckHit" name="BlockBase.CheckHit">
+<area shape="rect" id="Node000001" title="Código que ejecuta la lógica de golpeo." alt="" coords="5,44,149,71"/>
+<area shape="rect" id="Node000002" href="$class_block_base.html#ad85a1951a41b60bcb39a04056428e75d" title=" " alt="" coords="937,19,1104,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,53,922,32,921,37,149,58"/>
+<area shape="rect" id="Node000005" href="$class_block_base.html#ab1deae607e2a00f50a696ad380919f13" title=" " alt="" coords="197,69,395,96"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="149,63,184,68,179,70,150,68"/>
+<area shape="rect" id="Node000003" href="$class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="1194,19,1326,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1104,29,1181,32,1175,32,1104,35"/>
+<area shape="rect" id="Node000004" href="$class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="1392,5,1562,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1327,25,1380,25,1375,25,1327,31"/>
+<area shape="rect" id="Node000006" href="$class_block_base.html#a6a5aa16c4f2b075dc6b65107e70c5388" title="Instancia las Monedas." alt="" coords="455,69,613,96"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="395,80,442,82,437,83,396,85"/>
+<area shape="rect" id="Node000017" href="$class_block_base.html#a8a70f954a0a71996b181e78c43dc8d88" title=" " alt="" coords="443,120,625,163"/>
+<area shape="poly" id="edge18_Node000005_Node000017" title=" " alt="" coords="353,94,433,116,427,116,353,99"/>
+<area shape="rect" id="Node000007" href="$class_block_base.html#a231b7cf8d15684c3971f2d2d40c58094" title=" " alt="" coords="680,69,858,96"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="613,80,668,82,662,83,614,85"/>
+<area shape="rect" id="Node000016" href="$class_block_base.html#a18ca00d547a5cc837135912bc616b313" title=" " alt="" coords="673,120,865,147"/>
+<area shape="poly" id="edge16_Node000006_Node000016" title=" " alt="" coords="600,94,692,116,686,116,599,99"/>
+<area shape="rect" id="Node000008" href="$class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="913,95,1128,121"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="858,89,900,96,895,96,858,94"/>
+<area shape="poly" id="edge15_Node000008_Node000003" title=" " alt="" coords="1065,91,1198,51,1204,50,1066,97"/>
+<area shape="rect" id="Node000009" href="$class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="1210,95,1310,121"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1128,105,1197,108,1192,108,1129,111"/>
+<area shape="rect" id="Node000015" href="$class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="1176,145,1344,172"/>
+<area shape="poly" id="edge14_Node000008_Node000015" title=" " alt="" coords="1087,119,1182,142,1176,141,1087,125"/>
+<area shape="rect" id="Node000010" href="$class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="1397,56,1557,83"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1310,96,1381,86,1386,86,1311,102"/>
+<area shape="rect" id="Node000012" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="1393,107,1561,133"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="1311,108,1380,114,1375,115,1311,113"/>
+<area shape="rect" id="Node000013" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="1393,157,1561,184"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="1309,119,1416,153,1411,152,1309,125"/>
+<area shape="rect" id="Node000011" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="1612,56,1800,83"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1557,67,1599,69,1593,69,1558,72"/>
+<area shape="rect" id="Node000014" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="1610,157,1802,184"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1561,168,1597,171,1592,171,1561,173"/>
+<area shape="poly" id="edge17_Node000016_Node000008" title=" " alt="" coords="865,121,894,121,900,120,865,126"/>
+</map>

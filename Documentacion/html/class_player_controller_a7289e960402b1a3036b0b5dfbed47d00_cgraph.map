@@ -1,0 +1,7 @@
+<map id="PlayerController.Estrella" name="PlayerController.Estrella">
+<area shape="rect" id="Node000001" title="Cancela el estado de estrella conforme al tiempo." alt="" coords="5,31,168,57"/>
+<area shape="rect" id="Node000002" href="$class_audio_manager.html#a59b1235a23a55ad3df569a1d4530ce3d" title=" " alt="" coords="218,5,378,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,32,205,29,200,31,168,37"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a87102b8c1e6201dc325adafebbe47394" title=" " alt="" coords="216,56,380,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,51,203,57,197,58,168,56"/>
+</map>

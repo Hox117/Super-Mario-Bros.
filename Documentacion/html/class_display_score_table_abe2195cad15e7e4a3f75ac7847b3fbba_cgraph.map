@@ -1,0 +1,7 @@
+<map id="DisplayScoreTable.PreviousPage" name="DisplayScoreTable.PreviousPage">
+<area shape="rect" id="Node000001" title="Vuelve a la página anterior." alt="" coords="5,35,221,61"/>
+<area shape="rect" id="Node000002" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="275,5,442,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,33,262,30,257,31,221,38"/>
+<area shape="rect" id="Node000003" href="$class_display_score_table.html#ad898569563d6f49ccf35ba6a205cbd52" title="Actualiza la tabla." alt="" coords="269,56,449,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,58,256,65,250,65,221,64"/>
+</map>

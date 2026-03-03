@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['textmeshpro_0',['textMeshPro',['../class_puntos_drop.html#aaba9234ff063e2874ffbdcb3e3f0ccb1',1,'PuntosDrop']]],
+  ['textopagina_1',['textoPagina',['../class_display_score_table.html#a227e809dd57f429b02d8dbb0a6feaabc',1,'DisplayScoreTable']]],
+  ['throwfireball_2',['ThrowFireBall',['../class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d',1,'PlayerController']]],
+  ['tiempodisplay_3',['TiempoDisplay',['../class_display_stats.html#a86f21453c0b377a408b2905f5ed7d4a4',1,'DisplayStats']]],
+  ['tiempohastacancelarracha_4',['TiempoHastaCancelarRacha',['../class_player_controller.html#a0a87d992fedfd89068cb571225196f72',1,'PlayerController']]],
+  ['tiempototal_5',['TiempoTotal',['../class_game_manager.html#a35dcb12d6cb6f59a8169d1b82c967b1b',1,'GameManager']]],
+  ['tiempototal_6',['tiempoTotal',['../class_display_final_stats.html#a7c8ea96653053305059821926e2dcf66',1,'DisplayFinalStats']]],
+  ['toanotherlevel_7',['ToAnotherLevel',['../_nombre_niveles_8cs.html#a7a56cd37f5c47f2da14f4b33556126d1a80f9f59861747f1f0653d9489e283d79',1,'NombreNiveles.cs']]],
+  ['toanotherzone_8',['ToAnotherZone',['../_nombre_niveles_8cs.html#a7a56cd37f5c47f2da14f4b33556126d1ab7261d7246f2bd204355cc49c1a9b614',1,'NombreNiveles.cs']]],
+  ['togglepause_9',['TogglePause',['../class_pause_panel.html#ab008a7d7d27a78b13cd8fc2b60593794',1,'PausePanel']]],
+  ['toscoretable_10',['ToScoreTable',['../class_to_score_table.html',1,'']]],
+  ['toscoretable_2ecs_11',['ToScoreTable.cs',['../_to_score_table_8cs.html',1,'']]],
+  ['totaltime_12',['TotalTime',['../class_score_entry.html#a4185bd37e114fa2d3353e7d47d6b9608',1,'ScoreEntry']]],
+  ['translateitem_13',['TranslateItem',['../class_translate_item.html',1,'']]],
+  ['translateitem_2ecs_14',['TranslateItem.cs',['../_translate_item_8cs.html',1,'']]],
+  ['translationdto_2ecs_15',['TranslationDTO.cs',['../_translation_d_t_o_8cs.html',1,'']]],
+  ['translations_16',['translations',['../class_translations_d_t_o.html#a3743732c88537147c38235d45f3031c2',1,'TranslationsDTO']]],
+  ['translationsdictionary_17',['translationsDictionary',['../classi18n.html#a9ac59a9fc6067a1a4e54ec5ff9e6b058',1,'i18n']]],
+  ['translationsdto_18',['TranslationsDTO',['../class_translations_d_t_o.html',1,'']]],
+  ['tuberia_19',['Tuberia',['../class_tuberia.html',1,'']]],
+  ['tuberia_2ecs_20',['Tuberia.cs',['../_tuberia_8cs.html',1,'']]]
+];

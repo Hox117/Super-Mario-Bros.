@@ -1,0 +1,2146 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Super Mario Bros.: Referencia de la clase PlayerController</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="SMBingame.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Super Mario Bros.
+   </div>
+   <div id="projectbrief">Proyecto realizado por Gabriel Arráez García.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_player_controller.html','','class_player_controller-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia de la clase PlayerController</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Clase del objeto Mario que gestiona toda la lógica del jugador y la gestión de los hijos de este.  
+ <a href="#details">Más...</a></p>
+<div class="dynheader">
+Diagrama de herencia de PlayerController</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller__inherit__graph.png" border="0" usemap="#a_player_controller_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="a_player_controller_inherit__map" id="a_player_controller_inherit__map">
+<area shape="rect" title="Clase del objeto Mario que gestiona toda la lógica del jugador y la gestión de los hijos de este." alt="" coords="5,80,120,107"/>
+<area shape="rect" title=" " alt="" coords="7,5,118,32"/>
+<area shape="poly" title=" " alt="" coords="64,46,65,80,60,79,61,50"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">leyenda</a>]</span></center></div>
+<div class="dynheader">
+Diagrama de colaboración de PlayerController:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller__coll__graph.png" border="0" usemap="#a_player_controller_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="a_player_controller_coll__map" id="a_player_controller_coll__map">
+<area shape="rect" title="Clase del objeto Mario que gestiona toda la lógica del jugador y la gestión de los hijos de este." alt="" coords="5,80,120,107"/>
+<area shape="rect" title=" " alt="" coords="7,5,118,32"/>
+<area shape="poly" title=" " alt="" coords="64,46,65,80,60,79,61,50"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">leyenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Métodos públicos</h2></td></tr>
+<tr class="memitem:ac9c4a4687f94c143ea1ca647d7e051ca" id="r_ac9c4a4687f94c143ea1ca647d7e051ca"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac9c4a4687f94c143ea1ca647d7e051ca">GetIsOnGround</a> ()</td></tr>
+<tr class="memdesc:ac9c4a4687f94c143ea1ca647d7e051ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devuelve la variable IsOnground a elementos externos.  <br /></td></tr>
+<tr class="memitem:a5ce668160c5388c873c498c62b2b99d6" id="r_a5ce668160c5388c873c498c62b2b99d6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5ce668160c5388c873c498c62b2b99d6">UpdateState</a> (<a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18">EstadosMario</a> state)</td></tr>
+<tr class="memdesc:a5ce668160c5388c873c498c62b2b99d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actualiza el Estado de Mario.  <br /></td></tr>
+<tr class="memitem:ab8918a4d28c012267fd12a5e43512c3c" id="r_ab8918a4d28c012267fd12a5e43512c3c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab8918a4d28c012267fd12a5e43512c3c">SetInitialState</a> (<a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18">EstadosMario</a> state)</td></tr>
+<tr class="memdesc:ab8918a4d28c012267fd12a5e43512c3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Establece el estado de mario al crearse el objeto.  <br /></td></tr>
+<tr class="memitem:ab870ad4fc1b981c8eb1f1dc745398cb8" id="r_ab870ad4fc1b981c8eb1f1dc745398cb8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab870ad4fc1b981c8eb1f1dc745398cb8">Hitted</a> ()</td></tr>
+<tr class="memdesc:ab870ad4fc1b981c8eb1f1dc745398cb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambia de estado o muere.  <br /></td></tr>
+<tr class="memitem:a261bce138ad25ae4f5eeebd66dfa7a89" id="r_a261bce138ad25ae4f5eeebd66dfa7a89"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a261bce138ad25ae4f5eeebd66dfa7a89">InstaKill</a> ()</td></tr>
+<tr class="memdesc:a261bce138ad25ae4f5eeebd66dfa7a89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muere instantaneamente.  <br /></td></tr>
+<tr class="memitem:a7289e960402b1a3036b0b5dfbed47d00" id="r_a7289e960402b1a3036b0b5dfbed47d00"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a7289e960402b1a3036b0b5dfbed47d00">Estrella</a> ()</td></tr>
+<tr class="memdesc:a7289e960402b1a3036b0b5dfbed47d00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancela el estado de estrella conforme al tiempo.  <br /></td></tr>
+<tr class="memitem:ac9d0bbec2ddb298e745f1e8a1c93e2cf" id="r_ac9d0bbec2ddb298e745f1e8a1c93e2cf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac9d0bbec2ddb298e745f1e8a1c93e2cf">WinBandera</a> ()</td></tr>
+<tr class="memdesc:ac9d0bbec2ddb298e745f1e8a1c93e2cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ejecuta la logica al ganar tocando la bandera.  <br /></td></tr>
+<tr class="memitem:a042d5d2bf274debe9d65858bcb5729a7" id="r_a042d5d2bf274debe9d65858bcb5729a7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a042d5d2bf274debe9d65858bcb5729a7">QuitarAnimacionBandera</a> ()</td></tr>
+<tr class="memdesc:a042d5d2bf274debe9d65858bcb5729a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Anima hacia la derecha al jugador tras ser llamado en la animacion del objeto <a class="el" href="class_bandera.html" title="clase que gestiona el objeto bandera y ejecuta el fin del nivel">Bandera</a>.  <br /></td></tr>
+<tr class="memitem:a69127824309df48c0afd374a66658be7" id="r_a69127824309df48c0afd374a66658be7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a69127824309df48c0afd374a66658be7">AnimacionDerecha</a> ()</td></tr>
+<tr class="memdesc:a69127824309df48c0afd374a66658be7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Anima movimiento hacia la derecha al jugador.  <br /></td></tr>
+<tr class="memitem:ae98496a095d1f283dac460cc7b25de37" id="r_ae98496a095d1f283dac460cc7b25de37"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae98496a095d1f283dac460cc7b25de37">AnimacionTuberiaDown</a> ()</td></tr>
+<tr class="memdesc:ae98496a095d1f283dac460cc7b25de37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ejecuta la propiedades necesarias para la animación de bajada de la tuberia.  <br /></td></tr>
+<tr class="memitem:ac08f3e14c643357d09f58f80b3e99acf" id="r_ac08f3e14c643357d09f58f80b3e99acf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac08f3e14c643357d09f58f80b3e99acf">Impulso</a> ()</td></tr>
+<tr class="memdesc:ac08f3e14c643357d09f58f80b3e99acf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ejecuta un impulso vertical hacia arriba al ser llamado.  <br /></td></tr>
+<tr class="memitem:a4b6fcee86a66f879773d6702961e9bbc" id="r_a4b6fcee86a66f879773d6702961e9bbc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4b6fcee86a66f879773d6702961e9bbc">ChangeStatsToWin</a> ()</td></tr>
+<tr class="memdesc:a4b6fcee86a66f879773d6702961e9bbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambia las Estadísticas para poder llegar a la meta más facilmente.  <br /></td></tr>
+<tr class="memitem:a321db2a86ef68ccc5b3d04da50976ad7" id="r_a321db2a86ef68ccc5b3d04da50976ad7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a321db2a86ef68ccc5b3d04da50976ad7">ConteoRacha</a> ()</td></tr>
+<tr class="memdesc:a321db2a86ef68ccc5b3d04da50976ad7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuenta la racha de puntos hasta llegar a una vida extra.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos públicos</h2></td></tr>
+<tr class="memitem:abe19631a485f049d1c06d221cfeb758b" id="r_abe19631a485f049d1c06d221cfeb758b"><td class="memItemLeft"><a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18">EstadosMario</a>&#160;</td><td class="memItemRight"><a class="el" href="#abe19631a485f049d1c06d221cfeb758b">_estate</a> = <a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18a1b7d5726533ab525a8760351e9b5e415">EstadosMario.child</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Métodos privados</h2></td></tr>
+<tr class="memitem:a050967f0e5c2340cb21861e4c8c788a1" id="r_a050967f0e5c2340cb21861e4c8c788a1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a050967f0e5c2340cb21861e4c8c788a1">Awake</a> ()</td></tr>
+<tr class="memitem:ae1117d9c4da3193181cddad2c814e467" id="r_ae1117d9c4da3193181cddad2c814e467"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae1117d9c4da3193181cddad2c814e467">Start</a> ()</td></tr>
+<tr class="memitem:ae8bc83dffb99867a04be016473ed2c43" id="r_ae8bc83dffb99867a04be016473ed2c43"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae8bc83dffb99867a04be016473ed2c43">Update</a> ()</td></tr>
+<tr class="memitem:ae5bdb1b48571f67c3f722a58b6f404d4" id="r_ae5bdb1b48571f67c3f722a58b6f404d4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae5bdb1b48571f67c3f722a58b6f404d4">FixedUpdate</a> ()</td></tr>
+<tr class="memdesc:ae5bdb1b48571f67c3f722a58b6f404d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">-1- Comprueba si se está presionando el botón de agachar y se agacha en base a ello -2- Maneja el movimiento del jugador -3- Actualiza las animaciones -4- Actualiza algunas variables  <br /></td></tr>
+<tr class="memitem:aedee29ecf0c7749f6c7bf6bac9792b0c" id="r_aedee29ecf0c7749f6c7bf6bac9792b0c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aedee29ecf0c7749f6c7bf6bac9792b0c">ManageMovement</a> ()</td></tr>
+<tr class="memdesc:aedee29ecf0c7749f6c7bf6bac9792b0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maneja el movimiento del jugador.  <br /></td></tr>
+<tr class="memitem:a846eb5053fe7fcdc6846b03f4a555451" id="r_a846eb5053fe7fcdc6846b03f4a555451"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a846eb5053fe7fcdc6846b03f4a555451">ManageFall</a> ()</td></tr>
+<tr class="memdesc:a846eb5053fe7fcdc6846b03f4a555451"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maneja la caida.  <br /></td></tr>
+<tr class="memitem:a42d43485252abbd8cfa8a0c8885d7782" id="r_a42d43485252abbd8cfa8a0c8885d7782"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a42d43485252abbd8cfa8a0c8885d7782">MoveMario</a> ()</td></tr>
+<tr class="memdesc:a42d43485252abbd8cfa8a0c8885d7782"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mueve al jugador lateralmente.  <br /></td></tr>
+<tr class="memitem:a27d6bd6d5263124143e5a4c7d1941f90" id="r_a27d6bd6d5263124143e5a4c7d1941f90"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a27d6bd6d5263124143e5a4c7d1941f90">FrenoMario</a> ()</td></tr>
+<tr class="memdesc:a27d6bd6d5263124143e5a4c7d1941f90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frena al jugador.  <br /></td></tr>
+<tr class="memitem:a89fc1fcc048c7cdd0724a3e244735a0e" id="r_a89fc1fcc048c7cdd0724a3e244735a0e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89fc1fcc048c7cdd0724a3e244735a0e">IsOnGround</a> ()</td></tr>
+<tr class="memdesc:a89fc1fcc048c7cdd0724a3e244735a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica si el jugador se encuentra en el aire o no.  <br /></td></tr>
+<tr class="memitem:ad4b18843a5f30a1683f16d0403cfe4ba" id="r_ad4b18843a5f30a1683f16d0403cfe4ba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad4b18843a5f30a1683f16d0403cfe4ba">JumpMario</a> (InputAction.CallbackContext context)</td></tr>
+<tr class="memdesc:ad4b18843a5f30a1683f16d0403cfe4ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ejecuta el salto del mario.  <br /></td></tr>
+<tr class="memitem:a4593d681c1c9e51b53f94faef9f13091" id="r_a4593d681c1c9e51b53f94faef9f13091"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a4593d681c1c9e51b53f94faef9f13091">Invencibilidad</a> ()</td></tr>
+<tr class="memdesc:a4593d681c1c9e51b53f94faef9f13091"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se vuelve invencible por un breve periodo de tiempo.  <br /></td></tr>
+<tr class="memitem:a0b9c3803bddec47bf868888d5dd47cd5" id="r_a0b9c3803bddec47bf868888d5dd47cd5"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a0b9c3803bddec47bf868888d5dd47cd5">Die</a> ()</td></tr>
+<tr class="memdesc:a0b9c3803bddec47bf868888d5dd47cd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ejecuta la logica de morir.  <br /></td></tr>
+<tr class="memitem:a97200fb6ad20892d15b33b99999a4e4d" id="r_a97200fb6ad20892d15b33b99999a4e4d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a97200fb6ad20892d15b33b99999a4e4d">ThrowFireBall</a> (InputAction.CallbackContext context)</td></tr>
+<tr class="memdesc:a97200fb6ad20892d15b33b99999a4e4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lanza bolas de fuego si esta en el estado fire.  <br /></td></tr>
+<tr class="memitem:a1380306c4591648cd6b10b12502fda48" id="r_a1380306c4591648cd6b10b12502fda48"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a1380306c4591648cd6b10b12502fda48">RecuperarBola</a> ()</td></tr>
+<tr class="memdesc:a1380306c4591648cd6b10b12502fda48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recupera bolas a lanzar conforme al tiempo.  <br /></td></tr>
+<tr class="memitem:aaa26f085ed057ed8182c3a59d56da157" id="r_aaa26f085ed057ed8182c3a59d56da157"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaa26f085ed057ed8182c3a59d56da157">UpdateAnimations</a> ()</td></tr>
+<tr class="memdesc:aaa26f085ed057ed8182c3a59d56da157"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actualiza las animaciones de mario.  <br /></td></tr>
+<tr class="memitem:a3c46f70cc0f80d55202ad5e5f0102347" id="r_a3c46f70cc0f80d55202ad5e5f0102347"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3c46f70cc0f80d55202ad5e5f0102347">MovingAnim</a> ()</td></tr>
+<tr class="memdesc:a3c46f70cc0f80d55202ad5e5f0102347"><td class="mdescLeft">&#160;</td><td class="mdescRight">Establece la animacion de andar o estar quieto.  <br /></td></tr>
+<tr class="memitem:a2705247b8cae7ef32fc07ab8999450f6" id="r_a2705247b8cae7ef32fc07ab8999450f6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2705247b8cae7ef32fc07ab8999450f6">ChangeDirAnim</a> (SpriteRenderer sp, float freno)</td></tr>
+<tr class="memdesc:a2705247b8cae7ef32fc07ab8999450f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Establece la animacion de cambiar direccion.  <br /></td></tr>
+<tr class="memitem:ad50b9b2f5d5fc5be431192640505c8c9" id="r_ad50b9b2f5d5fc5be431192640505c8c9"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#ad50b9b2f5d5fc5be431192640505c8c9">GetFlowerAnimation</a> ()</td></tr>
+<tr class="memdesc:ad50b9b2f5d5fc5be431192640505c8c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Establece la animación de conseguir la flor.  <br /></td></tr>
+<tr class="memitem:a178e87a050c35202b7703f657e240ff8" id="r_a178e87a050c35202b7703f657e240ff8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a178e87a050c35202b7703f657e240ff8">ManageChilds</a> ()</td></tr>
+<tr class="memdesc:a178e87a050c35202b7703f657e240ff8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activa los hijos si esta en el aire.  <br /></td></tr>
+<tr class="memitem:a0a87d992fedfd89068cb571225196f72" id="r_a0a87d992fedfd89068cb571225196f72"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a0a87d992fedfd89068cb571225196f72">TiempoHastaCancelarRacha</a> ()</td></tr>
+<tr class="memdesc:a0a87d992fedfd89068cb571225196f72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Si se pasa el tiempo la racha se cancela.  <br /></td></tr>
+<tr class="memitem:ac3bf9be5c5e43b8746597f149cc14cb7" id="r_ac3bf9be5c5e43b8746597f149cc14cb7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac3bf9be5c5e43b8746597f149cc14cb7">OnCollisionEnter2D</a> (Collision2D collision)</td></tr>
+<tr class="memdesc:ac3bf9be5c5e43b8746597f149cc14cb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gestiona las colisiones con el enemigo cuando se encuentra en el estado estrella.  <br /></td></tr>
+<tr class="memitem:a1fd4f25abe3faac6e78e788e9862ad38" id="r_a1fd4f25abe3faac6e78e788e9862ad38"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1fd4f25abe3faac6e78e788e9862ad38">OnDestroy</a> ()</td></tr>
+<tr class="memdesc:a1fd4f25abe3faac6e78e788e9862ad38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se desuscribe de los controles al ser destruido.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos privados</h2></td></tr>
+<tr class="memitem:a07808ebb5fb8f926eae19b4d7ab96c48" id="r_a07808ebb5fb8f926eae19b4d7ab96c48"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a07808ebb5fb8f926eae19b4d7ab96c48">_fuerzaSalto</a> = 25f</td></tr>
+<tr class="memitem:a383e8fe3481269408adcf5326c54e014" id="r_a383e8fe3481269408adcf5326c54e014"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a383e8fe3481269408adcf5326c54e014">_acceleration</a> = 0.3f</td></tr>
+<tr class="memitem:add77b772bfd81fd7b32c470001796406" id="r_add77b772bfd81fd7b32c470001796406"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#add77b772bfd81fd7b32c470001796406">_velocidadMaxima</a> = 5f</td></tr>
+<tr class="memitem:ab39e792c5646f780a0e8f6280f043067" id="r_ab39e792c5646f780a0e8f6280f043067"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ab39e792c5646f780a0e8f6280f043067">_frenado</a></td></tr>
+<tr class="memitem:a8af0db802ded2cb9660f1d2ad063ee1e" id="r_a8af0db802ded2cb9660f1d2ad063ee1e"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a8af0db802ded2cb9660f1d2ad063ee1e">_fuerzaReboteMinima</a> = 5f</td></tr>
+<tr class="memitem:a3f4509fe60da2bac2296676be6fbb1f5" id="r_a3f4509fe60da2bac2296676be6fbb1f5"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a3f4509fe60da2bac2296676be6fbb1f5">_fuerzaReboteMaxima</a> = 10f</td></tr>
+<tr class="memitem:a47eb42e6b86a6759259cd4784f7dd3ca" id="r_a47eb42e6b86a6759259cd4784f7dd3ca"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a47eb42e6b86a6759259cd4784f7dd3ca">_rebotando</a> = false</td></tr>
+<tr class="memitem:a1a8345165c478a602290ba49347877f0" id="r_a1a8345165c478a602290ba49347877f0"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a1a8345165c478a602290ba49347877f0">_fuerzaRebote</a> = 0f</td></tr>
+<tr class="memitem:a72f3a179b8cab546af26d7c59e1f9d2f" id="r_a72f3a179b8cab546af26d7c59e1f9d2f"><td class="memItemLeft">GameObject&#160;</td><td class="memItemRight"><a class="el" href="#a72f3a179b8cab546af26d7c59e1f9d2f">_fireBall</a></td></tr>
+<tr class="memitem:ad0fe486273ab7fd5b3d1d6851d3777e7" id="r_ad0fe486273ab7fd5b3d1d6851d3777e7"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ad0fe486273ab7fd5b3d1d6851d3777e7">_velocidadLanzamiento</a> = 10</td></tr>
+<tr class="memitem:adae8a45dff2816142be08d68b34fe171" id="r_adae8a45dff2816142be08d68b34fe171"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#adae8a45dff2816142be08d68b34fe171">_MargenLanzamiento</a> = 1</td></tr>
+<tr class="memitem:a20450602943e055d80db621220182efb" id="r_a20450602943e055d80db621220182efb"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a20450602943e055d80db621220182efb">_bolasLanzadas</a> = 0</td></tr>
+<tr class="memitem:aff63e0731a1fb3da17cbcb58a1401f36" id="r_aff63e0731a1fb3da17cbcb58a1401f36"><td class="memItemLeft">LayerMask&#160;</td><td class="memItemRight"><a class="el" href="#aff63e0731a1fb3da17cbcb58a1401f36">_layerSuelo</a></td></tr>
+<tr class="memitem:a2736f584385c2915f5315c4fb251bfca" id="r_a2736f584385c2915f5315c4fb251bfca"><td class="memItemLeft">AudioClip&#160;</td><td class="memItemRight"><a class="el" href="#a2736f584385c2915f5315c4fb251bfca">_cancionEstrella</a></td></tr>
+<tr class="memitem:a9715ea66a0f5165b0f0785805b49d5c1" id="r_a9715ea66a0f5165b0f0785805b49d5c1"><td class="memItemLeft">AudioClip&#160;</td><td class="memItemRight"><a class="el" href="#a9715ea66a0f5165b0f0785805b49d5c1">_audioMuerte</a></td></tr>
+<tr class="memitem:a2ba3898da1d82319a2ae0c3e473694be" id="r_a2ba3898da1d82319a2ae0c3e473694be"><td class="memItemLeft">AudioClip&#160;</td><td class="memItemRight"><a class="el" href="#a2ba3898da1d82319a2ae0c3e473694be">_audioHit</a></td></tr>
+<tr class="memitem:ad042e73e3184fcae91e7d9b2f07d0630" id="r_ad042e73e3184fcae91e7d9b2f07d0630"><td class="memItemLeft">AudioClip&#160;</td><td class="memItemRight"><a class="el" href="#ad042e73e3184fcae91e7d9b2f07d0630">_audioSalto</a></td></tr>
+<tr class="memitem:a59dbed2df321db7512e1dfaece4f1490" id="r_a59dbed2df321db7512e1dfaece4f1490"><td class="memItemLeft">GameObject&#160;</td><td class="memItemRight"><a class="el" href="#a59dbed2df321db7512e1dfaece4f1490">_manosMario</a></td></tr>
+<tr class="memitem:a2b64a496bdd9d76803a00f19266530c1" id="r_a2b64a496bdd9d76803a00f19266530c1"><td class="memItemLeft">GameObject&#160;</td><td class="memItemRight"><a class="el" href="#a2b64a496bdd9d76803a00f19266530c1">_piesMario</a></td></tr>
+<tr class="memitem:a2cf72c2b21cabd2f9390dbe70d09df07" id="r_a2cf72c2b21cabd2f9390dbe70d09df07"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2cf72c2b21cabd2f9390dbe70d09df07">_crouched</a> = false</td></tr>
+<tr class="memitem:a3a6379e0e86468f85b4f5ed38e4b9dd7" id="r_a3a6379e0e86468f85b4f5ed38e4b9dd7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3a6379e0e86468f85b4f5ed38e4b9dd7">_inEstrella</a> = false</td></tr>
+<tr class="memitem:a231e6cb280062a55d02e05ca137a8a52" id="r_a231e6cb280062a55d02e05ca137a8a52"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a231e6cb280062a55d02e05ca137a8a52">_deactivate</a> = false</td></tr>
+<tr class="memitem:a808c91504c8f1ed09ba79caac1da03de" id="r_a808c91504c8f1ed09ba79caac1da03de"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a808c91504c8f1ed09ba79caac1da03de">_contadorPuntos</a> = 0</td></tr>
+<tr class="memitem:a6bd0ed28f0ead3a3ebc19961039113b1" id="r_a6bd0ed28f0ead3a3ebc19961039113b1"><td class="memItemLeft">Animator&#160;</td><td class="memItemRight"><a class="el" href="#a6bd0ed28f0ead3a3ebc19961039113b1">_marioAnimator</a></td></tr>
+<tr class="memitem:a755c896251209b51c540d9a380d80e0a" id="r_a755c896251209b51c540d9a380d80e0a"><td class="memItemLeft">Rigidbody2D&#160;</td><td class="memItemRight"><a class="el" href="#a755c896251209b51c540d9a380d80e0a">_rigiMario</a></td></tr>
+<tr class="memitem:aad69a47fb1a8a4e2e8ab0b6a0ec8efe3" id="r_aad69a47fb1a8a4e2e8ab0b6a0ec8efe3"><td class="memItemLeft">Collider2D&#160;</td><td class="memItemRight"><a class="el" href="#aad69a47fb1a8a4e2e8ab0b6a0ec8efe3">_colliderMario</a></td></tr>
+<tr class="memitem:a459548f17e7f3fa2d3bc59babdb3d1af" id="r_a459548f17e7f3fa2d3bc59babdb3d1af"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a459548f17e7f3fa2d3bc59babdb3d1af">_invulnerable</a> = false</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Clase del objeto Mario que gestiona toda la lógica del jugador y la gestión de los hijos de este. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones miembro</h2>
+<a id="a69127824309df48c0afd374a66658be7" name="a69127824309df48c0afd374a66658be7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69127824309df48c0afd374a66658be7">&#9670;&#160;</a></span>AnimacionDerecha()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.AnimacionDerecha </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Anima movimiento hacia la derecha al jugador. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a69127824309df48c0afd374a66658be7_cgraph.png" border="0" usemap="#aclass_player_controller_a69127824309df48c0afd374a66658be7_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a69127824309df48c0afd374a66658be7_cgraph" id="aclass_player_controller_a69127824309df48c0afd374a66658be7_cgraph">
+<area shape="rect" title="Anima movimiento hacia la derecha al jugador." alt="" coords="5,73,185,116"/>
+<area shape="rect" href="class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="241,56,423,83"/>
+<area shape="poly" title=" " alt="" coords="185,82,228,80,223,81,186,88"/>
+<area shape="rect" href="class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="233,107,431,133"/>
+<area shape="poly" title=" " alt="" coords="185,102,220,108,215,108,185,107"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="487,5,675,32"/>
+<area shape="poly" title=" " alt="" coords="401,53,494,36,500,35,402,58"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="498,56,665,83"/>
+<area shape="poly" title=" " alt="" coords="423,67,485,69,479,70,424,72"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="479,107,683,133"/>
+<area shape="poly" title=" " alt="" coords="431,117,466,120,461,120,431,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae98496a095d1f283dac460cc7b25de37" name="ae98496a095d1f283dac460cc7b25de37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae98496a095d1f283dac460cc7b25de37">&#9670;&#160;</a></span>AnimacionTuberiaDown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.AnimacionTuberiaDown </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ejecuta la propiedades necesarias para la animación de bajada de la tuberia. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ae98496a095d1f283dac460cc7b25de37_cgraph.png" border="0" usemap="#aclass_player_controller_ae98496a095d1f283dac460cc7b25de37_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ae98496a095d1f283dac460cc7b25de37_cgraph" id="aclass_player_controller_ae98496a095d1f283dac460cc7b25de37_cgraph">
+<area shape="rect" title="Ejecuta la propiedades necesarias para la animación de bajada de la tuberia." alt="" coords="5,73,185,116"/>
+<area shape="rect" href="class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="241,56,423,83"/>
+<area shape="poly" title=" " alt="" coords="185,82,228,80,223,81,186,88"/>
+<area shape="rect" href="class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="233,107,431,133"/>
+<area shape="poly" title=" " alt="" coords="185,102,220,108,215,108,185,107"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="487,5,675,32"/>
+<area shape="poly" title=" " alt="" coords="401,53,494,36,500,35,402,58"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="498,56,665,83"/>
+<area shape="poly" title=" " alt="" coords="423,67,485,69,479,70,424,72"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="479,107,683,133"/>
+<area shape="poly" title=" " alt="" coords="431,117,466,120,461,120,431,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a050967f0e5c2340cb21861e4c8c788a1" name="a050967f0e5c2340cb21861e4c8c788a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a050967f0e5c2340cb21861e4c8c788a1">&#9670;&#160;</a></span>Awake()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.Awake </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a050967f0e5c2340cb21861e4c8c788a1_cgraph.png" border="0" usemap="#aclass_player_controller_a050967f0e5c2340cb21861e4c8c788a1_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a050967f0e5c2340cb21861e4c8c788a1_cgraph" id="aclass_player_controller_a050967f0e5c2340cb21861e4c8c788a1_cgraph">
+<area shape="rect" title=" " alt="" coords="5,81,164,108"/>
+<area shape="rect" href="class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="220,56,402,83"/>
+<area shape="poly" title=" " alt="" coords="164,83,207,81,201,82,165,88"/>
+<area shape="rect" href="class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="212,107,410,133"/>
+<area shape="poly" title=" " alt="" coords="164,101,199,107,193,107,164,106"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="466,5,654,32"/>
+<area shape="poly" title=" " alt="" coords="380,53,479,35,473,36,381,58"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="476,56,644,83"/>
+<area shape="poly" title=" " alt="" coords="402,67,464,69,458,70,403,72"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="458,107,662,133"/>
+<area shape="poly" title=" " alt="" coords="410,117,445,120,440,120,410,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a2705247b8cae7ef32fc07ab8999450f6" name="a2705247b8cae7ef32fc07ab8999450f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2705247b8cae7ef32fc07ab8999450f6">&#9670;&#160;</a></span>ChangeDirAnim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ChangeDirAnim </td>
+          <td>(</td>
+          <td class="paramtype">SpriteRenderer</td>          <td class="paramname"><span class="paramname"><em>sp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>freno</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Establece la animacion de cambiar direccion. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a2705247b8cae7ef32fc07ab8999450f6_cgraph.png" border="0" usemap="#aclass_player_controller_a2705247b8cae7ef32fc07ab8999450f6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a2705247b8cae7ef32fc07ab8999450f6_cgraph" id="aclass_player_controller_a2705247b8cae7ef32fc07ab8999450f6_cgraph">
+<area shape="rect" title="Establece la animacion de cambiar direccion." alt="" coords="5,5,216,32"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="264,5,452,32"/>
+<area shape="poly" title=" " alt="" coords="216,16,251,19,245,19,216,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a4b6fcee86a66f879773d6702961e9bbc" name="a4b6fcee86a66f879773d6702961e9bbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b6fcee86a66f879773d6702961e9bbc">&#9670;&#160;</a></span>ChangeStatsToWin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ChangeStatsToWin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cambia las Estadísticas para poder llegar a la meta más facilmente. </p>
+
+</div>
+</div>
+<a id="a321db2a86ef68ccc5b3d04da50976ad7" name="a321db2a86ef68ccc5b3d04da50976ad7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a321db2a86ef68ccc5b3d04da50976ad7">&#9670;&#160;</a></span>ConteoRacha()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ConteoRacha </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cuenta la racha de puntos hasta llegar a una vida extra. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a321db2a86ef68ccc5b3d04da50976ad7_cgraph.png" border="0" usemap="#aclass_player_controller_a321db2a86ef68ccc5b3d04da50976ad7_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a321db2a86ef68ccc5b3d04da50976ad7_cgraph" id="aclass_player_controller_a321db2a86ef68ccc5b3d04da50976ad7_cgraph">
+<area shape="rect" title="Cuenta la racha de puntos hasta llegar a una vida extra." alt="" coords="5,56,204,83"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="256,5,444,32"/>
+<area shape="poly" title=" " alt="" coords="172,53,269,34,265,37,174,58"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="266,56,434,83"/>
+<area shape="poly" title=" " alt="" coords="204,67,253,69,248,70,205,72"/>
+<area shape="rect" href="class_player_controller.html#a0a87d992fedfd89068cb571225196f72" title="Si se pasa el tiempo la racha se cancela." alt="" coords="252,107,448,149"/>
+<area shape="poly" title=" " alt="" coords="164,81,246,102,241,103,163,86"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="496,56,688,83"/>
+<area shape="poly" title=" " alt="" coords="434,67,483,69,478,70,435,72"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0b9c3803bddec47bf868888d5dd47cd5" name="a0b9c3803bddec47bf868888d5dd47cd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b9c3803bddec47bf868888d5dd47cd5">&#9670;&#160;</a></span>Die()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PlayerController.Die </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ejecuta la logica de morir. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a0b9c3803bddec47bf868888d5dd47cd5_cgraph.png" border="0" usemap="#aclass_player_controller_a0b9c3803bddec47bf868888d5dd47cd5_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a0b9c3803bddec47bf868888d5dd47cd5_cgraph" id="aclass_player_controller_a0b9c3803bddec47bf868888d5dd47cd5_cgraph">
+<area shape="rect" title="Ejecuta la logica de morir." alt="" coords="5,56,144,83"/>
+<area shape="rect" href="class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="195,5,377,32"/>
+<area shape="poly" title=" " alt="" coords="133,53,215,35,210,38,134,58"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="192,56,380,83"/>
+<area shape="poly" title=" " alt="" coords="144,67,178,69,173,70,145,72"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="202,107,370,133"/>
+<area shape="poly" title=" " alt="" coords="134,81,215,102,210,103,133,86"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7289e960402b1a3036b0b5dfbed47d00" name="a7289e960402b1a3036b0b5dfbed47d00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7289e960402b1a3036b0b5dfbed47d00">&#9670;&#160;</a></span>Estrella()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PlayerController.Estrella </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cancela el estado de estrella conforme al tiempo. </p>
+<dl class="section return"><dt>Devuelve</dt><dd></dd></dl>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a7289e960402b1a3036b0b5dfbed47d00_cgraph.png" border="0" usemap="#aclass_player_controller_a7289e960402b1a3036b0b5dfbed47d00_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a7289e960402b1a3036b0b5dfbed47d00_cgraph" id="aclass_player_controller_a7289e960402b1a3036b0b5dfbed47d00_cgraph">
+<area shape="rect" title="Cancela el estado de estrella conforme al tiempo." alt="" coords="5,31,168,57"/>
+<area shape="rect" href="class_audio_manager.html#a59b1235a23a55ad3df569a1d4530ce3d" title=" " alt="" coords="218,5,378,32"/>
+<area shape="poly" title=" " alt="" coords="167,32,205,29,200,31,168,37"/>
+<area shape="rect" href="class_audio_manager.html#a87102b8c1e6201dc325adafebbe47394" title=" " alt="" coords="216,56,380,83"/>
+<area shape="poly" title=" " alt="" coords="168,51,203,57,197,58,168,56"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae5bdb1b48571f67c3f722a58b6f404d4" name="ae5bdb1b48571f67c3f722a58b6f404d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5bdb1b48571f67c3f722a58b6f404d4">&#9670;&#160;</a></span>FixedUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.FixedUpdate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>-1- Comprueba si se está presionando el botón de agachar y se agacha en base a ello -2- Maneja el movimiento del jugador -3- Actualiza las animaciones -4- Actualiza algunas variables </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ae5bdb1b48571f67c3f722a58b6f404d4_cgraph.png" border="0" usemap="#aclass_player_controller_ae5bdb1b48571f67c3f722a58b6f404d4_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ae5bdb1b48571f67c3f722a58b6f404d4_cgraph" id="aclass_player_controller_ae5bdb1b48571f67c3f722a58b6f404d4_cgraph">
+<area shape="rect" title="&#45;1&#45; Comprueba si se está presionando el botón de agachar y se agacha en base a ello &#45;2&#45; Maneja el mov..." alt="" coords="5,85,198,112"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="1051,60,1239,86"/>
+<area shape="poly" title=" " alt="" coords="156,82,303,50,402,33,513,18,632,8,756,3,881,7,1003,21,1054,34,1102,54,1097,53,1053,39,1002,26,881,12,756,8,633,13,514,24,403,39,304,56,158,87"/>
+<area shape="rect" href="class_player_controller.html#aedee29ecf0c7749f6c7bf6bac9792b0c" title="Maneja el movimiento del jugador." alt="" coords="246,85,471,112"/>
+<area shape="poly" title=" " alt="" coords="198,96,233,97,228,99,199,101"/>
+<area shape="rect" href="class_player_controller.html#aaa26f085ed057ed8182c3a59d56da157" title="Actualiza las animaciones de mario." alt="" coords="519,212,744,238"/>
+<area shape="poly" title=" " alt="" coords="159,110,520,197,557,208,551,208,518,202,159,115"/>
+<area shape="poly" title=" " alt="" coords="419,82,519,64,654,46,760,36,867,36,1003,45,1067,56,1062,56,1002,50,867,41,761,42,655,51,519,69,420,87"/>
+<area shape="rect" href="class_player_controller.html#a27d6bd6d5263124143e5a4c7d1941f90" title="Frena al jugador." alt="" coords="806,60,989,86"/>
+<area shape="poly" title=" " alt="" coords="471,90,793,77,788,79,472,96"/>
+<area shape="rect" href="class_player_controller.html#a846eb5053fe7fcdc6846b03f4a555451" title="Maneja la caida." alt="" coords="539,110,724,137"/>
+<area shape="poly" title=" " alt="" coords="471,106,526,113,521,114,471,111"/>
+<area shape="rect" href="class_player_controller.html#a42d43485252abbd8cfa8a0c8885d7782" title="Mueve al jugador lateralmente." alt="" coords="540,161,723,188"/>
+<area shape="poly" title=" " alt="" coords="400,110,520,146,553,157,547,157,518,152,400,115"/>
+<area shape="poly" title=" " alt="" coords="989,70,1038,73,1032,73,990,76"/>
+<area shape="poly" title=" " alt="" coords="716,158,743,147,757,137,766,126,776,114,791,103,818,93,823,91,794,107,780,118,771,129,761,140,746,151,717,163"/>
+<area shape="poly" title=" " alt="" coords="718,209,743,197,757,186,766,173,775,159,791,147,828,134,894,119,1050,90,1055,89,895,124,830,140,794,151,779,163,771,176,761,189,746,202,719,214"/>
+<area shape="rect" href="class_player_controller.html#a2705247b8cae7ef32fc07ab8999450f6" title="Establece la animacion de cambiar direccion." alt="" coords="792,161,1003,188"/>
+<area shape="poly" title=" " alt="" coords="705,208,806,191,811,191,706,214"/>
+<area shape="rect" href="class_player_controller.html#a3c46f70cc0f80d55202ad5e5f0102347" title="Establece la animacion de andar o estar quieto." alt="" coords="802,212,993,238"/>
+<area shape="poly" title=" " alt="" coords="745,222,789,225,784,225,745,228"/>
+<area shape="poly" title=" " alt="" coords="949,158,1002,140,1103,95,1108,93,1004,145,950,163"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a27d6bd6d5263124143e5a4c7d1941f90" name="a27d6bd6d5263124143e5a4c7d1941f90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27d6bd6d5263124143e5a4c7d1941f90">&#9670;&#160;</a></span>FrenoMario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.FrenoMario </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Frena al jugador. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a27d6bd6d5263124143e5a4c7d1941f90_cgraph.png" border="0" usemap="#aclass_player_controller_a27d6bd6d5263124143e5a4c7d1941f90_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a27d6bd6d5263124143e5a4c7d1941f90_cgraph" id="aclass_player_controller_a27d6bd6d5263124143e5a4c7d1941f90_cgraph">
+<area shape="rect" title="Frena al jugador." alt="" coords="5,5,189,32"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="237,5,425,32"/>
+<area shape="poly" title=" " alt="" coords="189,16,224,19,218,19,189,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad50b9b2f5d5fc5be431192640505c8c9" name="ad50b9b2f5d5fc5be431192640505c8c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad50b9b2f5d5fc5be431192640505c8c9">&#9670;&#160;</a></span>GetFlowerAnimation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PlayerController.GetFlowerAnimation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Establece la animación de conseguir la flor. </p>
+
+</div>
+</div>
+<a id="ac9c4a4687f94c143ea1ca647d7e051ca" name="ac9c4a4687f94c143ea1ca647d7e051ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9c4a4687f94c143ea1ca647d7e051ca">&#9670;&#160;</a></span>GetIsOnGround()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController.GetIsOnGround </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Devuelve la variable IsOnground a elementos externos. </p>
+<dl class="section return"><dt>Devuelve</dt><dd></dd></dl>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ac9c4a4687f94c143ea1ca647d7e051ca_cgraph.png" border="0" usemap="#aclass_player_controller_ac9c4a4687f94c143ea1ca647d7e051ca_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ac9c4a4687f94c143ea1ca647d7e051ca_cgraph" id="aclass_player_controller_ac9c4a4687f94c143ea1ca647d7e051ca_cgraph">
+<area shape="rect" title="Devuelve la variable IsOnground a elementos externos." alt="" coords="5,5,173,48"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="221,13,409,40"/>
+<area shape="poly" title=" " alt="" coords="173,24,208,26,202,27,173,29"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab870ad4fc1b981c8eb1f1dc745398cb8" name="ab870ad4fc1b981c8eb1f1dc745398cb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab870ad4fc1b981c8eb1f1dc745398cb8">&#9670;&#160;</a></span>Hitted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.Hitted </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cambia de estado o muere. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ab870ad4fc1b981c8eb1f1dc745398cb8_cgraph.png" border="0" usemap="#aclass_player_controller_ab870ad4fc1b981c8eb1f1dc745398cb8_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ab870ad4fc1b981c8eb1f1dc745398cb8_cgraph" id="aclass_player_controller_ab870ad4fc1b981c8eb1f1dc745398cb8_cgraph">
+<area shape="rect" title="Cambia de estado o muere." alt="" coords="5,107,159,133"/>
+<area shape="rect" href="class_player_controller.html#a0b9c3803bddec47bf868888d5dd47cd5" title="Ejecuta la logica de morir." alt="" coords="236,56,374,83"/>
+<area shape="poly" title=" " alt="" coords="143,104,230,85,226,88,145,108"/>
+<area shape="rect" href="class_player_controller.html#a4593d681c1c9e51b53f94faef9f13091" title="Se vuelve invencible por un breve periodo de tiempo." alt="" coords="207,107,404,133"/>
+<area shape="poly" title=" " alt="" coords="159,117,193,119,189,121,160,123"/>
+<area shape="rect" href="class_player_controller.html#a5ce668160c5388c873c498c62b2b99d6" title="Actualiza el Estado de Mario." alt="" coords="210,157,401,184"/>
+<area shape="poly" title=" " alt="" coords="144,131,231,152,226,155,144,137"/>
+<area shape="rect" href="class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="455,5,637,32"/>
+<area shape="poly" title=" " alt="" coords="372,53,467,35,462,37,373,58"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="452,56,640,83"/>
+<area shape="poly" title=" " alt="" coords="374,67,439,69,434,70,375,72"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="462,107,630,133"/>
+<area shape="poly" title=" " alt="" coords="372,81,467,102,462,103,372,86"/>
+<area shape="poly" title=" " alt="" coords="404,117,450,120,444,120,405,123"/>
+<area shape="rect" href="class_game_manager.html#a99fe41653dd80a195cebab84153ad525" title="Registra el estado de Mario para no perderlo entre escenas." alt="" coords="453,157,639,184"/>
+<area shape="poly" title=" " alt="" coords="401,168,440,170,435,171,402,173"/>
+<area shape="rect" href="class_player_controller.html#ad50b9b2f5d5fc5be431192640505c8c9" title="Establece la animación de conseguir la flor." alt="" coords="457,208,635,251"/>
+<area shape="poly" title=" " alt="" coords="363,182,444,204,439,204,363,187"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac08f3e14c643357d09f58f80b3e99acf" name="ac08f3e14c643357d09f58f80b3e99acf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac08f3e14c643357d09f58f80b3e99acf">&#9670;&#160;</a></span>Impulso()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.Impulso </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ejecuta un impulso vertical hacia arriba al ser llamado. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ac08f3e14c643357d09f58f80b3e99acf_cgraph.png" border="0" usemap="#aclass_player_controller_ac08f3e14c643357d09f58f80b3e99acf_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ac08f3e14c643357d09f58f80b3e99acf_cgraph" id="aclass_player_controller_ac08f3e14c643357d09f58f80b3e99acf_cgraph">
+<area shape="rect" title="Ejecuta un impulso vertical hacia arriba al ser llamado." alt="" coords="5,56,170,83"/>
+<area shape="rect" href="class_player_controller.html#a321db2a86ef68ccc5b3d04da50976ad7" title="Cuenta la racha de puntos hasta llegar a una vida extra." alt="" coords="218,56,416,83"/>
+<area shape="poly" title=" " alt="" coords="170,67,204,69,199,70,170,72"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="468,5,656,32"/>
+<area shape="poly" title=" " alt="" coords="385,53,482,35,477,36,386,58"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="478,56,646,83"/>
+<area shape="poly" title=" " alt="" coords="416,67,465,69,460,70,417,72"/>
+<area shape="rect" href="class_player_controller.html#a0a87d992fedfd89068cb571225196f72" title="Si se pasa el tiempo la racha se cancela." alt="" coords="464,107,660,149"/>
+<area shape="poly" title=" " alt="" coords="376,81,458,102,453,103,375,86"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="708,56,901,83"/>
+<area shape="poly" title=" " alt="" coords="647,67,695,69,690,70,647,72"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a261bce138ad25ae4f5eeebd66dfa7a89" name="a261bce138ad25ae4f5eeebd66dfa7a89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a261bce138ad25ae4f5eeebd66dfa7a89">&#9670;&#160;</a></span>InstaKill()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.InstaKill </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muere instantaneamente. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a261bce138ad25ae4f5eeebd66dfa7a89_cgraph.png" border="0" usemap="#aclass_player_controller_a261bce138ad25ae4f5eeebd66dfa7a89_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a261bce138ad25ae4f5eeebd66dfa7a89_cgraph" id="aclass_player_controller_a261bce138ad25ae4f5eeebd66dfa7a89_cgraph">
+<area shape="rect" title="Muere instantaneamente." alt="" coords="5,132,171,159"/>
+<area shape="rect" href="class_player_controller.html#a0b9c3803bddec47bf868888d5dd47cd5" title="Ejecuta la logica de morir." alt="" coords="245,81,384,108"/>
+<area shape="poly" title=" " alt="" coords="150,129,239,110,235,113,152,134"/>
+<area shape="rect" href="class_player_controller.html#a5ce668160c5388c873c498c62b2b99d6" title="Actualiza el Estado de Mario." alt="" coords="219,157,410,184"/>
+<area shape="poly" title=" " alt="" coords="170,152,205,157,200,159,171,157"/>
+<area shape="rect" href="class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="461,5,643,32"/>
+<area shape="poly" title=" " alt="" coords="351,78,457,41,485,36,480,38,459,47,353,83"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="458,56,646,83"/>
+<area shape="poly" title=" " alt="" coords="383,85,445,80,440,82,384,90"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="468,107,636,133"/>
+<area shape="poly" title=" " alt="" coords="383,99,455,109,450,110,384,105"/>
+<area shape="rect" href="class_game_manager.html#a99fe41653dd80a195cebab84153ad525" title="Registra el estado de Mario para no perderlo entre escenas." alt="" coords="459,157,645,184"/>
+<area shape="poly" title=" " alt="" coords="410,168,446,170,441,171,411,173"/>
+<area shape="rect" href="class_player_controller.html#ad50b9b2f5d5fc5be431192640505c8c9" title="Establece la animación de conseguir la flor." alt="" coords="463,208,641,251"/>
+<area shape="poly" title=" " alt="" coords="372,182,451,204,446,204,371,187"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a4593d681c1c9e51b53f94faef9f13091" name="a4593d681c1c9e51b53f94faef9f13091"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4593d681c1c9e51b53f94faef9f13091">&#9670;&#160;</a></span>Invencibilidad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PlayerController.Invencibilidad </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Se vuelve invencible por un breve periodo de tiempo. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a4593d681c1c9e51b53f94faef9f13091_cgraph.png" border="0" usemap="#aclass_player_controller_a4593d681c1c9e51b53f94faef9f13091_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a4593d681c1c9e51b53f94faef9f13091_cgraph" id="aclass_player_controller_a4593d681c1c9e51b53f94faef9f13091_cgraph">
+<area shape="rect" title="Se vuelve invencible por un breve periodo de tiempo." alt="" coords="5,5,203,32"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="251,5,418,32"/>
+<area shape="poly" title=" " alt="" coords="203,16,238,19,232,19,203,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a89fc1fcc048c7cdd0724a3e244735a0e" name="a89fc1fcc048c7cdd0724a3e244735a0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89fc1fcc048c7cdd0724a3e244735a0e">&#9670;&#160;</a></span>IsOnGround()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController.IsOnGround </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Indica si el jugador se encuentra en el aire o no. </p>
+<dl class="section return"><dt>Devuelve</dt><dd>true, en el suelo; false, en el aire</dd></dl>
+
+</div>
+</div>
+<a id="ad4b18843a5f30a1683f16d0403cfe4ba" name="ad4b18843a5f30a1683f16d0403cfe4ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4b18843a5f30a1683f16d0403cfe4ba">&#9670;&#160;</a></span>JumpMario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.JumpMario </td>
+          <td>(</td>
+          <td class="paramtype">InputAction.CallbackContext</td>          <td class="paramname"><span class="paramname"><em>context</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ejecuta el salto del mario. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">context</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ad4b18843a5f30a1683f16d0403cfe4ba_cgraph.png" border="0" usemap="#aclass_player_controller_ad4b18843a5f30a1683f16d0403cfe4ba_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ad4b18843a5f30a1683f16d0403cfe4ba_cgraph" id="aclass_player_controller_ad4b18843a5f30a1683f16d0403cfe4ba_cgraph">
+<area shape="rect" title="Ejecuta el salto del mario." alt="" coords="5,31,188,57"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="236,5,424,32"/>
+<area shape="poly" title=" " alt="" coords="187,32,223,30,217,31,188,37"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="246,56,414,83"/>
+<area shape="poly" title=" " alt="" coords="188,51,233,58,228,59,188,57"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a178e87a050c35202b7703f657e240ff8" name="a178e87a050c35202b7703f657e240ff8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a178e87a050c35202b7703f657e240ff8">&#9670;&#160;</a></span>ManageChilds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ManageChilds </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Activa los hijos si esta en el aire. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a178e87a050c35202b7703f657e240ff8_cgraph.png" border="0" usemap="#aclass_player_controller_a178e87a050c35202b7703f657e240ff8_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a178e87a050c35202b7703f657e240ff8_cgraph" id="aclass_player_controller_a178e87a050c35202b7703f657e240ff8_cgraph">
+<area shape="rect" title="Activa los hijos si esta en el aire." alt="" coords="5,5,207,32"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="255,5,443,32"/>
+<area shape="poly" title=" " alt="" coords="207,16,242,19,237,19,207,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a846eb5053fe7fcdc6846b03f4a555451" name="a846eb5053fe7fcdc6846b03f4a555451"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a846eb5053fe7fcdc6846b03f4a555451">&#9670;&#160;</a></span>ManageFall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ManageFall </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Maneja la caida. </p>
+
+</div>
+</div>
+<a id="aedee29ecf0c7749f6c7bf6bac9792b0c" name="aedee29ecf0c7749f6c7bf6bac9792b0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedee29ecf0c7749f6c7bf6bac9792b0c">&#9670;&#160;</a></span>ManageMovement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ManageMovement </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Maneja el movimiento del jugador. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_aedee29ecf0c7749f6c7bf6bac9792b0c_cgraph.png" border="0" usemap="#aclass_player_controller_aedee29ecf0c7749f6c7bf6bac9792b0c_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_aedee29ecf0c7749f6c7bf6bac9792b0c_cgraph" id="aclass_player_controller_aedee29ecf0c7749f6c7bf6bac9792b0c_cgraph">
+<area shape="rect" title="Maneja el movimiento del jugador." alt="" coords="5,56,231,83"/>
+<area shape="rect" href="class_player_controller.html#a27d6bd6d5263124143e5a4c7d1941f90" title="Frena al jugador." alt="" coords="512,31,695,57"/>
+<area shape="poly" title=" " alt="" coords="230,61,498,47,495,52,231,66"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="743,5,932,32"/>
+<area shape="poly" title=" " alt="" coords="179,53,278,35,398,22,519,15,730,15,725,16,519,20,399,27,279,40,181,58"/>
+<area shape="rect" href="class_player_controller.html#a846eb5053fe7fcdc6846b03f4a555451" title="Maneja la caida." alt="" coords="279,81,464,108"/>
+<area shape="poly" title=" " alt="" coords="231,78,266,83,261,84,231,83"/>
+<area shape="rect" href="class_player_controller.html#a42d43485252abbd8cfa8a0c8885d7782" title="Mueve al jugador lateralmente." alt="" coords="280,132,462,159"/>
+<area shape="poly" title=" " alt="" coords="162,81,279,117,307,128,302,127,278,123,161,86"/>
+<area shape="poly" title=" " alt="" coords="695,31,730,30,725,31,696,37"/>
+<area shape="poly" title=" " alt="" coords="430,129,463,118,519,91,566,66,571,65,521,96,465,122,431,134"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a42d43485252abbd8cfa8a0c8885d7782" name="a42d43485252abbd8cfa8a0c8885d7782"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42d43485252abbd8cfa8a0c8885d7782">&#9670;&#160;</a></span>MoveMario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.MoveMario </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Mueve al jugador lateralmente. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a42d43485252abbd8cfa8a0c8885d7782_cgraph.png" border="0" usemap="#aclass_player_controller_a42d43485252abbd8cfa8a0c8885d7782_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a42d43485252abbd8cfa8a0c8885d7782_cgraph" id="aclass_player_controller_a42d43485252abbd8cfa8a0c8885d7782_cgraph">
+<area shape="rect" title="Mueve al jugador lateralmente." alt="" coords="5,5,188,32"/>
+<area shape="rect" href="class_player_controller.html#a27d6bd6d5263124143e5a4c7d1941f90" title="Frena al jugador." alt="" coords="236,5,419,32"/>
+<area shape="poly" title=" " alt="" coords="188,16,223,19,218,19,188,21"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="467,5,655,32"/>
+<area shape="poly" title=" " alt="" coords="419,16,454,19,449,19,419,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a3c46f70cc0f80d55202ad5e5f0102347" name="a3c46f70cc0f80d55202ad5e5f0102347"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c46f70cc0f80d55202ad5e5f0102347">&#9670;&#160;</a></span>MovingAnim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.MovingAnim </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Establece la animacion de andar o estar quieto. </p>
+
+</div>
+</div>
+<a id="ac3bf9be5c5e43b8746597f149cc14cb7" name="ac3bf9be5c5e43b8746597f149cc14cb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3bf9be5c5e43b8746597f149cc14cb7">&#9670;&#160;</a></span>OnCollisionEnter2D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.OnCollisionEnter2D </td>
+          <td>(</td>
+          <td class="paramtype">Collision2D</td>          <td class="paramname"><span class="paramname"><em>collision</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gestiona las colisiones con el enemigo cuando se encuentra en el estado estrella. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">collision</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ac3bf9be5c5e43b8746597f149cc14cb7_cgraph.png" border="0" usemap="#aclass_player_controller_ac3bf9be5c5e43b8746597f149cc14cb7_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ac3bf9be5c5e43b8746597f149cc14cb7_cgraph" id="aclass_player_controller_ac3bf9be5c5e43b8746597f149cc14cb7_cgraph">
+<area shape="rect" title="Gestiona las colisiones con el enemigo cuando se encuentra en el estado estrella." alt="" coords="5,48,191,91"/>
+<area shape="rect" href="class_player_controller.html#a321db2a86ef68ccc5b3d04da50976ad7" title="Cuenta la racha de puntos hasta llegar a una vida extra." alt="" coords="239,56,437,83"/>
+<area shape="poly" title=" " alt="" coords="191,67,226,69,221,70,191,72"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="489,5,677,32"/>
+<area shape="poly" title=" " alt="" coords="406,53,503,35,498,36,407,58"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="499,56,667,83"/>
+<area shape="poly" title=" " alt="" coords="437,67,486,69,481,70,438,72"/>
+<area shape="rect" href="class_player_controller.html#a0a87d992fedfd89068cb571225196f72" title="Si se pasa el tiempo la racha se cancela." alt="" coords="485,107,681,149"/>
+<area shape="poly" title=" " alt="" coords="397,81,479,102,474,103,396,86"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="729,56,922,83"/>
+<area shape="poly" title=" " alt="" coords="668,67,716,69,711,70,668,72"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a1fd4f25abe3faac6e78e788e9862ad38" name="a1fd4f25abe3faac6e78e788e9862ad38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fd4f25abe3faac6e78e788e9862ad38">&#9670;&#160;</a></span>OnDestroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.OnDestroy </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Se desuscribe de los controles al ser destruido. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a1fd4f25abe3faac6e78e788e9862ad38_cgraph.png" border="0" usemap="#aclass_player_controller_a1fd4f25abe3faac6e78e788e9862ad38_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a1fd4f25abe3faac6e78e788e9862ad38_cgraph" id="aclass_player_controller_a1fd4f25abe3faac6e78e788e9862ad38_cgraph">
+<area shape="rect" title="Se desuscribe de los controles al ser destruido." alt="" coords="5,81,187,108"/>
+<area shape="rect" href="class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="243,56,425,83"/>
+<area shape="poly" title=" " alt="" coords="187,82,230,80,225,81,188,88"/>
+<area shape="rect" href="class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="235,107,433,133"/>
+<area shape="poly" title=" " alt="" coords="187,102,222,108,216,108,187,107"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="489,5,677,32"/>
+<area shape="poly" title=" " alt="" coords="403,53,496,36,502,35,404,58"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="500,56,667,83"/>
+<area shape="poly" title=" " alt="" coords="425,67,487,69,481,70,426,72"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="481,107,685,133"/>
+<area shape="poly" title=" " alt="" coords="433,117,468,120,463,120,433,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a042d5d2bf274debe9d65858bcb5729a7" name="a042d5d2bf274debe9d65858bcb5729a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a042d5d2bf274debe9d65858bcb5729a7">&#9670;&#160;</a></span>QuitarAnimacionBandera()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.QuitarAnimacionBandera </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Anima hacia la derecha al jugador tras ser llamado en la animacion del objeto <a class="el" href="class_bandera.html" title="clase que gestiona el objeto bandera y ejecuta el fin del nivel">Bandera</a>. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a042d5d2bf274debe9d65858bcb5729a7_cgraph.png" border="0" usemap="#aclass_player_controller_a042d5d2bf274debe9d65858bcb5729a7_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a042d5d2bf274debe9d65858bcb5729a7_cgraph" id="aclass_player_controller_a042d5d2bf274debe9d65858bcb5729a7_cgraph">
+<area shape="rect" title="Anima hacia la derecha al jugador tras ser llamado en la animacion del objeto Bandera." alt="" coords="5,73,220,116"/>
+<area shape="rect" href="class_player_controller.html#a69127824309df48c0afd374a66658be7" title="Anima movimiento hacia la derecha al jugador." alt="" coords="268,73,447,116"/>
+<area shape="poly" title=" " alt="" coords="220,92,255,94,249,95,220,97"/>
+<area shape="rect" href="class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="503,56,685,83"/>
+<area shape="poly" title=" " alt="" coords="447,82,490,80,485,81,448,88"/>
+<area shape="rect" href="class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="495,107,693,133"/>
+<area shape="poly" title=" " alt="" coords="448,102,482,108,477,108,447,107"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="749,5,938,32"/>
+<area shape="poly" title=" " alt="" coords="663,53,757,36,762,35,664,58"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="760,56,927,83"/>
+<area shape="poly" title=" " alt="" coords="686,67,747,69,742,69,686,72"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="741,107,946,133"/>
+<area shape="poly" title=" " alt="" coords="694,117,728,120,723,120,694,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a1380306c4591648cd6b10b12502fda48" name="a1380306c4591648cd6b10b12502fda48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1380306c4591648cd6b10b12502fda48">&#9670;&#160;</a></span>RecuperarBola()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PlayerController.RecuperarBola </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Recupera bolas a lanzar conforme al tiempo. </p>
+<dl class="section return"><dt>Devuelve</dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="ab8918a4d28c012267fd12a5e43512c3c" name="ab8918a4d28c012267fd12a5e43512c3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8918a4d28c012267fd12a5e43512c3c">&#9670;&#160;</a></span>SetInitialState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.SetInitialState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18">EstadosMario</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Establece el estado de mario al crearse el objeto. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ab8918a4d28c012267fd12a5e43512c3c_cgraph.png" border="0" usemap="#aclass_player_controller_ab8918a4d28c012267fd12a5e43512c3c_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ab8918a4d28c012267fd12a5e43512c3c_cgraph" id="aclass_player_controller_ab8918a4d28c012267fd12a5e43512c3c_cgraph">
+<area shape="rect" title="Establece el estado de mario al crearse el objeto." alt="" coords="5,27,175,69"/>
+<area shape="rect" href="class_game_manager.html#a99fe41653dd80a195cebab84153ad525" title="Registra el estado de Mario para no perderlo entre escenas." alt="" coords="223,5,409,32"/>
+<area shape="poly" title=" " alt="" coords="175,34,210,32,204,33,176,40"/>
+<area shape="rect" href="class_player_controller.html#ad50b9b2f5d5fc5be431192640505c8c9" title="Establece la animación de conseguir la flor." alt="" coords="227,56,405,99"/>
+<area shape="poly" title=" " alt="" coords="175,56,214,63,208,64,175,62"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae1117d9c4da3193181cddad2c814e467" name="ae1117d9c4da3193181cddad2c814e467"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1117d9c4da3193181cddad2c814e467">&#9670;&#160;</a></span>Start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.Start </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ae1117d9c4da3193181cddad2c814e467_cgraph.png" border="0" usemap="#aclass_player_controller_ae1117d9c4da3193181cddad2c814e467_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ae1117d9c4da3193181cddad2c814e467_cgraph" id="aclass_player_controller_ae1117d9c4da3193181cddad2c814e467_cgraph">
+<area shape="rect" title=" " alt="" coords="5,35,152,61"/>
+<area shape="rect" href="class_player_controller.html#ab8918a4d28c012267fd12a5e43512c3c" title="Establece el estado de mario al crearse el objeto." alt="" coords="200,27,369,69"/>
+<area shape="poly" title=" " alt="" coords="152,45,187,47,181,49,152,51"/>
+<area shape="rect" href="class_game_manager.html#a99fe41653dd80a195cebab84153ad525" title="Registra el estado de Mario para no perderlo entre escenas." alt="" coords="417,5,603,32"/>
+<area shape="poly" title=" " alt="" coords="369,34,404,32,399,33,370,40"/>
+<area shape="rect" href="class_player_controller.html#ad50b9b2f5d5fc5be431192640505c8c9" title="Establece la animación de conseguir la flor." alt="" coords="421,56,599,99"/>
+<area shape="poly" title=" " alt="" coords="369,56,408,64,403,64,369,62"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a97200fb6ad20892d15b33b99999a4e4d" name="a97200fb6ad20892d15b33b99999a4e4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97200fb6ad20892d15b33b99999a4e4d">&#9670;&#160;</a></span>ThrowFireBall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.ThrowFireBall </td>
+          <td>(</td>
+          <td class="paramtype">InputAction.CallbackContext</td>          <td class="paramname"><span class="paramname"><em>context</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lanza bolas de fuego si esta en el estado fire. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a97200fb6ad20892d15b33b99999a4e4d_cgraph.png" border="0" usemap="#aclass_player_controller_a97200fb6ad20892d15b33b99999a4e4d_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a97200fb6ad20892d15b33b99999a4e4d_cgraph" id="aclass_player_controller_a97200fb6ad20892d15b33b99999a4e4d_cgraph">
+<area shape="rect" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="5,5,204,32"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="252,5,456,32"/>
+<area shape="poly" title=" " alt="" coords="204,16,239,19,233,19,204,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0a87d992fedfd89068cb571225196f72" name="a0a87d992fedfd89068cb571225196f72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a87d992fedfd89068cb571225196f72">&#9670;&#160;</a></span>TiempoHastaCancelarRacha()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator PlayerController.TiempoHastaCancelarRacha </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Si se pasa el tiempo la racha se cancela. </p>
+
+</div>
+</div>
+<a id="ae8bc83dffb99867a04be016473ed2c43" name="ae8bc83dffb99867a04be016473ed2c43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8bc83dffb99867a04be016473ed2c43">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.Update </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ae8bc83dffb99867a04be016473ed2c43_cgraph.png" border="0" usemap="#aclass_player_controller_ae8bc83dffb99867a04be016473ed2c43_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ae8bc83dffb99867a04be016473ed2c43_cgraph" id="aclass_player_controller_ae8bc83dffb99867a04be016473ed2c43_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,166,32"/>
+<area shape="rect" href="class_player_controller.html#a178e87a050c35202b7703f657e240ff8" title="Activa los hijos si esta en el aire." alt="" coords="214,5,415,32"/>
+<area shape="poly" title=" " alt="" coords="166,16,201,19,195,19,166,21"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="463,5,651,32"/>
+<area shape="poly" title=" " alt="" coords="415,16,450,19,445,19,415,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aaa26f085ed057ed8182c3a59d56da157" name="aaa26f085ed057ed8182c3a59d56da157"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa26f085ed057ed8182c3a59d56da157">&#9670;&#160;</a></span>UpdateAnimations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.UpdateAnimations </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Actualiza las animaciones de mario. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_aaa26f085ed057ed8182c3a59d56da157_cgraph.png" border="0" usemap="#aclass_player_controller_aaa26f085ed057ed8182c3a59d56da157_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_aaa26f085ed057ed8182c3a59d56da157_cgraph" id="aclass_player_controller_aaa26f085ed057ed8182c3a59d56da157_cgraph">
+<area shape="rect" title="Actualiza las animaciones de mario." alt="" coords="5,56,231,83"/>
+<area shape="rect" href="class_player_controller.html#a2705247b8cae7ef32fc07ab8999450f6" title="Establece la animacion de cambiar direccion." alt="" coords="279,5,489,32"/>
+<area shape="poly" title=" " alt="" coords="191,53,298,34,293,37,193,58"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="537,31,725,57"/>
+<area shape="poly" title=" " alt="" coords="231,61,522,47,521,52,231,66"/>
+<area shape="rect" href="class_player_controller.html#a3c46f70cc0f80d55202ad5e5f0102347" title="Establece la animacion de andar o estar quieto." alt="" coords="289,107,479,133"/>
+<area shape="poly" title=" " alt="" coords="192,81,298,103,293,104,192,86"/>
+<area shape="poly" title=" " alt="" coords="490,27,524,33,519,33,490,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a5ce668160c5388c873c498c62b2b99d6" name="a5ce668160c5388c873c498c62b2b99d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ce668160c5388c873c498c62b2b99d6">&#9670;&#160;</a></span>UpdateState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.UpdateState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18">EstadosMario</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Actualiza el Estado de Mario. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_a5ce668160c5388c873c498c62b2b99d6_cgraph.png" border="0" usemap="#aclass_player_controller_a5ce668160c5388c873c498c62b2b99d6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_a5ce668160c5388c873c498c62b2b99d6_cgraph" id="aclass_player_controller_a5ce668160c5388c873c498c62b2b99d6_cgraph">
+<area shape="rect" title="Actualiza el Estado de Mario." alt="" coords="5,35,197,61"/>
+<area shape="rect" href="class_game_manager.html#a99fe41653dd80a195cebab84153ad525" title="Registra el estado de Mario para no perderlo entre escenas." alt="" coords="245,5,431,32"/>
+<area shape="poly" title=" " alt="" coords="197,33,232,31,227,33,198,39"/>
+<area shape="rect" href="class_player_controller.html#ad50b9b2f5d5fc5be431192640505c8c9" title="Establece la animación de conseguir la flor." alt="" coords="249,56,427,99"/>
+<area shape="poly" title=" " alt="" coords="197,57,236,64,231,65,197,63"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac9d0bbec2ddb298e745f1e8a1c93e2cf" name="ac9d0bbec2ddb298e745f1e8a1c93e2cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9d0bbec2ddb298e745f1e8a1c93e2cf">&#9670;&#160;</a></span>WinBandera()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerController.WinBandera </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ejecuta la logica al ganar tocando la bandera. </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_player_controller_ac9d0bbec2ddb298e745f1e8a1c93e2cf_cgraph.png" border="0" usemap="#aclass_player_controller_ac9d0bbec2ddb298e745f1e8a1c93e2cf_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_player_controller_ac9d0bbec2ddb298e745f1e8a1c93e2cf_cgraph" id="aclass_player_controller_ac9d0bbec2ddb298e745f1e8a1c93e2cf_cgraph">
+<area shape="rect" title="Ejecuta la logica al ganar tocando la bandera." alt="" coords="5,81,195,108"/>
+<area shape="rect" href="class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="251,56,433,83"/>
+<area shape="poly" title=" " alt="" coords="195,82,238,80,233,81,196,87"/>
+<area shape="rect" href="class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="243,107,441,133"/>
+<area shape="poly" title=" " alt="" coords="195,102,230,108,224,108,195,107"/>
+<area shape="rect" href="class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="497,5,685,32"/>
+<area shape="poly" title=" " alt="" coords="411,53,504,36,510,35,412,58"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="508,56,675,83"/>
+<area shape="poly" title=" " alt="" coords="433,67,495,69,489,70,434,72"/>
+<area shape="rect" href="class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="489,107,693,133"/>
+<area shape="poly" title=" " alt="" coords="441,117,476,120,471,120,441,123"/>
+</map>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentación de datos miembro</h2>
+<a id="a383e8fe3481269408adcf5326c54e014" name="a383e8fe3481269408adcf5326c54e014"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a383e8fe3481269408adcf5326c54e014">&#9670;&#160;</a></span>_acceleration</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._acceleration = 0.3f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2ba3898da1d82319a2ae0c3e473694be" name="a2ba3898da1d82319a2ae0c3e473694be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ba3898da1d82319a2ae0c3e473694be">&#9670;&#160;</a></span>_audioHit</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AudioClip PlayerController._audioHit</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9715ea66a0f5165b0f0785805b49d5c1" name="a9715ea66a0f5165b0f0785805b49d5c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9715ea66a0f5165b0f0785805b49d5c1">&#9670;&#160;</a></span>_audioMuerte</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AudioClip PlayerController._audioMuerte</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad042e73e3184fcae91e7d9b2f07d0630" name="ad042e73e3184fcae91e7d9b2f07d0630"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad042e73e3184fcae91e7d9b2f07d0630">&#9670;&#160;</a></span>_audioSalto</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AudioClip PlayerController._audioSalto</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a20450602943e055d80db621220182efb" name="a20450602943e055d80db621220182efb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20450602943e055d80db621220182efb">&#9670;&#160;</a></span>_bolasLanzadas</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int PlayerController._bolasLanzadas = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2736f584385c2915f5315c4fb251bfca" name="a2736f584385c2915f5315c4fb251bfca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2736f584385c2915f5315c4fb251bfca">&#9670;&#160;</a></span>_cancionEstrella</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AudioClip PlayerController._cancionEstrella</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aad69a47fb1a8a4e2e8ab0b6a0ec8efe3" name="aad69a47fb1a8a4e2e8ab0b6a0ec8efe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad69a47fb1a8a4e2e8ab0b6a0ec8efe3">&#9670;&#160;</a></span>_colliderMario</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Collider2D PlayerController._colliderMario</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a808c91504c8f1ed09ba79caac1da03de" name="a808c91504c8f1ed09ba79caac1da03de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a808c91504c8f1ed09ba79caac1da03de">&#9670;&#160;</a></span>_contadorPuntos</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int PlayerController._contadorPuntos = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2cf72c2b21cabd2f9390dbe70d09df07" name="a2cf72c2b21cabd2f9390dbe70d09df07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cf72c2b21cabd2f9390dbe70d09df07">&#9670;&#160;</a></span>_crouched</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController._crouched = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a231e6cb280062a55d02e05ca137a8a52" name="a231e6cb280062a55d02e05ca137a8a52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a231e6cb280062a55d02e05ca137a8a52">&#9670;&#160;</a></span>_deactivate</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController._deactivate = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abe19631a485f049d1c06d221cfeb758b" name="abe19631a485f049d1c06d221cfeb758b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe19631a485f049d1c06d221cfeb758b">&#9670;&#160;</a></span>_estate</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18">EstadosMario</a> PlayerController._estate = <a class="el" href="_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18a1b7d5726533ab525a8760351e9b5e415">EstadosMario.child</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a72f3a179b8cab546af26d7c59e1f9d2f" name="a72f3a179b8cab546af26d7c59e1f9d2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72f3a179b8cab546af26d7c59e1f9d2f">&#9670;&#160;</a></span>_fireBall</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameObject PlayerController._fireBall</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab39e792c5646f780a0e8f6280f043067" name="ab39e792c5646f780a0e8f6280f043067"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab39e792c5646f780a0e8f6280f043067">&#9670;&#160;</a></span>_frenado</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._frenado</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1a8345165c478a602290ba49347877f0" name="a1a8345165c478a602290ba49347877f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a8345165c478a602290ba49347877f0">&#9670;&#160;</a></span>_fuerzaRebote</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._fuerzaRebote = 0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3f4509fe60da2bac2296676be6fbb1f5" name="a3f4509fe60da2bac2296676be6fbb1f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f4509fe60da2bac2296676be6fbb1f5">&#9670;&#160;</a></span>_fuerzaReboteMaxima</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._fuerzaReboteMaxima = 10f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8af0db802ded2cb9660f1d2ad063ee1e" name="a8af0db802ded2cb9660f1d2ad063ee1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8af0db802ded2cb9660f1d2ad063ee1e">&#9670;&#160;</a></span>_fuerzaReboteMinima</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._fuerzaReboteMinima = 5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a07808ebb5fb8f926eae19b4d7ab96c48" name="a07808ebb5fb8f926eae19b4d7ab96c48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07808ebb5fb8f926eae19b4d7ab96c48">&#9670;&#160;</a></span>_fuerzaSalto</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._fuerzaSalto = 25f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3a6379e0e86468f85b4f5ed38e4b9dd7" name="a3a6379e0e86468f85b4f5ed38e4b9dd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a6379e0e86468f85b4f5ed38e4b9dd7">&#9670;&#160;</a></span>_inEstrella</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController._inEstrella = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a459548f17e7f3fa2d3bc59babdb3d1af" name="a459548f17e7f3fa2d3bc59babdb3d1af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a459548f17e7f3fa2d3bc59babdb3d1af">&#9670;&#160;</a></span>_invulnerable</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController._invulnerable = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aff63e0731a1fb3da17cbcb58a1401f36" name="aff63e0731a1fb3da17cbcb58a1401f36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff63e0731a1fb3da17cbcb58a1401f36">&#9670;&#160;</a></span>_layerSuelo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">LayerMask PlayerController._layerSuelo</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a59dbed2df321db7512e1dfaece4f1490" name="a59dbed2df321db7512e1dfaece4f1490"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59dbed2df321db7512e1dfaece4f1490">&#9670;&#160;</a></span>_manosMario</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameObject PlayerController._manosMario</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adae8a45dff2816142be08d68b34fe171" name="adae8a45dff2816142be08d68b34fe171"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adae8a45dff2816142be08d68b34fe171">&#9670;&#160;</a></span>_MargenLanzamiento</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._MargenLanzamiento = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6bd0ed28f0ead3a3ebc19961039113b1" name="a6bd0ed28f0ead3a3ebc19961039113b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bd0ed28f0ead3a3ebc19961039113b1">&#9670;&#160;</a></span>_marioAnimator</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Animator PlayerController._marioAnimator</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2b64a496bdd9d76803a00f19266530c1" name="a2b64a496bdd9d76803a00f19266530c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b64a496bdd9d76803a00f19266530c1">&#9670;&#160;</a></span>_piesMario</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameObject PlayerController._piesMario</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a47eb42e6b86a6759259cd4784f7dd3ca" name="a47eb42e6b86a6759259cd4784f7dd3ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47eb42e6b86a6759259cd4784f7dd3ca">&#9670;&#160;</a></span>_rebotando</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerController._rebotando = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a755c896251209b51c540d9a380d80e0a" name="a755c896251209b51c540d9a380d80e0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a755c896251209b51c540d9a380d80e0a">&#9670;&#160;</a></span>_rigiMario</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Rigidbody2D PlayerController._rigiMario</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad0fe486273ab7fd5b3d1d6851d3777e7" name="ad0fe486273ab7fd5b3d1d6851d3777e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0fe486273ab7fd5b3d1d6851d3777e7">&#9670;&#160;</a></span>_velocidadLanzamiento</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._velocidadLanzamiento = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="add77b772bfd81fd7b32c470001796406" name="add77b772bfd81fd7b32c470001796406"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add77b772bfd81fd7b32c470001796406">&#9670;&#160;</a></span>_velocidadMaxima</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PlayerController._velocidadMaxima = 5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>La documentación de esta clase está generada del siguiente archivo:<ul>
+<li>Assets/Scripts/Mario/<a class="el" href="_player_controller_8cs.html">PlayerController.cs</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_player_controller.html">PlayerController</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<map id="BrickBlock" name="BrickBlock">
+<area shape="rect" id="Node000001" title="Clase del Bloque Question Block proveniente de Block Base. –Agrega sistema de generación de Objetos." alt="" coords="64,256,148,283"/>
+<area shape="rect" id="Node000002" href="$class_block_base.html" title="Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas." alt="" coords="64,180,148,207"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,220,109,257,104,255,104,224"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="62,44,73,107,87,147,102,180,97,180,82,149,68,109,61,50"/>
+<area shape="rect" id="Node000005" href="$class_coin.html" title="Clase del objeto Moneda y sus derivados." alt="" coords="82,81,130,108"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="77,42,101,80,96,81,76,48"/>
+<area shape="rect" id="Node000004" href="$interface_is_hitable_animation.html" title="Interfaz que define que un objeto es golpeable." alt="" coords="154,81,285,108"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="198,117,156,158,126,181,122,177,153,154,194,121"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="108,122,109,180,104,179,105,126"/>
+</map>

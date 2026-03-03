@@ -1,0 +1,13 @@
+<map id="PlayerController.AnimacionTuberiaDown" name="PlayerController.AnimacionTuberiaDown">
+<area shape="rect" id="Node000001" title="Ejecuta la propiedades necesarias para la animación de bajada de la tuberia." alt="" coords="5,73,185,116"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="241,56,423,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,82,228,80,223,81,186,88"/>
+<area shape="rect" id="Node000005" href="$class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="233,107,431,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="185,102,220,108,215,108,185,107"/>
+<area shape="rect" id="Node000003" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="487,5,675,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,53,494,36,500,35,402,58"/>
+<area shape="rect" id="Node000004" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="498,56,665,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="423,67,485,69,479,70,424,72"/>
+<area shape="rect" id="Node000006" href="$class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="479,107,683,133"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="431,117,466,120,461,120,431,123"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Star.Activate" name="Star.Activate">
+<area shape="rect" id="Node000001" title="Permite al objeto interactuar con el entorno." alt="" coords="5,5,103,32"/>
+<area shape="rect" id="Node000002" href="$class_star.html#a196294924db8fa141f08aac342d1da1e" title="Tiempo antes de autodestruirse por no haber sido tomada." alt="" coords="151,5,257,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,16,138,18,133,19,103,21"/>
+<area shape="rect" id="Node000003" href="$class_star.html#a7ef5b339b1598b69e103a74ad7f8ae16" title=" " alt="" coords="305,5,423,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,16,292,19,287,19,257,21"/>
+</map>

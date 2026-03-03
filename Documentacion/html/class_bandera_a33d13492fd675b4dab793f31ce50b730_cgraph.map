@@ -1,0 +1,10 @@
+<map id="Bandera.OnTriggerEnter2D" name="Bandera.OnTriggerEnter2D">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,184,49"/>
+<area shape="rect" id="Node000002" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="448,22,640,49"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,19,231,8,316,3,400,8,466,19,461,19,400,13,316,8,232,13,158,24"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="232,22,400,49"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,33,219,35,214,36,184,38"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="232,73,400,100"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="156,47,242,68,237,70,156,52"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="379,70,463,53,469,53,380,75"/>
+</map>

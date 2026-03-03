@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['n_5f1_5f1º1_0',['N_1_1º1',['../_nombre_niveles_8cs.html#a7a56cd37f5c47f2da14f4b33556126d1a8a61e4f4e5fb4d736b4d02a593c8239b',1,'NombreNiveles.cs']]],
+  ['n_5f1_5f1_1',['N_1_1',['../_nombre_niveles_8cs.html#a7a56cd37f5c47f2da14f4b33556126d1a6308ae9b234385ecfdc9dc6b474653f2',1,'NombreNiveles.cs']]],
+  ['nameinserter_2',['NameInserter',['../class_name_inserter.html',1,'']]],
+  ['nameinserter_2ecs_3',['NameInserter.cs',['../_name_inserter_8cs.html',1,'']]],
+  ['navigate_4',['Navigate',['../struct_player_input_1_1_u_i_actions.html#a3cf15d7e56eb6f5283e85f132ff34487',1,'PlayerInput::UIActions']]],
+  ['nextpage_5',['NextPage',['../class_display_score_table.html#aff91ed0d4d5d3d5fe05f672f3360547f',1,'DisplayScoreTable']]],
+  ['nivel_6',['Nivel',['../class_level_manager.html#aafc7f2a3ba04d03969539cc83327ea83',1,'LevelManager']]],
+  ['nombrecheckpoint_7',['NombreCheckpoint',['../_nombre_checkpoint_8cs.html#ab72c6ce17b5e4c351e95d99b76e90bbd',1,'NombreCheckpoint.cs']]],
+  ['nombrecheckpoint_2ecs_8',['NombreCheckpoint.cs',['../_nombre_checkpoint_8cs.html',1,'']]],
+  ['nombreniveles_9',['NombreNiveles',['../_nombre_niveles_8cs.html#a7a56cd37f5c47f2da14f4b33556126d1',1,'NombreNiveles.cs']]],
+  ['nombreniveles_10',['nombreNiveles',['../class_ejecutar_victoria.html#ac46668fee87dbe1885b53d2bdc492edf',1,'EjecutarVictoria']]],
+  ['nombreniveles_2ecs_11',['NombreNiveles.cs',['../_nombre_niveles_8cs.html',1,'']]],
+  ['nomcheckpoint_12',['nomCheckpoint',['../class_tuberia.html#ad34c46639c6bf27e0237d7b02a2fd1e4',1,'Tuberia']]],
+  ['nomniveles_13',['nomNiveles',['../class_tuberia.html#ac79cbc4904a0c5df5547a833ffd75cbf',1,'Tuberia']]],
+  ['none_14',['None',['../_nombre_checkpoint_8cs.html#ab72c6ce17b5e4c351e95d99b76e90bbda6adf97f83acf6453d4a6a4b1070f3754',1,'NombreCheckpoint.cs']]],
+  ['normal_15',['Normal',['../class_seleccion_dificultad.html#a3fb3bf6a697a474ddae284516e490c32',1,'SeleccionDificultad.Normal()'],['../_dificultad_8cs.html#a27e53175e5a1bcdfaedde98f3f34efd8a960b44c579bc2f6818d2daaf9e4c16f0',1,'Normal:&#160;Dificultad.cs']]],
+  ['nuevapartidabutton_16',['NuevaPartidaButton',['../class_nueva_partida_button.html',1,'']]],
+  ['nuevapartidabutton_2ecs_17',['NuevaPartidaButton.cs',['../_nueva_partida_button_8cs.html',1,'']]],
+  ['nya_18',['Nya',['../class_change_idiomas.html#a16783a355fdd137ca3758c9d1b4760e7',1,'ChangeIdiomas.Nya()'],['../_idioma_8cs.html#ac01987c64410373bfad5e90e011e389fa704c428d92b32d687708b00cbc92380f',1,'Nya:&#160;Idioma.cs']]]
+];

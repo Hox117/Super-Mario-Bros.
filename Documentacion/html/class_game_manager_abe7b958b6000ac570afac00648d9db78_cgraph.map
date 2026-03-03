@@ -1,0 +1,7 @@
+<map id="GameManager.Win" name="GameManager.Win">
+<area shape="rect" id="Node000001" title="Guarda las stats necesarias y cambia a otro nivel." alt="" coords="5,31,139,57"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#a3f60342c97494f938a1a5c326c8e1855" title="Cambia el checkpoint registrado." alt="" coords="187,5,404,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,34,174,32,168,33,139,39"/>
+<area shape="rect" id="Node000003" href="$class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="204,56,386,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,49,191,57,186,58,139,54"/>
+</map>

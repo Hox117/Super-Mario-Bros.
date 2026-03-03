@@ -1,0 +1,13 @@
+<map id="Tuberia.OnCollisionStay2D" name="Tuberia.OnCollisionStay2D">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,85,185,112"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#a3f60342c97494f938a1a5c326c8e1855" title="Cambia el checkpoint registrado." alt="" coords="233,5,450,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,82,232,41,262,35,257,37,234,47,128,87"/>
+<area shape="rect" id="Node000003" href="$class_level_manager.html#ad1b8e6cd9f4b2dba9a473ac7bcc92e54" title="Cambia de escena a otra zona si no se indica nada se repite la escena." alt="" coords="251,56,432,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,85,238,81,233,83,186,91"/>
+<area shape="rect" id="Node000004" href="$class_player_controller.html#ac9c4a4687f94c143ea1ca647d7e051ca" title="Devuelve la variable IsOnground a elementos externos." alt="" coords="258,107,425,149"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="185,107,245,115,240,117,185,112"/>
+<area shape="rect" id="Node000006" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="258,173,425,200"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="123,110,174,135,234,159,260,169,255,169,232,164,172,139,122,115"/>
+<area shape="rect" id="Node000005" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="498,115,686,141"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="425,125,485,128,480,128,426,131"/>
+</map>

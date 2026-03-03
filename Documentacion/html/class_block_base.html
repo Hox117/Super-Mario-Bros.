@@ -1,0 +1,1160 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Super Mario Bros.: Referencia de la clase BlockBase</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="SMBingame.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Super Mario Bros.
+   </div>
+   <div id="projectbrief">Proyecto realizado por Gabriel Arráez García.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_block_base.html','','class_block_base-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia de la clase BlockBase</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas.  
+ <a href="#details">Más...</a></p>
+<div class="dynheader">
+Diagrama de herencia de BlockBase</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base__inherit__graph.png" border="0" usemap="#a_block_base_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="a_block_base_inherit__map" id="a_block_base_inherit__map">
+<area shape="rect" title="Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas." alt="" coords="91,80,175,107"/>
+<area shape="rect" href="class_brick_block.html" title="Clase del Bloque Question Block proveniente de Block Base. –Agrega sistema de generación de Objetos." alt="" coords="31,155,115,181"/>
+<area shape="poly" title=" " alt="" coords="111,121,85,156,81,153,115,117"/>
+<area shape="rect" href="class_question_block.html" title="Clase del Bloque Question Block proveniente de Block Base. –Agrega sistema de generación de Objetos." alt="" coords="140,155,246,181"/>
+<area shape="poly" title=" " alt="" coords="154,116,185,154,180,154,152,121"/>
+<area shape="rect" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" title=" " alt="" coords="84,41,123,79,118,80,84,46"/>
+<area shape="rect" href="interface_is_hitable_animation.html" title="Interfaz que define que un objeto es golpeable." alt="" coords="141,5,272,32"/>
+<area shape="poly" title=" " alt="" coords="181,45,148,81,144,78,184,41"/>
+<area shape="rect" href="class_invisible_block.html" title="Clase del Bloque Invisible Block proveniente de Question Block. –Comprueba la posicion de los pies de..." alt="" coords="142,229,244,256"/>
+<area shape="poly" title=" " alt="" coords="195,195,195,230,191,228,191,199"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">leyenda</a>]</span></center></div>
+<div class="dynheader">
+Diagrama de colaboración de BlockBase:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base__coll__graph.png" border="0" usemap="#a_block_base_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="a_block_base_coll__map" id="a_block_base_coll__map">
+<area shape="rect" title="Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas." alt="" coords="64,180,148,207"/>
+<area shape="rect" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" title=" " alt="" coords="63,45,73,107,87,147,102,180,97,180,82,149,68,109,61,49"/>
+<area shape="rect" href="class_coin.html" title="Clase del objeto Moneda y sus derivados." alt="" coords="82,81,130,108"/>
+<area shape="poly" title=" " alt="" coords="77,42,101,81,96,81,76,48"/>
+<area shape="rect" href="interface_is_hitable_animation.html" title="Interfaz que define que un objeto es golpeable." alt="" coords="154,81,285,108"/>
+<area shape="poly" title=" " alt="" coords="198,118,156,158,125,182,123,177,153,154,194,120"/>
+<area shape="poly" title=" " alt="" coords="108,122,109,181,104,179,104,125"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">leyenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Métodos públicos</h2></td></tr>
+<tr class="memitem:a154bd58d2786487bf99bb87111d34203" id="r_a154bd58d2786487bf99bb87111d34203"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a154bd58d2786487bf99bb87111d34203">CheckHit</a> ()</td></tr>
+<tr class="memdesc:a154bd58d2786487bf99bb87111d34203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Código que ejecuta la lógica de golpeo.  <br /></td></tr>
+<tr class="memitem:ae71b09da3d369e30537e2b2b399397ea" id="r_ae71b09da3d369e30537e2b2b399397ea"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae71b09da3d369e30537e2b2b399397ea">GetActivated</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Métodos protegidos</h2></td></tr>
+<tr class="memitem:a75dd6777c986ea7950e29466fad6de82" id="r_a75dd6777c986ea7950e29466fad6de82"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a75dd6777c986ea7950e29466fad6de82">Start</a> ()</td></tr>
+<tr class="memitem:ad03584f089fe84a0c40d2446791153b0" id="r_ad03584f089fe84a0c40d2446791153b0"><td class="memItemLeft">virtual IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#ad03584f089fe84a0c40d2446791153b0">hitAnim</a> (Transform transform, Vector3 ubicacionInicial, float velocidad, float offsetY, bool retrocede)</td></tr>
+<tr class="memdesc:ad03584f089fe84a0c40d2446791153b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado.  <br /></td></tr>
+<tr class="memitem:ac50bacc53e18ad5f22aeb7cd78b73523" id="r_ac50bacc53e18ad5f22aeb7cd78b73523"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ac50bacc53e18ad5f22aeb7cd78b73523">MoveTowards</a> (Transform transform, Vector3 posicionObjetivo, float Velocidad)</td></tr>
+<tr class="memitem:ab1deae607e2a00f50a696ad380919f13" id="r_ab1deae607e2a00f50a696ad380919f13"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab1deae607e2a00f50a696ad380919f13">InstanciarMonedas</a> ()</td></tr>
+<tr class="memitem:a5037ad7aa2715ba827494abc1b3582b6" id="r_a5037ad7aa2715ba827494abc1b3582b6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5037ad7aa2715ba827494abc1b3582b6">OnCollisionStay2D</a> (Collision2D collision)</td></tr>
+<tr class="memdesc:a5037ad7aa2715ba827494abc1b3582b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lógica que decide que hacer al colisionar con un objeto mientras se halla en plena animación.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Atributos protegidos</h2></td></tr>
+<tr class="memitem:a6d802496de5e9103646d800ad4b46ca5" id="r_a6d802496de5e9103646d800ad4b46ca5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6d802496de5e9103646d800ad4b46ca5">_isActivated</a> = false</td></tr>
+<tr class="memdesc:a6d802496de5e9103646d800ad4b46ca5"><td class="mdescLeft">&#160;</td><td class="mdescRight">true, deja de poder ser golpeado; false, puede ser golpeado.  <br /></td></tr>
+<tr class="memitem:a1879a3e2be5f6c87daab63ef298f9340" id="r_a1879a3e2be5f6c87daab63ef298f9340"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1879a3e2be5f6c87daab63ef298f9340">_inAnimation</a> = false</td></tr>
+<tr class="memitem:a680b9e22172fb9701ae74b521e22f5b5" id="r_a680b9e22172fb9701ae74b521e22f5b5"><td class="memItemLeft"><a class="el" href="class_coin.html">Coin</a>&#160;</td><td class="memItemRight"><a class="el" href="#a680b9e22172fb9701ae74b521e22f5b5">_Coin</a></td></tr>
+<tr class="memdesc:a680b9e22172fb9701ae74b521e22f5b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prefab Moneda. /summary&gt;.  <br /></td></tr>
+<tr class="memitem:a0d33caf65b707b46bd09f4c97da4e5e9" id="r_a0d33caf65b707b46bd09f4c97da4e5e9"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0d33caf65b707b46bd09f4c97da4e5e9">_NumberCoinsToDrop</a></td></tr>
+<tr class="memdesc:a0d33caf65b707b46bd09f4c97da4e5e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Numero de monedas a soltar.  <br /></td></tr>
+<tr class="memitem:a7c3704476bfdcba08973e05ee5334203" id="r_a7c3704476bfdcba08973e05ee5334203"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7c3704476bfdcba08973e05ee5334203">_exitAtTheSameTime</a> = false</td></tr>
+<tr class="memdesc:a7c3704476bfdcba08973e05ee5334203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica si salen todas las monedas a la vez.  <br /></td></tr>
+<tr class="memitem:a884828735987c1086b151dbeeeec0f2b" id="r_a884828735987c1086b151dbeeeec0f2b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a884828735987c1086b151dbeeeec0f2b">_coinsDropped</a> = false</td></tr>
+<tr class="memitem:a97ef5afab05c35c2acf02aa24583d464" id="r_a97ef5afab05c35c2acf02aa24583d464"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a97ef5afab05c35c2acf02aa24583d464">_velocityItemInside</a> = 5</td></tr>
+<tr class="memdesc:a97ef5afab05c35c2acf02aa24583d464"><td class="mdescLeft">&#160;</td><td class="mdescRight">Velocidad a la que salen los items, incluyendose las monedas.  <br /></td></tr>
+<tr class="memitem:a7fadd61ce61caa7793964442ed07c318" id="r_a7fadd61ce61caa7793964442ed07c318"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a7fadd61ce61caa7793964442ed07c318">_offsetItemInside</a> = 1.5f</td></tr>
+<tr class="memdesc:a7fadd61ce61caa7793964442ed07c318"><td class="mdescLeft">&#160;</td><td class="mdescRight">Offset del eje Y hasta el que llega la animacion antes de ser soltados.  <br /></td></tr>
+<tr class="memitem:af36eeb7bab6e99b7ddba8560507348d0" id="r_af36eeb7bab6e99b7ddba8560507348d0"><td class="memItemLeft">GameObject&#160;</td><td class="memItemRight"><a class="el" href="#af36eeb7bab6e99b7ddba8560507348d0">_mario</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Métodos privados</h2></td></tr>
+<tr class="memitem:ad85a1951a41b60bcb39a04056428e75d" id="r_ad85a1951a41b60bcb39a04056428e75d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad85a1951a41b60bcb39a04056428e75d">EjecutarAnim</a> ()</td></tr>
+<tr class="memitem:a8a70f954a0a71996b181e78c43dc8d88" id="r_a8a70f954a0a71996b181e78c43dc8d88"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8a70f954a0a71996b181e78c43dc8d88">PuedeInstanciarMonedas</a> ()</td></tr>
+<tr class="memitem:a6a5aa16c4f2b075dc6b65107e70c5388" id="r_a6a5aa16c4f2b075dc6b65107e70c5388"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a6a5aa16c4f2b075dc6b65107e70c5388">CoinCreator</a> (<a class="el" href="class_coin.html">Coin</a> coin, bool exitAtTheSameTime)</td></tr>
+<tr class="memdesc:a6a5aa16c4f2b075dc6b65107e70c5388"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instancia las Monedas.  <br /></td></tr>
+<tr class="memitem:a231b7cf8d15684c3971f2d2d40c58094" id="r_a231b7cf8d15684c3971f2d2d40c58094"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a231b7cf8d15684c3971f2d2d40c58094">SpawnAllCoins</a> ()</td></tr>
+<tr class="memitem:a18ca00d547a5cc837135912bc616b313" id="r_a18ca00d547a5cc837135912bc616b313"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a18ca00d547a5cc837135912bc616b313">SpawnSingleCoin</a> ()</td></tr>
+<tr class="memitem:a9014921a1944f0e688dfa7ecbea40fa9" id="r_a9014921a1944f0e688dfa7ecbea40fa9"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a9014921a1944f0e688dfa7ecbea40fa9">CrearYAnimarMoneda</a> ()</td></tr>
+<tr class="memitem:a86a6fc3bbf3829aa4e9dd07670458f05" id="r_a86a6fc3bbf3829aa4e9dd07670458f05"><td class="memItemLeft"><a class="el" href="class_coin.html">Coin</a>&#160;</td><td class="memItemRight"><a class="el" href="#a86a6fc3bbf3829aa4e9dd07670458f05">GenerateCoin</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos privados</h2></td></tr>
+<tr class="memitem:a89dee80a66c12192882e7da70a13f8c9" id="r_a89dee80a66c12192882e7da70a13f8c9"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a89dee80a66c12192882e7da70a13f8c9">_offsetYBloque</a> = 0.5f</td></tr>
+<tr class="memdesc:a89dee80a66c12192882e7da70a13f8c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Offset del eje Y en el que se mueve el bloque. /summary&gt;.  <br /></td></tr>
+<tr class="memitem:a106e505403531594f012bdea8d2571d1" id="r_a106e505403531594f012bdea8d2571d1"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a106e505403531594f012bdea8d2571d1">_velocidadBloque</a> = 5</td></tr>
+<tr class="memdesc:a106e505403531594f012bdea8d2571d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Velocidad de la animación del Bloque.  <br /></td></tr>
+<tr class="memitem:ab21e1a1703cf4763ba66da13a41d315a" id="r_ab21e1a1703cf4763ba66da13a41d315a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ab21e1a1703cf4763ba66da13a41d315a">_coinDropCounter</a> = 0</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Clase Base del Bloque que incluye el movimiento, la logica de las físicas y la creación de monedas. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones miembro</h2>
+<a id="a154bd58d2786487bf99bb87111d34203" name="a154bd58d2786487bf99bb87111d34203"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a154bd58d2786487bf99bb87111d34203">&#9670;&#160;</a></span>CheckHit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void BlockBase.CheckHit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Código que ejecuta la lógica de golpeo. </p>
+
+<p>Implementa <a class="el" href="interface_is_hitable_animation.html#a7e824b320d31a256540d1eeb3aaef8f6">IsHitableAnimation</a>.</p>
+
+<p>Reimplementado en <a class="el" href="class_brick_block.html#a32c58ecbd90e04c585c5929bd0202baf">BrickBlock</a>, <a class="el" href="class_invisible_block.html#ac0a9053dab4fa849e9068b1cce42d7f9">InvisibleBlock</a> y <a class="el" href="class_question_block.html#a5f6245014be219863f1d91e94a5be8a0">QuestionBlock</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_a154bd58d2786487bf99bb87111d34203_cgraph.png" border="0" usemap="#aclass_block_base_a154bd58d2786487bf99bb87111d34203_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_a154bd58d2786487bf99bb87111d34203_cgraph" id="aclass_block_base_a154bd58d2786487bf99bb87111d34203_cgraph">
+<area shape="rect" title="Código que ejecuta la lógica de golpeo." alt="" coords="5,44,149,71"/>
+<area shape="rect" href="class_block_base.html#ad85a1951a41b60bcb39a04056428e75d" title=" " alt="" coords="937,19,1104,45"/>
+<area shape="poly" title=" " alt="" coords="149,53,922,32,921,37,149,58"/>
+<area shape="rect" href="class_block_base.html#ab1deae607e2a00f50a696ad380919f13" title=" " alt="" coords="197,69,395,96"/>
+<area shape="poly" title=" " alt="" coords="149,63,184,68,179,70,150,68"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="1194,19,1326,45"/>
+<area shape="poly" title=" " alt="" coords="1104,29,1181,32,1175,32,1104,35"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="1392,5,1562,32"/>
+<area shape="poly" title=" " alt="" coords="1327,25,1380,25,1375,25,1327,31"/>
+<area shape="rect" href="class_block_base.html#a6a5aa16c4f2b075dc6b65107e70c5388" title="Instancia las Monedas." alt="" coords="455,69,613,96"/>
+<area shape="poly" title=" " alt="" coords="395,80,442,82,437,83,396,85"/>
+<area shape="rect" href="class_block_base.html#a8a70f954a0a71996b181e78c43dc8d88" title=" " alt="" coords="443,120,625,163"/>
+<area shape="poly" title=" " alt="" coords="353,94,433,116,427,116,353,99"/>
+<area shape="rect" href="class_block_base.html#a231b7cf8d15684c3971f2d2d40c58094" title=" " alt="" coords="680,69,858,96"/>
+<area shape="poly" title=" " alt="" coords="613,80,668,82,662,83,614,85"/>
+<area shape="rect" href="class_block_base.html#a18ca00d547a5cc837135912bc616b313" title=" " alt="" coords="673,120,865,147"/>
+<area shape="poly" title=" " alt="" coords="600,94,692,116,686,116,599,99"/>
+<area shape="rect" href="class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="913,95,1128,121"/>
+<area shape="poly" title=" " alt="" coords="858,89,900,96,895,96,858,94"/>
+<area shape="poly" title=" " alt="" coords="1065,91,1198,51,1204,50,1066,97"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="1210,95,1310,121"/>
+<area shape="poly" title=" " alt="" coords="1128,105,1197,108,1192,108,1129,111"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="1176,145,1344,172"/>
+<area shape="poly" title=" " alt="" coords="1087,119,1182,142,1176,141,1087,125"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="1397,56,1557,83"/>
+<area shape="poly" title=" " alt="" coords="1310,96,1381,86,1386,86,1311,102"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="1393,107,1561,133"/>
+<area shape="poly" title=" " alt="" coords="1311,108,1380,114,1375,115,1311,113"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="1393,157,1561,184"/>
+<area shape="poly" title=" " alt="" coords="1309,119,1416,153,1411,152,1309,125"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="1612,56,1800,83"/>
+<area shape="poly" title=" " alt="" coords="1557,67,1599,69,1593,69,1558,72"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="1610,157,1802,184"/>
+<area shape="poly" title=" " alt="" coords="1561,168,1597,171,1592,171,1561,173"/>
+<area shape="poly" title=" " alt="" coords="865,121,894,121,900,120,865,126"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a6a5aa16c4f2b075dc6b65107e70c5388" name="a6a5aa16c4f2b075dc6b65107e70c5388"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a5aa16c4f2b075dc6b65107e70c5388">&#9670;&#160;</a></span>CoinCreator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator BlockBase.CoinCreator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_coin.html">Coin</a></td>          <td class="paramname"><span class="paramname"><em>coin</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>exitAtTheSameTime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Instancia las Monedas. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">coin</td><td>Prefab Moneda.</td></tr>
+    <tr><td class="paramname">exitAtTheSameTime</td><td>true, salen de forma seguida; false, sale solo una.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd></dd></dl>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_a6a5aa16c4f2b075dc6b65107e70c5388_cgraph.png" border="0" usemap="#aclass_block_base_a6a5aa16c4f2b075dc6b65107e70c5388_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_a6a5aa16c4f2b075dc6b65107e70c5388_cgraph" id="aclass_block_base_a6a5aa16c4f2b075dc6b65107e70c5388_cgraph">
+<area shape="rect" title="Instancia las Monedas." alt="" coords="5,107,164,133"/>
+<area shape="rect" href="class_block_base.html#a231b7cf8d15684c3971f2d2d40c58094" title=" " alt="" coords="219,81,396,108"/>
+<area shape="poly" title=" " alt="" coords="163,108,206,106,201,107,165,114"/>
+<area shape="rect" href="class_block_base.html#a18ca00d547a5cc837135912bc616b313" title=" " alt="" coords="212,132,403,159"/>
+<area shape="poly" title=" " alt="" coords="164,126,199,132,193,133,164,132"/>
+<area shape="rect" href="class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="451,107,666,133"/>
+<area shape="poly" title=" " alt="" coords="396,101,438,107,433,108,396,106"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="748,56,849,83"/>
+<area shape="poly" title=" " alt="" coords="625,103,730,83,736,83,626,109"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="714,107,883,133"/>
+<area shape="poly" title=" " alt="" coords="667,117,701,120,696,120,667,123"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="732,157,865,184"/>
+<area shape="poly" title=" " alt="" coords="626,131,720,154,715,153,625,137"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="935,5,1096,32"/>
+<area shape="poly" title=" " alt="" coords="848,55,938,37,943,36,849,60"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="932,56,1099,83"/>
+<area shape="poly" title=" " alt="" coords="849,67,919,69,913,70,849,72"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="931,107,1100,133"/>
+<area shape="poly" title=" " alt="" coords="849,78,943,103,938,102,849,84"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="1150,5,1338,32"/>
+<area shape="poly" title=" " alt="" coords="1096,16,1137,18,1132,19,1096,21"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="1148,107,1340,133"/>
+<area shape="poly" title=" " alt="" coords="1100,117,1135,120,1130,120,1100,123"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="931,157,1100,184"/>
+<area shape="poly" title=" " alt="" coords="865,168,918,171,913,171,865,173"/>
+<area shape="poly" title=" " alt="" coords="403,133,438,132,433,133,404,138"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a9014921a1944f0e688dfa7ecbea40fa9" name="a9014921a1944f0e688dfa7ecbea40fa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9014921a1944f0e688dfa7ecbea40fa9">&#9670;&#160;</a></span>CrearYAnimarMoneda()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator BlockBase.CrearYAnimarMoneda </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_a9014921a1944f0e688dfa7ecbea40fa9_cgraph.png" border="0" usemap="#aclass_block_base_a9014921a1944f0e688dfa7ecbea40fa9_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_a9014921a1944f0e688dfa7ecbea40fa9_cgraph" id="aclass_block_base_a9014921a1944f0e688dfa7ecbea40fa9_cgraph">
+<area shape="rect" title=" " alt="" coords="5,107,221,133"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="303,56,403,83"/>
+<area shape="poly" title=" " alt="" coords="179,103,290,82,285,84,180,109"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="269,107,437,133"/>
+<area shape="poly" title=" " alt="" coords="221,117,256,120,250,120,221,123"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="287,157,419,184"/>
+<area shape="poly" title=" " alt="" coords="180,131,274,153,269,154,180,137"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="490,5,650,32"/>
+<area shape="poly" title=" " alt="" coords="403,55,497,35,492,37,404,60"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="486,56,653,83"/>
+<area shape="poly" title=" " alt="" coords="403,67,473,69,468,70,404,72"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="486,107,654,133"/>
+<area shape="poly" title=" " alt="" coords="403,78,497,102,492,103,403,84"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="704,5,893,32"/>
+<area shape="poly" title=" " alt="" coords="650,16,691,18,686,19,650,21"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="702,107,895,133"/>
+<area shape="poly" title=" " alt="" coords="654,117,690,120,684,120,654,123"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="485,157,654,184"/>
+<area shape="poly" title=" " alt="" coords="420,168,473,171,467,171,420,173"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad85a1951a41b60bcb39a04056428e75d" name="ad85a1951a41b60bcb39a04056428e75d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad85a1951a41b60bcb39a04056428e75d">&#9670;&#160;</a></span>EjecutarAnim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BlockBase.EjecutarAnim </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_ad85a1951a41b60bcb39a04056428e75d_cgraph.png" border="0" usemap="#aclass_block_base_ad85a1951a41b60bcb39a04056428e75d_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_ad85a1951a41b60bcb39a04056428e75d_cgraph" id="aclass_block_base_ad85a1951a41b60bcb39a04056428e75d_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,172,32"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="220,5,352,32"/>
+<area shape="poly" title=" " alt="" coords="172,16,207,19,201,19,172,21"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="400,5,569,32"/>
+<area shape="poly" title=" " alt="" coords="352,16,387,19,382,19,353,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a86a6fc3bbf3829aa4e9dd07670458f05" name="a86a6fc3bbf3829aa4e9dd07670458f05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86a6fc3bbf3829aa4e9dd07670458f05">&#9670;&#160;</a></span>GenerateCoin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_coin.html">Coin</a> BlockBase.GenerateCoin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae71b09da3d369e30537e2b2b399397ea" name="ae71b09da3d369e30537e2b2b399397ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae71b09da3d369e30537e2b2b399397ea">&#9670;&#160;</a></span>GetActivated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BlockBase.GetActivated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad03584f089fe84a0c40d2446791153b0" name="ad03584f089fe84a0c40d2446791153b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad03584f089fe84a0c40d2446791153b0">&#9670;&#160;</a></span>hitAnim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual IEnumerator BlockBase.hitAnim </td>
+          <td>(</td>
+          <td class="paramtype">Transform</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Vector3</td>          <td class="paramname"><span class="paramname"><em>ubicacionInicial</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>velocidad</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>offsetY</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>retrocede</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">transform</td><td></td></tr>
+    <tr><td class="paramname">ubicacionInicial</td><td></td></tr>
+    <tr><td class="paramname">velocidad</td><td></td></tr>
+    <tr><td class="paramname">offsetY</td><td></td></tr>
+    <tr><td class="paramname">retrocede</td><td>true, vuelve a ubicaciónInicial; false, se queda en offsetY</td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplementado en <a class="el" href="class_brick_block.html#aca4a65f710fdde3c3fe6af75c1abfaec">BrickBlock</a> y <a class="el" href="class_invisible_block.html#a8e5524d3523d2fc2dae2990626db7571">InvisibleBlock</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_ad03584f089fe84a0c40d2446791153b0_cgraph.png" border="0" usemap="#aclass_block_base_ad03584f089fe84a0c40d2446791153b0_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_ad03584f089fe84a0c40d2446791153b0_cgraph" id="aclass_block_base_ad03584f089fe84a0c40d2446791153b0_cgraph">
+<area shape="rect" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="5,5,138,32"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="186,5,355,32"/>
+<area shape="poly" title=" " alt="" coords="138,16,173,18,167,19,138,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab1deae607e2a00f50a696ad380919f13" name="ab1deae607e2a00f50a696ad380919f13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1deae607e2a00f50a696ad380919f13">&#9670;&#160;</a></span>InstanciarMonedas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BlockBase.InstanciarMonedas </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_ab1deae607e2a00f50a696ad380919f13_cgraph.png" border="0" usemap="#aclass_block_base_ab1deae607e2a00f50a696ad380919f13_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_ab1deae607e2a00f50a696ad380919f13_cgraph" id="aclass_block_base_ab1deae607e2a00f50a696ad380919f13_cgraph">
+<area shape="rect" title=" " alt="" coords="5,136,204,163"/>
+<area shape="rect" href="class_block_base.html#a6a5aa16c4f2b075dc6b65107e70c5388" title="Instancia las Monedas." alt="" coords="264,107,422,133"/>
+<area shape="poly" title=" " alt="" coords="204,134,251,131,246,132,205,140"/>
+<area shape="rect" href="class_block_base.html#a8a70f954a0a71996b181e78c43dc8d88" title=" " alt="" coords="252,157,434,200"/>
+<area shape="poly" title=" " alt="" coords="204,159,239,165,234,166,204,164"/>
+<area shape="rect" href="class_block_base.html#a231b7cf8d15684c3971f2d2d40c58094" title=" " alt="" coords="489,81,666,108"/>
+<area shape="poly" title=" " alt="" coords="422,109,476,105,471,106,423,114"/>
+<area shape="rect" href="class_block_base.html#a18ca00d547a5cc837135912bc616b313" title=" " alt="" coords="482,132,673,159"/>
+<area shape="poly" title=" " alt="" coords="422,126,469,133,464,133,422,131"/>
+<area shape="rect" href="class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="721,107,937,133"/>
+<area shape="poly" title=" " alt="" coords="667,101,709,108,703,108,667,106"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="1019,56,1119,83"/>
+<area shape="poly" title=" " alt="" coords="895,103,1001,83,1006,83,896,109"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="985,107,1153,133"/>
+<area shape="poly" title=" " alt="" coords="937,117,972,120,966,120,937,123"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="1003,157,1135,184"/>
+<area shape="poly" title=" " alt="" coords="896,131,990,154,985,153,896,137"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="1206,5,1366,32"/>
+<area shape="poly" title=" " alt="" coords="1119,55,1208,37,1213,36,1120,60"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="1202,56,1369,83"/>
+<area shape="poly" title=" " alt="" coords="1119,67,1189,69,1184,69,1119,72"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="1202,107,1370,133"/>
+<area shape="poly" title=" " alt="" coords="1120,78,1213,103,1208,102,1119,84"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="1420,5,1609,32"/>
+<area shape="poly" title=" " alt="" coords="1366,16,1407,18,1402,19,1366,21"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="1418,107,1611,133"/>
+<area shape="poly" title=" " alt="" coords="1370,117,1406,120,1400,120,1370,123"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="1201,157,1370,184"/>
+<area shape="poly" title=" " alt="" coords="1136,168,1189,171,1183,171,1136,173"/>
+<area shape="poly" title=" " alt="" coords="673,133,703,133,708,132,674,138"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac50bacc53e18ad5f22aeb7cd78b73523" name="ac50bacc53e18ad5f22aeb7cd78b73523"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac50bacc53e18ad5f22aeb7cd78b73523">&#9670;&#160;</a></span>MoveTowards()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void BlockBase.MoveTowards </td>
+          <td>(</td>
+          <td class="paramtype">Transform</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Vector3</td>          <td class="paramname"><span class="paramname"><em>posicionObjetivo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>Velocidad</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5037ad7aa2715ba827494abc1b3582b6" name="a5037ad7aa2715ba827494abc1b3582b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5037ad7aa2715ba827494abc1b3582b6">&#9670;&#160;</a></span>OnCollisionStay2D()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BlockBase.OnCollisionStay2D </td>
+          <td>(</td>
+          <td class="paramtype">Collision2D</td>          <td class="paramname"><span class="paramname"><em>collision</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lógica que decide que hacer al colisionar con un objeto mientras se halla en plena animación. </p>
+<p>summary&gt; Llamado desde otras clases devuelve si el objeto ya ha sido activado </p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_a5037ad7aa2715ba827494abc1b3582b6_cgraph.png" border="0" usemap="#aclass_block_base_a5037ad7aa2715ba827494abc1b3582b6_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_a5037ad7aa2715ba827494abc1b3582b6_cgraph" id="aclass_block_base_a5037ad7aa2715ba827494abc1b3582b6_cgraph">
+<area shape="rect" title="Lógica que decide que hacer al colisionar con un objeto mientras se halla en plena animación." alt="" coords="5,44,205,71"/>
+<area shape="rect" href="class_block_base.html#a154bd58d2786487bf99bb87111d34203" title="Código que ejecuta la lógica de golpeo." alt="" coords="253,44,396,71"/>
+<area shape="poly" title=" " alt="" coords="205,55,240,56,235,58,206,60"/>
+<area shape="rect" href="class_block_base.html#ad85a1951a41b60bcb39a04056428e75d" title=" " alt="" coords="1184,19,1351,45"/>
+<area shape="poly" title=" " alt="" coords="396,53,1169,32,1169,37,397,58"/>
+<area shape="rect" href="class_block_base.html#ab1deae607e2a00f50a696ad380919f13" title=" " alt="" coords="444,69,642,96"/>
+<area shape="poly" title=" " alt="" coords="396,63,431,69,426,70,397,68"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="1441,19,1574,45"/>
+<area shape="poly" title=" " alt="" coords="1351,29,1428,32,1423,32,1351,35"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="1640,5,1809,32"/>
+<area shape="poly" title=" " alt="" coords="1574,25,1627,25,1622,25,1574,31"/>
+<area shape="rect" href="class_block_base.html#a6a5aa16c4f2b075dc6b65107e70c5388" title="Instancia las Monedas." alt="" coords="702,69,861,96"/>
+<area shape="poly" title=" " alt="" coords="643,80,690,82,684,83,643,85"/>
+<area shape="rect" href="class_block_base.html#a8a70f954a0a71996b181e78c43dc8d88" title=" " alt="" coords="690,120,873,163"/>
+<area shape="poly" title=" " alt="" coords="601,94,680,116,675,116,600,99"/>
+<area shape="rect" href="class_block_base.html#a231b7cf8d15684c3971f2d2d40c58094" title=" " alt="" coords="928,69,1105,96"/>
+<area shape="poly" title=" " alt="" coords="861,80,915,82,910,83,861,85"/>
+<area shape="rect" href="class_block_base.html#a18ca00d547a5cc837135912bc616b313" title=" " alt="" coords="921,120,1112,147"/>
+<area shape="poly" title=" " alt="" coords="847,94,939,116,934,116,847,99"/>
+<area shape="rect" href="class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="1160,95,1375,121"/>
+<area shape="poly" title=" " alt="" coords="1105,89,1147,96,1142,96,1105,94"/>
+<area shape="poly" title=" " alt="" coords="1312,91,1446,51,1451,50,1313,97"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="1457,95,1558,121"/>
+<area shape="poly" title=" " alt="" coords="1376,105,1444,108,1439,108,1376,111"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="1423,145,1592,172"/>
+<area shape="poly" title=" " alt="" coords="1335,119,1429,142,1424,141,1334,125"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="1644,56,1804,83"/>
+<area shape="poly" title=" " alt="" coords="1558,96,1628,86,1633,86,1558,102"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="1641,107,1808,133"/>
+<area shape="poly" title=" " alt="" coords="1558,108,1628,115,1622,115,1558,113"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="1640,157,1808,184"/>
+<area shape="poly" title=" " alt="" coords="1557,119,1663,153,1658,152,1556,125"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="1859,56,2047,83"/>
+<area shape="poly" title=" " alt="" coords="1805,67,1846,69,1841,69,1805,72"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="1857,157,2049,184"/>
+<area shape="poly" title=" " alt="" coords="1809,168,1844,171,1839,171,1809,173"/>
+<area shape="poly" title=" " alt="" coords="1112,121,1142,121,1147,120,1113,126"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8a70f954a0a71996b181e78c43dc8d88" name="a8a70f954a0a71996b181e78c43dc8d88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a70f954a0a71996b181e78c43dc8d88">&#9670;&#160;</a></span>PuedeInstanciarMonedas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BlockBase.PuedeInstanciarMonedas </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a231b7cf8d15684c3971f2d2d40c58094" name="a231b7cf8d15684c3971f2d2d40c58094"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a231b7cf8d15684c3971f2d2d40c58094">&#9670;&#160;</a></span>SpawnAllCoins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator BlockBase.SpawnAllCoins </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_a231b7cf8d15684c3971f2d2d40c58094_cgraph.png" border="0" usemap="#aclass_block_base_a231b7cf8d15684c3971f2d2d40c58094_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_a231b7cf8d15684c3971f2d2d40c58094_cgraph" id="aclass_block_base_a231b7cf8d15684c3971f2d2d40c58094_cgraph">
+<area shape="rect" title=" " alt="" coords="5,107,183,133"/>
+<area shape="rect" href="class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="231,107,446,133"/>
+<area shape="poly" title=" " alt="" coords="183,117,218,119,212,121,184,123"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="528,56,628,83"/>
+<area shape="poly" title=" " alt="" coords="405,103,510,84,515,83,406,109"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="494,107,662,133"/>
+<area shape="poly" title=" " alt="" coords="446,117,481,120,476,120,447,123"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="512,157,644,184"/>
+<area shape="poly" title=" " alt="" coords="405,131,500,154,494,154,405,137"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="715,5,875,32"/>
+<area shape="poly" title=" " alt="" coords="628,55,717,37,723,36,629,60"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="711,56,879,83"/>
+<area shape="poly" title=" " alt="" coords="628,67,698,69,693,70,629,72"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="711,107,879,133"/>
+<area shape="poly" title=" " alt="" coords="629,78,723,103,717,103,628,84"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="930,5,1118,32"/>
+<area shape="poly" title=" " alt="" coords="875,16,917,18,911,19,876,21"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="928,107,1120,133"/>
+<area shape="poly" title=" " alt="" coords="879,117,915,120,910,120,879,123"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="710,157,880,184"/>
+<area shape="poly" title=" " alt="" coords="645,168,698,171,693,171,645,173"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a18ca00d547a5cc837135912bc616b313" name="a18ca00d547a5cc837135912bc616b313"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18ca00d547a5cc837135912bc616b313">&#9670;&#160;</a></span>SpawnSingleCoin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator BlockBase.SpawnSingleCoin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_block_base_a18ca00d547a5cc837135912bc616b313_cgraph.png" border="0" usemap="#aclass_block_base_a18ca00d547a5cc837135912bc616b313_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_block_base_a18ca00d547a5cc837135912bc616b313_cgraph" id="aclass_block_base_a18ca00d547a5cc837135912bc616b313_cgraph">
+<area shape="rect" title=" " alt="" coords="5,107,197,133"/>
+<area shape="rect" href="class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="245,107,460,133"/>
+<area shape="poly" title=" " alt="" coords="197,117,232,119,226,121,197,123"/>
+<area shape="rect" href="class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="542,56,642,83"/>
+<area shape="poly" title=" " alt="" coords="419,103,524,84,529,83,420,109"/>
+<area shape="rect" href="class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="508,107,676,133"/>
+<area shape="poly" title=" " alt="" coords="460,117,495,120,490,120,461,123"/>
+<area shape="rect" href="class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="526,157,658,184"/>
+<area shape="poly" title=" " alt="" coords="419,131,514,154,508,154,419,137"/>
+<area shape="rect" href="class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="729,5,889,32"/>
+<area shape="poly" title=" " alt="" coords="642,55,731,37,737,36,643,60"/>
+<area shape="rect" href="class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="725,56,893,83"/>
+<area shape="poly" title=" " alt="" coords="642,67,712,69,707,70,643,72"/>
+<area shape="rect" href="class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="725,107,893,133"/>
+<area shape="poly" title=" " alt="" coords="643,78,737,103,731,103,642,84"/>
+<area shape="rect" href="class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="944,5,1132,32"/>
+<area shape="poly" title=" " alt="" coords="889,16,931,18,925,19,890,21"/>
+<area shape="rect" href="class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="942,107,1134,133"/>
+<area shape="poly" title=" " alt="" coords="893,117,929,120,924,120,893,123"/>
+<area shape="rect" href="class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="724,157,894,184"/>
+<area shape="poly" title=" " alt="" coords="659,168,712,171,707,171,659,173"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a75dd6777c986ea7950e29466fad6de82" name="a75dd6777c986ea7950e29466fad6de82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75dd6777c986ea7950e29466fad6de82">&#9670;&#160;</a></span>Start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void BlockBase.Start </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplementado en <a class="el" href="class_invisible_block.html#aa4639de5a48bdc06839584f54dc8cbc2">InvisibleBlock</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentación de datos miembro</h2>
+<a id="a680b9e22172fb9701ae74b521e22f5b5" name="a680b9e22172fb9701ae74b521e22f5b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a680b9e22172fb9701ae74b521e22f5b5">&#9670;&#160;</a></span>_Coin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_coin.html">Coin</a> BlockBase._Coin</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Prefab Moneda. /summary&gt;. </p>
+
+</div>
+</div>
+<a id="ab21e1a1703cf4763ba66da13a41d315a" name="ab21e1a1703cf4763ba66da13a41d315a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab21e1a1703cf4763ba66da13a41d315a">&#9670;&#160;</a></span>_coinDropCounter</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int BlockBase._coinDropCounter = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a884828735987c1086b151dbeeeec0f2b" name="a884828735987c1086b151dbeeeec0f2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a884828735987c1086b151dbeeeec0f2b">&#9670;&#160;</a></span>_coinsDropped</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BlockBase._coinsDropped = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7c3704476bfdcba08973e05ee5334203" name="a7c3704476bfdcba08973e05ee5334203"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c3704476bfdcba08973e05ee5334203">&#9670;&#160;</a></span>_exitAtTheSameTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BlockBase._exitAtTheSameTime = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Indica si salen todas las monedas a la vez. </p>
+
+</div>
+</div>
+<a id="a1879a3e2be5f6c87daab63ef298f9340" name="a1879a3e2be5f6c87daab63ef298f9340"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1879a3e2be5f6c87daab63ef298f9340">&#9670;&#160;</a></span>_inAnimation</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BlockBase._inAnimation = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6d802496de5e9103646d800ad4b46ca5" name="a6d802496de5e9103646d800ad4b46ca5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d802496de5e9103646d800ad4b46ca5">&#9670;&#160;</a></span>_isActivated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BlockBase._isActivated = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>true, deja de poder ser golpeado; false, puede ser golpeado. </p>
+
+</div>
+</div>
+<a id="af36eeb7bab6e99b7ddba8560507348d0" name="af36eeb7bab6e99b7ddba8560507348d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af36eeb7bab6e99b7ddba8560507348d0">&#9670;&#160;</a></span>_mario</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameObject BlockBase._mario</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0d33caf65b707b46bd09f4c97da4e5e9" name="a0d33caf65b707b46bd09f4c97da4e5e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d33caf65b707b46bd09f4c97da4e5e9">&#9670;&#160;</a></span>_NumberCoinsToDrop</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int BlockBase._NumberCoinsToDrop</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Numero de monedas a soltar. </p>
+
+</div>
+</div>
+<a id="a7fadd61ce61caa7793964442ed07c318" name="a7fadd61ce61caa7793964442ed07c318"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fadd61ce61caa7793964442ed07c318">&#9670;&#160;</a></span>_offsetItemInside</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float BlockBase._offsetItemInside = 1.5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Offset del eje Y hasta el que llega la animacion antes de ser soltados. </p>
+
+</div>
+</div>
+<a id="a89dee80a66c12192882e7da70a13f8c9" name="a89dee80a66c12192882e7da70a13f8c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89dee80a66c12192882e7da70a13f8c9">&#9670;&#160;</a></span>_offsetYBloque</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float BlockBase._offsetYBloque = 0.5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Offset del eje Y en el que se mueve el bloque. /summary&gt;. </p>
+
+</div>
+</div>
+<a id="a106e505403531594f012bdea8d2571d1" name="a106e505403531594f012bdea8d2571d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a106e505403531594f012bdea8d2571d1">&#9670;&#160;</a></span>_velocidadBloque</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float BlockBase._velocidadBloque = 5</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Velocidad de la animación del Bloque. </p>
+
+</div>
+</div>
+<a id="a97ef5afab05c35c2acf02aa24583d464" name="a97ef5afab05c35c2acf02aa24583d464"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97ef5afab05c35c2acf02aa24583d464">&#9670;&#160;</a></span>_velocityItemInside</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float BlockBase._velocityItemInside = 5</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Velocidad a la que salen los items, incluyendose las monedas. </p>
+
+</div>
+</div>
+<hr/>La documentación de esta clase está generada del siguiente archivo:<ul>
+<li>Assets/Scripts/Bloques/<a class="el" href="_block_base_8cs.html">BlockBase.cs</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_block_base.html">BlockBase</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

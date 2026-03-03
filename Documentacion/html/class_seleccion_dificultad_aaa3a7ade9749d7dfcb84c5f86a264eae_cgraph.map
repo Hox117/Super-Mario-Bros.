@@ -1,0 +1,7 @@
+<map id="SeleccionDificultad.Start" name="SeleccionDificultad.Start">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,171,32"/>
+<area shape="rect" id="Node000002" href="$class_seleccion_dificultad.html#a31fd8e4542e71d66738dd20c24ebe571" title=" " alt="" coords="219,5,413,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,16,206,19,200,19,171,21"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="461,5,628,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="413,16,448,19,443,19,413,21"/>
+</map>

@@ -1,0 +1,85 @@
+{
+    "translations": [
+        {
+            "key": "_NewPlay",
+            "valor": "Nueva Partida"
+        },
+        {
+            "key": "_Config",
+            "valor": "Configuración"
+        },
+        {
+            "key": "_Exit",
+            "valor": "Salir"
+        },
+        {
+            "key": "_Difficulty",
+            "valor": "Dificultad"
+        },
+        {
+            "key": "_Lang",
+            "valor": "Idioma"
+        },
+
+        {
+            "key": "_Easy",
+            "valor": "Fácil"
+        },
+        {
+            "key": "_Normal",
+            "valor": "Normal"
+        },
+        {
+            "key": "_Hard",
+            "valor": "Difícil"
+        },
+        {
+            "key": "_ESP",
+            "valor": "Español"
+        },
+        {
+            "key": "_ENG",
+            "valor": "Inglés"
+        },
+        {
+            "key": "_NYA",
+            "valor": "Ñya"
+        },
+        {
+            "key": "_Time",
+            "valor": "Tiempo"
+        },
+        {
+            "key": "_ExitGame",
+            "valor": "Salir Del Juego"
+        },
+        {
+            "key": "_ReturnMenu",
+            "valor": "Volver al Menú"
+        },
+        {
+            "key": "_TotalPoints",
+            "valor": "Puntos Totales"
+        },
+        {
+            "key": "_TotalTime",
+            "valor": "Tiempo Total"
+        },
+        {
+            "key": "_Name",
+            "valor": "Nombre"
+        },
+        {
+            "key": "_GameOver",
+            "valor": "Fin Del Juego"
+        },
+        {
+            "key": "_Score",
+            "valor": "Puntuación"
+        },
+        {
+            "key": "_ScoreTable",
+            "valor": "Tabla de Puntuación"
+        }
+    ]
+}

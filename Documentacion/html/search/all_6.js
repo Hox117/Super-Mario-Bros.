@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['facil_0',['Facil',['../_dificultad_8cs.html#a27e53175e5a1bcdfaedde98f3f34efd8a01c1264721e9c813ee002b2241680f81',1,'Dificultad.cs']]],
+  ['facil_1',['facil',['../class_seleccion_dificultad.html#af933771c4ffca0147b246842c3e58c74',1,'SeleccionDificultad']]],
+  ['filepath_2',['filePath',['../class_score_manager.html#a231b0eeac8b2f46cacfca71783a005e1',1,'ScoreManager']]],
+  ['finalscreen_3',['FinalScreen',['../_nombre_niveles_8cs.html#a7a56cd37f5c47f2da14f4b33556126d1ac15d8be205ad3e214c93d851d38c1637',1,'NombreNiveles.cs']]],
+  ['findaction_4',['FindAction',['../class_player_input.html#a4fc164e57be3599f5c5bb93d2fff74f8',1,'PlayerInput']]],
+  ['findbinding_5',['FindBinding',['../class_player_input.html#a96e441ebd1434f66de91d281377050bb',1,'PlayerInput']]],
+  ['fire_6',['Fire',['../_estados_mario_8cs.html#a575732d3ae3c25bb88400e9bf35e4c18abd2b7e5f85a6ea65065c4ebc6d7c95bb',1,'EstadosMario.cs']]],
+  ['fireball_7',['FireBall',['../class_fire_ball.html',1,'']]],
+  ['fireball_8',['Fireball',['../struct_player_input_1_1_mario_actions.html#acd7f50c7483f6623e6f1427cb1125ae7',1,'PlayerInput::MarioActions']]],
+  ['fireball_2ecs_9',['FireBall.cs',['../_fire_ball_8cs.html',1,'']]],
+  ['fixedupdate_10',['FixedUpdate',['../class_goomba.html#a44f6c563af76729df8206c230b35fe42',1,'Goomba.FixedUpdate()'],['../class_koopa_base.html#ae52695a01aa7dc13bee40957333669cf',1,'KoopaBase.FixedUpdate()'],['../class_power_up.html#ac8129414351b4d86b887e31f41cdb999',1,'PowerUp.FixedUpdate()'],['../class_vida_extra.html#aae4a33ae042270a13c0c249da658cb7c',1,'VidaExtra.FixedUpdate()'],['../class_punch_controller.html#a3aee28195440999b2dbfbbe16e6a9b1f',1,'PunchController.FixedUpdate()'],['../class_player_controller.html#ae5bdb1b48571f67c3f722a58b6f404d4',1,'PlayerController.FixedUpdate()']]],
+  ['footcontroller_11',['FootController',['../class_foot_controller.html',1,'']]],
+  ['footcontroller_2ecs_12',['FootController.cs',['../_foot_controller_8cs.html',1,'']]],
+  ['forcex_13',['forceX',['../class_brick_destroy.html#a87dd589333259c485c4e321825fe4bd0',1,'BrickDestroy']]],
+  ['forcey_14',['forceY',['../class_brick_destroy.html#a6b52ff00c316f9771b06764ad1980bc0',1,'BrickDestroy']]],
+  ['frenomario_15',['FrenoMario',['../class_player_controller.html#a27d6bd6d5263124143e5a4c7d1941f90',1,'PlayerController']]]
+];

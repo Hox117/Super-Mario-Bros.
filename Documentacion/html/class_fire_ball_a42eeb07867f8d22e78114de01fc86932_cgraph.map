@@ -1,0 +1,13 @@
+<map id="FireBall.OnCollisionEnter2D" name="FireBall.OnCollisionEnter2D">
+<area shape="rect" id="Node000001" title="Gestiona el conteo de botes y las colisiones, interactuando con el entorno en base a ciertas opciones..." alt="" coords="5,56,190,83"/>
+<area shape="rect" id="Node000002" href="$class_fire_ball.html#a09e54e5d47ce3c23a2ee86b3d7123d22" title=" " alt="" coords="249,5,420,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,53,256,35,251,37,164,58"/>
+<area shape="rect" id="Node000003" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="250,56,418,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,67,237,69,232,70,190,72"/>
+<area shape="rect" id="Node000005" href="$class_fire_ball.html#a82deb43f79ba2a5142fc6973beb14cad" title=" " alt="" coords="238,107,431,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="164,81,256,102,251,104,163,86"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="479,56,671,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="419,67,466,69,460,70,419,72"/>
+<area shape="rect" id="Node000006" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="492,107,659,133"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="431,117,479,120,473,120,432,123"/>
+</map>

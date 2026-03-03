@@ -1,0 +1,17 @@
+<map id="PlayerInput.MarioActions.RemoveCallbacks" name="PlayerInput.MarioActions.RemoveCallbacks">
+<area shape="rect" id="Node000001" title="Unregisters &#160;and unregisters all input action callbacks via MarioActions.UnregisterCallbacks(IMarioAc..." alt="" coords="5,172,177,215"/>
+<area shape="rect" id="Node000002" href="$struct_player_input_1_1_mario_actions.html#a12453f8bb0dd8cad172721d13431b421" title="Removes InputAction.started, InputAction.performed and InputAction.canceled callbacks provided via &#160;o..." alt="" coords="225,172,396,215"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,191,211,192,207,195,178,196"/>
+<area shape="rect" id="Node000003" href="$interface_player_input_1_1_i_mario_actions.html#a7e8dcc16828d194fe530d7406279274b" title="Method invoked when associated input action &quot;Crouch&quot; is either UnityEngine.InputSystem...." alt="" coords="444,5,619,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="326,170,375,115,407,85,442,58,454,54,449,57,446,62,411,89,379,119,330,174"/>
+<area shape="rect" id="Node000004" href="$interface_player_input_1_1_i_mario_actions.html#a3ba1917a9f6ebc56c2f71909213a4144" title="Method invoked when associated input action &quot;Fireball&quot; is either UnityEngine.InputSystem...." alt="" coords="444,72,619,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="351,169,443,124,460,120,455,122,445,129,354,174"/>
+<area shape="rect" id="Node000005" href="$interface_player_input_1_1_i_mario_actions.html#a6c12e675fb7eb3e92105e0572e907ec7" title="Method invoked when associated input action &quot;Jump&quot; is either UnityEngine.InputSystem...." alt="" coords="444,139,619,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="395,178,431,175,426,176,397,183"/>
+<area shape="rect" id="Node000006" href="$interface_player_input_1_1_i_mario_actions.html#a7d3e308576ae506cae92ac2f375a9ae8" title="Method invoked when associated input action &quot;Move&quot; is either UnityEngine.InputSystem...." alt="" coords="444,205,619,248"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="396,204,431,211,426,212,396,209"/>
+<area shape="rect" id="Node000007" href="$interface_player_input_1_1_i_mario_actions.html#a7e8478116ea675621e3ca0e6aeabdc8d" title="Method invoked when associated input action &quot;Pause&quot; is either UnityEngine.InputSystem...." alt="" coords="444,272,619,315"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="353,212,445,258,460,266,455,266,443,262,352,218"/>
+<area shape="rect" id="Node000008" href="$interface_player_input_1_1_i_mario_actions.html#a2ad614346e325cd6293b2a87539dd4b3" title="Method invoked when associated input action &quot;Run&quot; is either UnityEngine.InputSystem...." alt="" coords="444,339,619,381"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="329,213,379,268,411,298,446,324,454,332,449,331,442,329,407,302,375,272,327,218"/>
+</map>

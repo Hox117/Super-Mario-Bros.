@@ -1,0 +1,19 @@
+<map id="ReturnMenuButton.Return" name="ReturnMenuButton.Return">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,179,108"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#ad1b8e6cd9f4b2dba9a473ac7bcc92e54" title="Cambia de escena a otra zona si no se indica nada se repite la escena." alt="" coords="227,5,407,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,78,226,41,252,36,247,38,228,47,129,83"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="233,56,400,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="179,82,220,80,215,81,180,87"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#af3e433a6a1993c00d981bc8c498749fd" title="Reinicia las estadísticas." alt="" coords="229,107,405,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="179,102,216,108,211,109,179,107"/>
+<area shape="rect" id="Node000009" href="$class_audio_manager.html#a38e1194ff48eb9cdc3eb10f0478dadc3" title=" " alt="" coords="242,157,392,184"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="128,106,228,143,252,153,246,152,226,148,127,111"/>
+<area shape="rect" id="Node000005" href="$class_level_manager.html#a3f60342c97494f938a1a5c326c8e1855" title="Cambia el checkpoint registrado." alt="" coords="455,81,672,108"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="405,108,442,107,437,108,406,114"/>
+<area shape="rect" id="Node000006" href="$class_configuration.html#a6caba81ba7b6cf457405bcd9014b10ee" title="Cambia la dificultad." alt="" coords="462,132,665,159"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="406,126,450,133,444,133,406,132"/>
+<area shape="rect" id="Node000007" href="$class_configuration.html#a3e270b0b57084ff7427fe8f255ff55c5" title="cambia las vidas especificadas en la dificultad" alt="" coords="720,132,901,159"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="665,143,707,145,702,145,665,148"/>
+<area shape="rect" id="Node000008" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="949,132,1137,159"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="901,143,936,145,930,145,901,148"/>
+</map>

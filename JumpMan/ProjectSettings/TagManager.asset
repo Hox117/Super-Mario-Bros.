@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Mario
+  - Block
+  - Collisiones
+  - PowerUp
+  - Enemy
+  - Escenario
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Bloques
+  - Limpieza
+  - PowerUp
+  - Enemies
+  - Mario
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BG
+    uniqueID: 121552729
+    locked: 0
+  - name: Enemies
+    uniqueID: 3062129017
+    locked: 0
+  - name: PowerUps
+    uniqueID: 3722381891
+    locked: 0
+  - name: Player
+    uniqueID: 769116337
+    locked: 0

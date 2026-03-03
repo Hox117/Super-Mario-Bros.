@@ -1,0 +1,5 @@
+<map id="NameInserter.Insert" name="NameInserter.Insert">
+<area shape="rect" id="Node000001" title="Se inserta la puntuación en la lista junto con el nombre creado y se desactiva." alt="" coords="5,5,143,32"/>
+<area shape="rect" id="Node000002" href="$class_name_inserter.html#a35bb6a095af9eb7d7d3a7d2ace6e8f2f" title="Obtiene el nombre generado por los slots." alt="" coords="191,5,351,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,16,178,18,173,19,143,21"/>
+</map>

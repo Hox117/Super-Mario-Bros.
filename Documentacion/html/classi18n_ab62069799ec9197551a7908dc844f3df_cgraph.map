@@ -1,0 +1,7 @@
+<map id="i18n.i18n" name="i18n.i18n">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,79,32"/>
+<area shape="rect" id="Node000002" href="$classi18n.html#ae880ce2ce6d836f54e13d8e24b70d233" title="Cambia el diccionario de traducciones." alt="" coords="127,5,277,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,16,114,18,109,19,79,21"/>
+<area shape="rect" id="Node000003" href="$classi18n.html#addecae6c92673a8de7246288dbe0f4db" title="Crea un diccionario usando los objetos TranslateItem como referencia." alt="" coords="325,5,493,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="278,16,312,19,307,19,278,21"/>
+</map>

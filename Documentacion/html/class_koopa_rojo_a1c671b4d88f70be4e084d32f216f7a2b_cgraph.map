@@ -1,0 +1,5 @@
+<map id="KoopaRojo.CheckFloor" name="KoopaRojo.CheckFloor">
+<area shape="rect" id="Node000001" title="Comprueba si se encuentra suelo por delante suya." alt="" coords="5,5,162,32"/>
+<area shape="rect" id="Node000002" href="$class_i_move.html#a59006bf6abdfd8a22f3911543869e44c" title=" " alt="" coords="210,5,368,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,16,197,19,191,19,162,21"/>
+</map>

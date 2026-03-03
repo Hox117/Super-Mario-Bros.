@@ -1,0 +1,8 @@
+<map id="FootController" name="FootController">
+<area shape="rect" id="Node000001" title="Clase que define el comportamiento cuando los pies de Mario colisionan con un objeto del entorno." alt="" coords="15,180,118,207"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,47,69,180,63,180,59,48"/>
+<area shape="rect" id="Node000003" href="$class_player_controller.html" title="Clase del objeto Mario que gestiona toda la lógica del jugador y la gestión de los hijos de este." alt="" coords="82,81,197,108"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="86,40,129,80,124,82,85,45"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,120,78,182,74,178,118,120"/>
+</map>

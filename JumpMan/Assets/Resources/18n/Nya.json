@@ -1,0 +1,85 @@
+{
+    "translations": [
+        {
+            "key": "_NewPlay",
+            "valor": "Nyuwu play"
+        },
+        {
+            "key": "_Config",
+            "valor": "Configuwuwationu"
+        },
+        {
+            "key": "_Exit",
+            "valor": "Exit desu?"
+        },
+        {
+            "key": "_Difficulty",
+            "valor": "Difficultyasu"
+        },
+        {
+            "key": "_Lang",
+            "valor": "Languwuage"
+        },
+
+        {
+            "key": "_Easy",
+            "valor": "Easysu"
+        },
+        {
+            "key": "_Normal",
+            "valor": "Nyowmalu"
+        },
+        {
+            "key": "_Hard",
+            "valor": "Hawdu"
+        },
+        {
+            "key": "_ESP",
+            "valor": "Spawnishu"
+        },
+        {
+            "key": "_ENG",
+            "valor": "Englishu"
+        },
+        {
+            "key": "_NYA",
+            "valor": "Nyasu"
+        },
+        {
+            "key": "_Time",
+            "valor": "Timesu"
+        },
+        {
+            "key": "_ExitGame",
+            "valor": "Exitu the game desu?"
+        },
+        {
+            "key": "_ReturnMenu",
+            "valor": "Wetuwnu to menyu"
+        },
+        {
+            "key": "_TotalPoints",
+            "valor": "Totalu pointsu"
+        },
+        {
+            "key": "_TotalTime",
+            "valor": "Totalu timesu"
+        },
+        {
+            "key": "_Name",
+            "valor": "Nyame"
+        },
+        {
+            "key": "_GameOver",
+            "valor": "Game owovew"
+        },
+        {
+            "key": "_Score",
+            "valor": "Scowe"
+        },
+        {
+            "key": "_ScoreTable",
+            "valor": "Scowe table"
+        }
+    ]
+}

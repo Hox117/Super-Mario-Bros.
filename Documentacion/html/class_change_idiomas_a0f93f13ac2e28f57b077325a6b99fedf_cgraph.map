@@ -1,0 +1,7 @@
+<map id="ChangeIdiomas.Start" name="ChangeIdiomas.Start">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,150,32"/>
+<area shape="rect" id="Node000002" href="$class_change_idiomas.html#a9c2432b79bfe817bc8060571ebfd43be" title=" " alt="" coords="198,5,371,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,16,185,19,179,19,150,21"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="419,5,586,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="371,16,406,19,401,19,372,21"/>
+</map>

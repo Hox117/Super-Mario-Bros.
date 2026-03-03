@@ -1,0 +1,11 @@
+<map id="GameManager.ResetStats" name="GameManager.ResetStats">
+<area shape="rect" id="Node000001" title="Reinicia las estadísticas." alt="" coords="5,31,182,57"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#a3f60342c97494f938a1a5c326c8e1855" title="Cambia el checkpoint registrado." alt="" coords="230,5,447,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,32,217,31,211,32,183,37"/>
+<area shape="rect" id="Node000003" href="$class_configuration.html#a6caba81ba7b6cf457405bcd9014b10ee" title="Cambia la dificultad." alt="" coords="237,56,440,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,50,224,57,219,57,182,56"/>
+<area shape="rect" id="Node000004" href="$class_configuration.html#a3e270b0b57084ff7427fe8f255ff55c5" title="cambia las vidas especificadas en la dificultad" alt="" coords="495,56,675,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="440,67,482,69,477,69,440,72"/>
+<area shape="rect" id="Node000005" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="723,56,912,83"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="676,67,710,69,705,69,676,72"/>
+</map>

@@ -1,0 +1,23 @@
+<map id="BlockBase.SpawnSingleCoin" name="BlockBase.SpawnSingleCoin">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,107,197,133"/>
+<area shape="rect" id="Node000002" href="$class_block_base.html#a9014921a1944f0e688dfa7ecbea40fa9" title=" " alt="" coords="245,107,460,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,117,232,119,226,121,197,123"/>
+<area shape="rect" id="Node000003" href="$class_coin.html#a7605e3b8e37af40b9ed9f5a415d3d3ec" title="Aplica su puntuación y registra el conteo de la moneda, después se destruye el objeto." alt="" coords="542,56,642,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="419,103,524,84,529,83,420,109"/>
+<area shape="rect" id="Node000009" href="$class_block_base.html#a86a6fc3bbf3829aa4e9dd07670458f05" title=" " alt="" coords="508,107,676,133"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="460,117,495,120,490,120,461,123"/>
+<area shape="rect" id="Node000010" href="$class_block_base.html#ad03584f089fe84a0c40d2446791153b0" title="Animación que primero alza el bloque y luego lo baja, indicando que ya ha sido golpeado." alt="" coords="526,157,658,184"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="419,131,514,154,508,154,419,137"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#a079cf17de90ebd5c4dcd9c6601411a14" title="agrega una moneda, si llega a 100 gana una vida" alt="" coords="729,5,889,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="642,55,731,37,737,36,643,60"/>
+<area shape="rect" id="Node000006" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="725,56,893,83"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="642,67,712,69,707,70,643,72"/>
+<area shape="rect" id="Node000007" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="725,107,893,133"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="643,78,737,103,731,103,642,84"/>
+<area shape="rect" id="Node000005" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="944,5,1132,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="889,16,931,18,925,19,890,21"/>
+<area shape="rect" id="Node000008" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="942,107,1134,133"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="893,117,929,120,924,120,893,123"/>
+<area shape="rect" id="Node000011" href="$class_block_base.html#ac50bacc53e18ad5f22aeb7cd78b73523" title=" " alt="" coords="724,157,894,184"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="659,168,712,171,707,171,659,173"/>
+</map>

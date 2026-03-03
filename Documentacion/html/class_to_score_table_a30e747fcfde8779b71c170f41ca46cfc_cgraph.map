@@ -1,0 +1,9 @@
+<map id="ToScoreTable.goScoreTable" name="ToScoreTable.goScoreTable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,189,83"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#ad1b8e6cd9f4b2dba9a473ac7bcc92e54" title="Cambia de escena a otra zona si no se indica nada se repite la escena." alt="" coords="237,5,417,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,53,250,35,246,37,162,58"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="243,56,410,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="188,67,230,69,225,70,189,72"/>
+<area shape="rect" id="Node000004" href="$class_audio_manager.html#a38e1194ff48eb9cdc3eb10f0478dadc3" title=" " alt="" coords="252,107,402,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="161,81,251,102,246,103,161,86"/>
+</map>

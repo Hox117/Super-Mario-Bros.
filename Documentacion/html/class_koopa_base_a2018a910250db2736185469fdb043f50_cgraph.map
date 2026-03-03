@@ -1,0 +1,28 @@
+<map id="KoopaBase.CheckHit" name="KoopaBase.CheckHit">
+<area shape="rect" id="Node000001" title="Código que ejecuta la lógica de golpeo." alt="" coords="5,145,153,172"/>
+<area shape="rect" id="Node000002" href="$class_koopa_base.html#a2e17be9e286351f9825c50fd9f97c04f" title="Se espera unos segundos para procesar el siguiente golpeo waiting = true, no puede volver a ser golpe..." alt="" coords="422,107,643,149"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,151,408,134,405,139,154,156"/>
+<area shape="rect" id="Node000003" href="$class_player_controller.html#ac08f3e14c643357d09f58f80b3e99acf" title="Ejecuta un impulso vertical hacia arriba al ser llamado." alt="" coords="205,59,370,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="112,142,240,89,238,94,115,147"/>
+<area shape="rect" id="Node000009" href="$class_koopa_base.html#a393f7deeedf7f711af4e947c6eb3193e" title="Cambia de estado al Koopa y ejecuta el pateo." alt="" coords="224,172,350,199"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="152,165,211,174,206,176,153,171"/>
+<area shape="rect" id="Node000013" href="$class_koopa_base.html#ae0f901c2c4325232c438db2f8f005400" title="Espera unos segundos y después cambia al estado Walk." alt="" coords="201,223,374,249"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="110,170,202,208,224,217,219,218,200,213,109,175"/>
+<area shape="rect" id="Node000004" href="$class_player_controller.html#a321db2a86ef68ccc5b3d04da50976ad7" title="Cuenta la racha de puntos hasta llegar a una vida extra." alt="" coords="434,56,632,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="370,69,420,70,415,71,371,74"/>
+<area shape="rect" id="Node000005" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="695,5,884,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="603,53,706,35,701,36,605,58"/>
+<area shape="rect" id="Node000006" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="705,56,874,83"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="632,67,693,69,687,70,633,72"/>
+<area shape="rect" id="Node000008" href="$class_player_controller.html#a0a87d992fedfd89068cb571225196f72" title="Si se pasa el tiempo la racha se cancela." alt="" coords="691,107,888,149"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="594,81,681,102,676,103,594,86"/>
+<area shape="rect" id="Node000007" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="936,56,1128,83"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="874,67,923,69,917,70,875,72"/>
+<area shape="poly" id="edge11_Node000009_Node000002" title=" " alt="" coords="347,169,426,153,421,154,348,174"/>
+<area shape="rect" id="Node000010" href="$class_koopa_base.html#ad9d38f587141b4b0088756b36155c5b7" title="Calcula si puede botar por encima de el, en caso de que lo patee demasiado alejado al centro,..." alt="" coords="430,275,635,301"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="350,197,375,208,391,222,400,235,409,248,423,260,436,269,431,268,421,265,405,252,396,238,387,225,373,213,350,202"/>
+<area shape="rect" id="Node000011" href="$class_koopa_base.html#adb6e044c1118e01bfa130a57004bfa4f" title="Determina la dirección del pateo en base a la posición en X del objeto que patea." alt="" coords="442,173,623,200"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="351,183,429,186,424,187,351,188"/>
+<area shape="rect" id="Node000012" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="449,224,616,251"/>
+<area shape="poly" id="edge12_Node000009_Node000012" title=" " alt="" coords="351,196,454,220,449,221,351,201"/>
+</map>

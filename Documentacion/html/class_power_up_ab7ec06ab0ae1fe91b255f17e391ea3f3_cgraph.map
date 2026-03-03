@@ -1,0 +1,5 @@
+<map id="PowerUp.Start" name="PowerUp.Start">
+<area shape="rect" id="Node000001" title="Se Establece que objeto es y su lógica, en base al estado de mario." alt="" coords="5,5,113,32"/>
+<area shape="rect" id="Node000002" href="$class_power_up.html#a560e1407805e0e53646049691e5928f4" title="Comprueba si el objeto se encuentra suelto en el suelo o si va a ser soltado por un bloque...." alt="" coords="161,5,338,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,16,148,18,142,19,113,21"/>
+</map>

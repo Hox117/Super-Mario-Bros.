@@ -1,0 +1,7 @@
+<map id="InvisibleBlock.Update" name="InvisibleBlock.Update">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,13,154,40"/>
+<area shape="rect" id="Node000002" href="$class_invisible_block.html#a84699a9a7342417c957871dad20faab5" title="Si la posicion de Mario es mas alta que la del bloque, no hay colision." alt="" coords="202,5,372,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,24,189,26,183,27,154,29"/>
+<area shape="rect" id="Node000003" href="$class_invisible_block.html#a8d3432eb64f2f3d6cf04dc6a8cfc9e74" title=" " alt="" coords="420,13,620,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="372,24,407,27,402,27,372,29"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="PlayerController.Die" name="PlayerController.Die">
+<area shape="rect" id="Node000001" title="Ejecuta la logica de morir." alt="" coords="5,56,144,83"/>
+<area shape="rect" id="Node000002" href="$class_level_manager.html#afa6b2778d2f4748d75f12c4847bc7fd0" title="Cambia de escena a otro nivel si no se indica nada se repite la escena." alt="" coords="195,5,377,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,53,215,35,210,38,134,58"/>
+<area shape="rect" id="Node000003" href="$class_game_manager.html#ae06c95eae23a1f41e814f08122c1b11f" title="Agrega vidas o las resta, con un maximo de 99." alt="" coords="192,56,380,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="144,67,178,69,173,70,145,72"/>
+<area shape="rect" id="Node000004" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="202,107,370,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="134,81,215,102,210,103,133,86"/>
+</map>

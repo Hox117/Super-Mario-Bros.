@@ -1,0 +1,9 @@
+<map id="VidaExtra.FixedUpdate" name="VidaExtra.FixedUpdate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,162,32"/>
+<area shape="rect" id="Node000002" href="$class_i_move.html#a51484c921765ea4918a279d17721fdf0" title=" " alt="" coords="210,5,303,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,16,197,19,191,19,162,21"/>
+<area shape="rect" id="Node000003" href="$class_i_move.html#ae576f2809fc96fa56adbddfd32172d91" title="Comprueba la colision lateral con el entorno mediante un raycast." alt="" coords="351,5,500,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="304,16,338,19,333,19,304,21"/>
+<area shape="rect" id="Node000004" href="$class_i_move.html#a59006bf6abdfd8a22f3911543869e44c" title=" " alt="" coords="548,5,707,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="501,16,535,19,530,19,501,21"/>
+</map>

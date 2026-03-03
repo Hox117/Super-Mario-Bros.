@@ -1,0 +1,14 @@
+<map id="NameInserter" name="NameInserter">
+<area shape="rect" id="Node000001" title="Teclado virtual que registra la puntuación." alt="" coords="128,301,229,328"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="148,5,260,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,42,247,90,269,151,275,184,276,217,271,249,257,279,243,293,227,303,225,298,240,289,252,276,266,247,271,217,270,185,264,152,242,93,219,48"/>
+<area shape="rect" id="Node000003" href="$class_score_manager.html" title="Clase que se encarga de registrar las puntuaciones en un archibo json." alt="" coords="34,104,139,131"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="184,47,154,82,116,106,112,102,150,78,187,43"/>
+<area shape="rect" id="Node000005" href="$class_display_score_table.html" title="Clase que se encarga de mostrar la tabla de puntuacion en la escena." alt="" coords="113,203,244,229"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="203,46,188,179,184,203,179,201,183,178,199,49"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="54,142,35,160,17,182,8,205,9,217,14,228,36,255,66,275,98,290,131,303,125,303,96,295,63,280,33,259,9,231,4,218,3,205,13,180,32,157,56,137"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="85,144,90,162,97,177,111,190,130,201,125,203,108,195,93,180,85,164,85,149"/>
+<area shape="rect" id="Node000004" href="$class_score_table.html" title=" " alt="" coords="37,5,123,32"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="80,45,84,80,87,104,82,103,78,80,79,50"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="181,243,181,302,176,300,177,247"/>
+</map>

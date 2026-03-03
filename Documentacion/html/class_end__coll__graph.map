@@ -1,0 +1,5 @@
+<map id="End" name="End">
+<area shape="rect" id="Node000001" title="Llamado desde el fin de la animación de la bandera, inicia la animación de mario dirigiendose al cast..." alt="" coords="63,80,107,107"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,165,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,46,87,81,83,79,83,50"/>
+</map>

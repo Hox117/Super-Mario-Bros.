@@ -1,0 +1,5 @@
+<map id="PunchController.FixedUpdate" name="PunchController.FixedUpdate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,198,32"/>
+<area shape="rect" id="Node000002" href="$class_punch_controller.html#ac181d5f4a5c57c4688eda75e8d2afc4d" title="Comprueba el objeto golpeado más cercano al puño." alt="" coords="246,5,451,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,16,233,19,227,19,198,21"/>
+</map>

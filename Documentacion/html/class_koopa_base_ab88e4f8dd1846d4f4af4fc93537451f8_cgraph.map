@@ -1,0 +1,11 @@
+<map id="KoopaBase.CheckCollision" name="KoopaBase.CheckCollision">
+<area shape="rect" id="Node000001" title="Modificación a CheckCollision de IMove que agrega le agrega al sistema de detección de Raycast la pos..." alt="" coords="5,56,186,83"/>
+<area shape="rect" id="Node000002" href="$class_i_move.html#a59006bf6abdfd8a22f3911543869e44c" title=" " alt="" coords="239,5,397,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,53,244,35,239,37,158,58"/>
+<area shape="rect" id="Node000003" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="234,56,402,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,67,221,69,216,70,187,72"/>
+<area shape="rect" id="Node000004" href="$class_game_manager.html#a48ed9a71c7d14863d48691d42f8d37c7" title="Crea un texto en el objeto que llama a la función con la puntuación indicada." alt="" coords="234,107,402,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="158,81,244,102,239,103,157,86"/>
+<area shape="rect" id="Node000005" href="$class_game_manager.html#aaaa1113c3764b1fe28153c0349fad15d" title="Agrega puntos o los resta." alt="" coords="450,107,642,133"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="403,117,437,120,432,120,403,123"/>
+</map>

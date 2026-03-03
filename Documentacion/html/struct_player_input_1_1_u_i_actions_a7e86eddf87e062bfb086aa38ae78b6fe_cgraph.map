@@ -1,0 +1,17 @@
+<map id="PlayerInput.UIActions.RemoveCallbacks" name="PlayerInput.UIActions.RemoveCallbacks">
+<area shape="rect" id="Node000001" title="Unregisters &#160;and unregisters all input action callbacks via UIActions.UnregisterCallbacks(IUIActions)..." alt="" coords="5,172,208,215"/>
+<area shape="rect" id="Node000002" href="$struct_player_input_1_1_u_i_actions.html#ab0f5b1ef5fa83eff957b0d736b8fdb9c" title="Removes InputAction.started, InputAction.performed and InputAction.canceled callbacks provided via &#160;o..." alt="" coords="256,172,469,215"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,191,243,192,238,194,209,196"/>
+<area shape="rect" id="Node000003" href="$interface_player_input_1_1_i_u_i_actions.html#a72aaebd37713529de3386ea414d4e7e1" title="Method invoked when associated input action &quot;Advance&quot; is either UnityEngine.InputSystem...." alt="" coords="517,5,691,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="382,170,439,115,476,85,516,58,528,54,523,57,518,62,479,89,443,119,385,174"/>
+<area shape="rect" id="Node000004" href="$interface_player_input_1_1_i_u_i_actions.html#ae44a3322a4666204036207f8f709ef08" title="Method invoked when associated input action &quot;Cancel&quot; is either UnityEngine.InputSystem...." alt="" coords="517,72,691,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="412,169,516,124,534,120,529,122,518,129,414,174"/>
+<area shape="rect" id="Node000005" href="$interface_player_input_1_1_i_u_i_actions.html#a0ae5a337ba76920fff852e8f92cc7f6f" title="Method invoked when associated input action &quot;Navigate&quot; is either UnityEngine.InputSystem...." alt="" coords="517,139,691,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="469,176,504,173,499,175,470,181"/>
+<area shape="rect" id="Node000006" href="$interface_player_input_1_1_i_u_i_actions.html#a9a37ba948481f3370274e50b300e1812" title="Method invoked when associated input action &quot;Pause&quot; is either UnityEngine.InputSystem...." alt="" coords="517,205,691,248"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="469,205,504,212,499,213,470,211"/>
+<area shape="rect" id="Node000007" href="$interface_player_input_1_1_i_u_i_actions.html#a72f2b8e627c8c0e8704d741377540625" title="Method invoked when associated input action &quot;PauseDown&quot; is either UnityEngine.InputSystem...." alt="" coords="517,272,691,315"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="413,213,518,258,534,266,529,266,516,262,412,218"/>
+<area shape="rect" id="Node000008" href="$interface_player_input_1_1_i_u_i_actions.html#a459c1159f4f63646279ebb531ad45cf2" title="Method invoked when associated input action &quot;PauseUp&quot; is either UnityEngine.InputSystem...." alt="" coords="517,339,691,381"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="385,212,443,268,479,298,518,324,528,332,523,331,516,329,476,302,439,272,383,217"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="PlayerController.GetIsOnGround" name="PlayerController.GetIsOnGround">
+<area shape="rect" id="Node000001" title="Devuelve la variable IsOnground a elementos externos." alt="" coords="5,5,173,48"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="221,13,409,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,24,208,26,202,27,173,29"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="KoopaRojo.Update" name="KoopaRojo.Update">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,137,32"/>
+<area shape="rect" id="Node000002" href="$class_koopa_rojo.html#a1c671b4d88f70be4e084d32f216f7a2b" title="Comprueba si se encuentra suelo por delante suya." alt="" coords="185,5,341,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,16,172,18,166,19,137,21"/>
+<area shape="rect" id="Node000003" href="$class_i_move.html#a59006bf6abdfd8a22f3911543869e44c" title=" " alt="" coords="389,5,547,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="341,16,376,19,371,19,341,21"/>
+</map>

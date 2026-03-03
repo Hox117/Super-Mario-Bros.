@@ -1,0 +1,5 @@
+<map id="PausePanel.TogglePause" name="PausePanel.TogglePause">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,176,32"/>
+<area shape="rect" id="Node000002" href="$class_input_manager.html#af7453587d2500e0b999088fbdbdebf61" title="Cambia el Mapa de Inputs." alt="" coords="224,5,393,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,16,210,19,205,19,176,21"/>
+</map>

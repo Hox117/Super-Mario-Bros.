@@ -1,0 +1,15 @@
+<map id="PlayerController.QuitarAnimacionBandera" name="PlayerController.QuitarAnimacionBandera">
+<area shape="rect" id="Node000001" title="Anima hacia la derecha al jugador tras ser llamado en la animacion del objeto Bandera." alt="" coords="5,73,220,116"/>
+<area shape="rect" id="Node000002" href="$class_player_controller.html#a69127824309df48c0afd374a66658be7" title="Anima movimiento hacia la derecha al jugador." alt="" coords="268,73,447,116"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,92,255,94,249,95,220,97"/>
+<area shape="rect" id="Node000003" href="$class_player_controller.html#ad4b18843a5f30a1683f16d0403cfe4ba" title="Ejecuta el salto del mario." alt="" coords="503,56,685,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="447,82,490,80,485,81,448,88"/>
+<area shape="rect" id="Node000006" href="$class_player_controller.html#a97200fb6ad20892d15b33b99999a4e4d" title="Lanza bolas de fuego si esta en el estado fire." alt="" coords="495,107,693,133"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="448,102,482,108,477,108,447,107"/>
+<area shape="rect" id="Node000004" href="$class_player_controller.html#a89fc1fcc048c7cdd0724a3e244735a0e" title="Indica si el jugador se encuentra en el aire o no." alt="" coords="749,5,938,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="663,53,757,36,762,35,664,58"/>
+<area shape="rect" id="Node000005" href="$class_audio_manager.html#a98a0bbe10ff7e3f63a5d998432a29bf1" title=" " alt="" coords="760,56,927,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="686,67,747,69,742,69,686,72"/>
+<area shape="rect" id="Node000007" href="$class_player_controller.html#a1380306c4591648cd6b10b12502fda48" title="Recupera bolas a lanzar conforme al tiempo." alt="" coords="741,107,946,133"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="694,117,728,120,723,120,694,123"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Star.BoteSuelo" name="Star.BoteSuelo">
+<area shape="rect" id="Node000001" title="Bota por el suelo con una probabilidad de cambiar de dirección." alt="" coords="5,5,115,32"/>
+<area shape="rect" id="Node000002" href="$class_star.html#afc82a073585a1d5fb94317a89b10f6e5" title=" " alt="" coords="163,5,306,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,16,150,18,144,19,115,21"/>
+</map>

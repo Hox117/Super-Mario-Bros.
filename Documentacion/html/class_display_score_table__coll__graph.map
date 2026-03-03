@@ -1,0 +1,10 @@
+<map id="DisplayScoreTable" name="DisplayScoreTable">
+<area shape="rect" id="Node000001" title="Clase que se encarga de mostrar la tabla de puntuacion en la escena." alt="" coords="17,203,148,229"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,117,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,46,84,203,78,202,61,48"/>
+<area shape="rect" id="Node000003" href="$class_score_manager.html" title="Clase que se encarga de registrar las puntuaciones en un archibo json." alt="" coords="99,104,204,131"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="84,41,143,103,138,105,82,46"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,143,93,204,89,201,131,144"/>
+<area shape="rect" id="Node000004" href="$class_score_table.html" title=" " alt="" coords="140,5,227,32"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="177,45,158,105,153,102,173,49"/>
+</map>
