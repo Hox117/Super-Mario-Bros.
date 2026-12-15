@@ -5,10 +5,10 @@ An individual academic project developed with **Unity and C#**, recreating the c
 ## Screenshots
 
 ### Main Menu
-![Main Menu](Screenshots/main-menu.gif)
+![Main Menu](Screenshots/main-menu.GIF)
 
 ### Gameplay
-![Gameplay](Screenshots/gameplay.gif)
+![Gameplay](Screenshots/gameplay.GIF)
 
 ## Project Overview
 
